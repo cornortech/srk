@@ -67,6 +67,11 @@ const EnrollSection = lazy(() =>
     default: m.EnrollSection,
   }))
 );
+const LibrarySection = lazy(() =>
+  import('../components/Home/LibrarySection').then((m) => ({
+    default: m.LibrarySection,
+  }))
+);
 
 const SectionPlaceholder = ({ height = '400px' }: { height?: string }) => (
   <div style={{ minHeight: height }} />
@@ -162,6 +167,9 @@ export const Home = () => {
           <LogoScroller />
         </DeferredSection> */}
         <AudienceSection />
+        <LazySection height="900px">
+          <LibrarySection />
+        </LazySection>
 
         {/* Below fold — lazy loaded when scrolled near */}
         <LazySection height="300px">

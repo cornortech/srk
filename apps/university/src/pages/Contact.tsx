@@ -1,148 +1,201 @@
-import React from "react";
-import { Card, CardBody, CardHeader, Link } from "@nextui-org/react";
+import React from 'react';
+import { Card, CardBody, Link } from '@nextui-org/react';
 import {
   Mail,
   Phone,
   Instagram,
   Youtube,
-  Contact,
-  MailIcon,
-  Subtitles,
-  MessageCircleDashed,
-} from "lucide-react";
-import { PrimaryButton } from "../components/ReusableComponents";
+  Send,
+  Clock3,
+  MapPin,
+} from 'lucide-react';
 
 export default function ContactPage() {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    // Handle form submission logic here
-    console.log("Form submitted");
+    const form = e.currentTarget as HTMLFormElement;
+    const data = new FormData(form);
+    const name = String(data.get('name') || '');
+    const email = String(data.get('email') || '');
+    const subject = String(data.get('subject') || '');
+    const message = String(data.get('message') || '');
+
+    const body = [`Name: ${name}`, `Email: ${email}`, '', message].join('\n');
+
+    window.location.href = `mailto:srkcaregroup@gmail.com?subject=${encodeURIComponent(
+      subject || 'Website inquiry'
+    )}&body=${encodeURIComponent(body)}`;
   };
 
   return (
-    <div className="min-h-screen bg-bgPrimary text-textPrimary p-4 sm:p-8">
-      <div className="max-w-4xl mx-auto">
-        <h1 className="text-4xl pt-8 pb-6 font-bold mb-8 text-center text-textPrimary">
-          Contact Us
-        </h1>
+    <main className="min-h-screen bg-bgPrimary px-4 py-10 text-textPrimary sm:px-8 sm:py-16">
+      <div className="mx-auto max-w-6xl">
+        <header className="mb-10 text-center">
+          <p className="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-primary">
+            Contact us
+          </p>
+          <h1 className="text-4xl font-bold sm:text-5xl">
+            We would love to hear from you
+          </h1>
+          <p className="mx-auto mt-4 max-w-2xl text-gray-300">
+            Questions about courses, account access, partnerships, or support?
+            Send us a message and our team will help.
+          </p>
+        </header>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-          <Card className="bg-bgSecondary text-textPrimary p-4">
-            <CardHeader>
-              <h2 className="text-2xl font-bold text-primary">Get in Touch</h2>
-            </CardHeader>
-            <CardBody>
+        <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,1.35fr)_minmax(300px,.65fr)]">
+          <Card className="border border-white/5 bg-bgSecondary text-textPrimary">
+            <CardBody className="p-6 sm:p-8">
+              <h2 className="mb-6 text-2xl font-bold">Send a Message</h2>
               <form
                 onSubmit={handleSubmit}
-                className="w-full space-y-8 flex flex-col "
+                className="grid gap-5 sm:grid-cols-2"
               >
-                <div className="flex gap-2 items-center">
-                  <Contact className="bg-transparent text-primary " size={30} />
+                <label className="space-y-2 text-sm font-medium">
+                  <span>Full name</span>
                   <input
+                    name="name"
+                    required
                     placeholder="Enter your name"
-                    className="px-4 py-2 w-full bg-transparent text-textPrimary outline-none border-b-1"
+                    className="h-12 w-full rounded-xl border border-gray-700 bg-black/20 px-4 text-textPrimary outline-none transition focus:border-primary"
                   />
-                </div>
-                <div className="flex gap-2 items-center">
-                  <MailIcon
-                    className="bg-transparent text-primary "
-                    size={30}
-                  />
+                </label>
+                <label className="space-y-2 text-sm font-medium">
+                  <span>Email address</span>
                   <input
-                    placeholder="Enter your Email"
-                    className="px-4 py-2  bg-transparent w-full text-textPrimary outline-none border-b-1"
+                    name="email"
+                    type="email"
+                    required
+                    placeholder="Enter your email"
+                    className="h-12 w-full rounded-xl border border-gray-700 bg-black/20 px-4 text-textPrimary outline-none transition focus:border-primary"
                   />
-                </div>
-                <div className="flex gap-2 items-center">
-                  <Subtitles
-                    className="bg-transparent text-primary "
-                    size={30}
-                  />
+                </label>
+                <label className="space-y-2 text-sm font-medium sm:col-span-2">
+                  <span>Subject</span>
                   <input
-                    placeholder="Enter Subject"
-                    className="px-4 py-2  bg-transparent w-full text-textPrimary outline-none border-b-1"
+                    name="subject"
+                    required
+                    placeholder="How can we help?"
+                    className="h-12 w-full rounded-xl border border-gray-700 bg-black/20 px-4 text-textPrimary outline-none transition focus:border-primary"
                   />
-                </div>
-                <div className="flex gap-2 items-center">
-                  <MessageCircleDashed
-                    className="bg-transparent text-primary "
-                    size={30}
-                  />
+                </label>
+                <label className="space-y-2 text-sm font-medium sm:col-span-2">
+                  <span>Message</span>
                   <textarea
-                    placeholder="Enter your Message"
-                    className="px-4 py-2  bg-transparent w-full text-textPrimary outline-none border-b-1"
+                    name="message"
+                    required
+                    rows={6}
+                    placeholder="Write your message here..."
+                    className="w-full resize-y rounded-xl border border-gray-700 bg-black/20 px-4 py-3 text-textPrimary outline-none transition focus:border-primary"
                   />
-                </div>
-
-                <PrimaryButton label="Send Message" />
+                </label>
+                <button
+                  type="submit"
+                  className="inline-flex h-12 items-center justify-center gap-2 rounded-xl bg-primary px-6 font-bold text-black transition hover:brightness-110 sm:col-span-2"
+                >
+                  <Send className="h-5 w-5" />
+                  Send Message
+                </button>
               </form>
             </CardBody>
           </Card>
 
-          <div className="space-y-6">
-            <Card className="bg-bgSecondary text-textPrimary p-4">
-              <CardHeader>
-                <h2 className="text-2xl font-bold text-primary">
+          <div className="space-y-5">
+            <Card className="border border-white/5 bg-bgSecondary text-textPrimary">
+              <CardBody className="p-6">
+                <h2 className="mb-5 text-xl font-bold text-primary">
                   Contact Information
                 </h2>
-              </CardHeader>
-              <CardBody>
-                <div className="space-y-4">
-                  <div className="flex items-center">
-                    <Mail className="w-5 h-5 mr-2 text-primary" />
-                    <Link
-                      href="mailto:srkcaregroup@gmail.com"
-                      className="text-textPrimary"
-                    >
+                <div className="space-y-5">
+                  <a
+                    href="mailto:srkcaregroup@gmail.com"
+                    className="flex items-center gap-3 text-gray-200 hover:text-primary"
+                  >
+                    <span className="flex h-10 w-10 items-center justify-center rounded-full bg-primary/10 text-primary">
+                      <Mail className="h-5 w-5" />
+                    </span>
+                    <span>
+                      <small className="block text-xs text-gray-400">
+                        Email
+                      </small>
                       srkcaregroup@gmail.com
-                    </Link>
-                  </div>
-                  <div className="flex items-center">
-                    <Phone className="w-5 h-5 mr-2 text-primary" />
-                    <Link
-                      href="tel:+9779769223013"
-                      className="text-textPrimary"
-                    >
+                    </span>
+                  </a>
+                  <a
+                    href="tel:+9779769223013"
+                    className="flex items-center gap-3 text-gray-200 hover:text-primary"
+                  >
+                    <span className="flex h-10 w-10 items-center justify-center rounded-full bg-primary/10 text-primary">
+                      <Phone className="h-5 w-5" />
+                    </span>
+                    <span>
+                      <small className="block text-xs text-gray-400">
+                        Phone
+                      </small>
                       +977 976-9223013
-                    </Link>
+                    </span>
+                  </a>
+                  <div className="flex items-center gap-3 text-gray-200">
+                    <span className="flex h-10 w-10 items-center justify-center rounded-full bg-primary/10 text-primary">
+                      <Clock3 className="h-5 w-5" />
+                    </span>
+                    <span>
+                      <small className="block text-xs text-gray-400">
+                        Support hours
+                      </small>
+                      Sunday–Friday, 9:00 AM–6:00 PM
+                    </span>
                   </div>
-                  {/* <div className="flex items-center">
-                    <MapPin className="w-5 h-5 mr-2 text-primary" />
-                    <span>Parbat Modi 2, Nepal</span>
-                  </div> */}
+                  <div className="flex items-center gap-3 text-gray-200">
+                    <span className="flex h-10 w-10 items-center justify-center rounded-full bg-primary/10 text-primary">
+                      <MapPin className="h-5 w-5" />
+                    </span>
+                    <span>
+                      <small className="block text-xs text-gray-400">
+                        Location
+                      </small>
+                      Modi-2, Parbat, Nepal
+                    </span>
+                  </div>
                 </div>
               </CardBody>
             </Card>
 
-            <Card className="bg-bgSecondary text-textPrimary p-4">
-              <CardHeader>
-                <h2 className="text-2xl font-bold text-primary">Follow Us</h2>
-              </CardHeader>
-              <CardBody>
-                <div className="flex space-x-4">
+            <Card className="border border-white/5 bg-bgSecondary text-textPrimary">
+              <CardBody className="p-6">
+                <h2 className="mb-4 text-xl font-bold text-primary">
+                  Follow Us
+                </h2>
+                <div className="flex gap-3">
                   <Link
                     href="https://www.instagram.com/thesrkuniversity/"
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label="Instagram"
+                    className="flex h-11 w-11 items-center justify-center rounded-full border border-primary/40 text-primary transition hover:bg-primary hover:text-black"
                   >
-                    <Instagram className="w-6 h-6 text-primary hover:text-textPrimary transition-colors" />
+                    <Instagram className="h-5 w-5" />
                   </Link>
                   <Link
                     href="https://youtube.com/@thesrkuniversity.com1"
                     target="_blank"
                     rel="noopener noreferrer"
-                    aria-label="Youtube"
+                    aria-label="YouTube"
+                    className="flex h-11 w-11 items-center justify-center rounded-full border border-primary/40 text-primary transition hover:bg-primary hover:text-black"
                   >
-                    <Youtube className="w-6 h-6 text-primary hover:text-textPrimary transition-colors" />
+                    <Youtube className="h-5 w-5" />
                   </Link>
                 </div>
               </CardBody>
             </Card>
+
+            <div className="flex items-center gap-3 rounded-2xl border border-gray-700 px-5 py-4 text-sm text-gray-400">
+              <MapPin className="h-5 w-5 shrink-0 text-primary" />
+              Operated by SRK Industries
+            </div>
           </div>
         </div>
       </div>
-    </div>
+    </main>
   );
 }
-  

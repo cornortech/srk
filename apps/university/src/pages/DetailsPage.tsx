@@ -83,8 +83,11 @@ export function CourseDetails() {
           <div>
             <div className="flex items-center mb-4">
               <Avatar
-                src={getUniversityAssetUrl(course?.instructor.avatar)}
-                className="w-16 h-16 mr-4"
+                src={course.instructor.avatar}
+                name={course.instructor.name}
+                className="mr-4 h-20 w-20 shrink-0 border-2 border-primary/40"
+                imgProps={{ className: "object-cover" }}
+                alt={course.instructor.name}
               />
               <div>
                 <h3 className="text-xl font-semibold">

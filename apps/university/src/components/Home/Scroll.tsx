@@ -3,11 +3,6 @@
 import React, { useEffect, useState } from "react";
 import { cn } from "../../lib/utils";
 
-const userImages = [
-  "https://img.freepik.com/premium-vector/reddit-logo_578229-207.jpg",
-  "https://static.vecteezy.com/system/resources/previews/019/493/250/non_2x/discord-logo-discord-icon-discord-symbol-free-free-vector.jpg",
-];
-
 function formatDate(dateStr: string): string {
   try {
     return new Intl.DateTimeFormat("en-US", {
@@ -34,6 +29,7 @@ export const InfiniteMovingCards = ({
     theme: string;
     date: string;
     title: string;
+    avatar?: string;
   }[];
   direction?: "left" | "right";
   speed?: "fast" | "normal" | "slow";
@@ -105,16 +101,37 @@ export const InfiniteMovingCards = ({
             <blockquote className="flex flex-col gap-y-2 items-start">
               <div className="relative z-20 mt-2 flex flex-row items-center">
                 <div className="flex items-start gap-x-2">
-                  <img
-                    className="w-[30px] h-[30px] rounded-full"
-                    src={userImages[itemIdx % userImages.length]}
-                    alt=""
-                    width={30}
-                    height={30}
-                    loading="lazy"
-                    decoding="async"
-                  />
+                  {item.avatar ? (
+                    <img
+                      className="h-12 w-12 rounded-full border-2 border-primary/40 object-cover"
+                      src={item.avatar}
+                      alt={`${item.name} profile`}
+                      width={48}
+                      height={48}
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  ) : (
+                    <span
+                      role="img"
+                      aria-label={`${item.name} initials`}
+                      className="flex h-12 w-12 items-center justify-center rounded-full border-2 border-primary/40 bg-primary/15 text-sm font-semibold text-primary"
+                    >
+                      {item.name
+                        .split(/\s+/)
+                        .map((part) => part[0])
+                        .slice(0, 2)
+                        .join('')
+                        .toUpperCase()}
+                    </span>
+                  )}
                   <div className="flex flex-col items-start">
+                    <span className="text-sm font-semibold text-neutral-800 dark:text-white">
+                      {item.name}
+                    </span>
+                    <span className="text-xs text-neutral-500 dark:text-gray-400">
+                      {item.title}
+                    </span>
                     <span className="text-xs leading-[1.6] font-normal text-neutral-500 dark:text-gray-400">
                       {formatDate(item.date)}
                     </span>

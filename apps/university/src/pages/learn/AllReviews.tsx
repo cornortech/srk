@@ -2,6 +2,16 @@ import { ArrowLeft, Star, Quote } from "lucide-react";
 import { useAOS } from "../../lib/aos";
 import { Link } from "react-router-dom";
 
+const learnerImages = [
+  "/gallery/Screenshot 2026-11-27 at 13.39.33.png",
+  "/gallery/Screenshot 2026-11-27 at 13.40.54.png",
+  "/gallery/Screenshot 2026-11-27 at 13.41.49.png",
+  "/gallery/Screenshot 2026-11-27 at 13.42.06.png",
+  "/gallery/Screenshot 2026-11-27 at 13.43.32.png",
+  "/gallery/Screenshot 2026-11-27 at 13.44.54.png",
+  "/gallery/Screenshot 2026-11-27 at 13.45.28.png",
+];
+
 const allReviews = [
   { quote: "Kickstarted my creativity! The Basic Package at THE SRK UNIVERSITY is fantastic! Photoshop helped me edit stunning photos for my business's social media. Illustrator made logo design easy and fun. Communication Skills boosted my client pitches. The platform's clear videos and user-friendly design made learning a breeze. Perfect for beginners!", name: "Rohit Chettri", package: "Basic Package", date: "June 2025", rating: 5 },
   { quote: "Great start to design! I love the Basic Package! Photoshop's editing tools let me create posters for events. Illustrator taught me vector art for digital illustrations. Communication Skills improved my meeting confidence. THE SRK UNIVERSITY is intuitive, with engaging lessons that work on any device. A must for new designers!", name: "Arjun Thapa", package: "Basic Package", date: "April 2025", rating: 5 },
@@ -103,11 +113,19 @@ export default function AllReviewsPage() {
 
                   {/* Author */}
                   <div className="pt-4 border-t border-white/[0.06] flex items-center justify-between gap-3">
-                    <div>
-                      <p className="text-white font-semibold text-sm">{review.name}</p>
-                      <span className={`inline-flex mt-1 px-2 py-0.5 rounded-full border text-[10px] font-medium ${packageColors[review.package] || "border-white/15 text-white/30"}`}>
-                        {review.package}
-                      </span>
+                    <div className="flex items-center gap-3">
+                      <img
+                        src={learnerImages[i % learnerImages.length]}
+                        alt={`${review.name}, SRK University learner`}
+                        className="h-12 w-12 rounded-full border-2 border-primary/40 object-cover"
+                        loading="lazy"
+                      />
+                      <div>
+                        <p className="text-white font-semibold text-sm">{review.name}</p>
+                        <span className={`inline-flex mt-1 px-2 py-0.5 rounded-full border text-[10px] font-medium ${packageColors[review.package] || "border-white/15 text-white/30"}`}>
+                          {review.package}
+                        </span>
+                      </div>
                     </div>
                     <p className="text-white/25 text-xs shrink-0">{review.date}</p>
                   </div>

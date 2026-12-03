@@ -35,7 +35,7 @@ const pillars = [
   {
     icon: <Shield className="w-6 h-6" />,
     title: 'A Platform You Can Trust',
-    body: 'SRK University operates under SRK Group Private Limited, a registered corporate entity. The platform launched officially in February 2025 following months of curriculum development and infrastructure testing. Every course has been reviewed for quality, accuracy, and practical applicability before it reaches students.',
+    body: 'SRK University operates under SRK Industries Pvt. Ltd., a registered corporate entity. The platform launched officially in February 2025 following months of curriculum development and infrastructure testing. Every course has been reviewed for quality, accuracy, and practical applicability before it reaches students.',
   },
   {
     icon: <Award className="w-6 h-6" />,

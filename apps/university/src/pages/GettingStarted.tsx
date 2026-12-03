@@ -62,7 +62,7 @@ export const GettingStarted = () => {
     {
       number: 10,
       title: 'Earn Certificate',
-      description: 'Receive your industry-recognized certificate upon course completion.',
+      description: 'Receive your course completion certificate within 7 days of finishing the course.',
       icon: '🏆'
     },
   ];
@@ -162,7 +162,7 @@ export const GettingStarted = () => {
           <CardBody className="text-center">
             <h2 className="text-2xl font-bold mb-4 text-primary">Need Help Getting Started?</h2>
             <p className="text-textPrimary/70 mb-6">
-              Our support team is available 24/7 to help you with any questions
+              Our support team is available every day from 7 AM to 11 PM to help you with any questions
             </p>
             <div className="flex gap-4 justify-center flex-wrap">
               <Link to="/contact">

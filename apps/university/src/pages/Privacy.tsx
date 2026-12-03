@@ -326,7 +326,7 @@ const PrivacyRefundPolicy: React.FC = () => {
 
       <h2 className="text-xl font-semibold">Privacy Policy</h2>
       <p>
-        SRK Group Private Limited ("we", "us", or "our") operates
+        SRK Industries Pvt. Ltd. ("we", "us", or "our") operates
         thesrkuniversity.com (the "Site"). We are committed to protecting
         your privacy. This Privacy Policy explains how we collect, use,
         disclose, and safeguard your personal information when you visit or
@@ -539,7 +539,7 @@ const PrivacyRefundPolicy: React.FC = () => {
         </a>{" "}
         to request assistance. Refund requests are evaluated on a
         case-by-case basis and are granted solely at the discretion of SRK
-        Group Private Limited.
+        Industries Pvt. Ltd.
       </p>
 
       <Divider className="my-4" />

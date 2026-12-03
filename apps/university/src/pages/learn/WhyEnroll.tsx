@@ -17,7 +17,7 @@ const faqs = [
   { q: "Can I access courses from a mobile device?", a: "Yes. The SRK University platform is fully responsive and works across desktop, tablet, and mobile devices. Many students complete significant portions of their learning during commutes and short breaks." },
   { q: "How long does access to the courses last?", a: "Course access is provided for 120 days from the date of purchase. This gives you a substantial window to complete your programme at a comfortable pace." },
   { q: "Are the instructors available to answer my questions?", a: "Beyond the community support channels, students gain direct live access to SRK University instructors from Month 4 of their journey. This is one of the most valued features of the programme." },
-  { q: "Is SRK University a legitimate, registered institution?", a: "Yes. SRK University operates under SRK Group Private Limited, a registered corporate entity. The platform launched officially in February 2025 and has since trained over 100,000 students." },
+  { q: "Is SRK University a legitimate, registered institution?", a: "Yes. SRK University operates under SRK Industries Pvt. Ltd., a registered corporate entity. The platform launched officially in February 2025 and has since trained over 100,000 students." },
 ];
 
 const learningPath = [

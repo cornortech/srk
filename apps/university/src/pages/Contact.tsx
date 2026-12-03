@@ -1,5 +1,6 @@
 import React from 'react';
 import { Card, CardBody, Link } from '@nextui-org/react';
+import { Link as RouterLink } from 'react-router-dom';
 import {
   Mail,
   Phone,
@@ -143,7 +144,7 @@ export default function ContactPage() {
                       <small className="block text-xs text-gray-400">
                         Support hours
                       </small>
-                      Sunday–Friday, 9:00 AM–6:00 PM
+                      Every day, 7:00 AM–11:00 PM
                     </span>
                   </div>
                   <div className="flex items-center gap-3 text-gray-200">
@@ -191,10 +192,62 @@ export default function ContactPage() {
 
             <div className="flex items-center gap-3 rounded-2xl border border-gray-700 px-5 py-4 text-sm text-gray-400">
               <MapPin className="h-5 w-5 shrink-0 text-primary" />
-              Operated by SRK Industries
+              Operated by SRK Industries Pvt. Ltd. (OCR Reg. No. 357208)
             </div>
           </div>
         </div>
+
+        <section className="mt-12 grid gap-6 md:grid-cols-3">
+          {[
+            {
+              title: 'Course and account help',
+              body: 'Problems logging in, a course that will not open, a video that will not play, or questions about what your plan includes. Tell us your registered email address, the course and lesson you were on, and the device and browser you are using, so we can reproduce the problem quickly.',
+            },
+            {
+              title: 'Payments and enrollment',
+              body: 'Questions about plans, payment verification, or a payment that has not been matched to your account yet. Include your registered email address, the payment method (bank transfer, eSewa or Khalti), the amount and date, and a screenshot of your receipt.',
+            },
+            {
+              title: 'Partnerships and feedback',
+              body: 'Schools, businesses and creators who want to work with us, people interested in teaching a course, and anyone with suggestions for new courses or articles. We read every message and use your feedback to decide what to build next.',
+            },
+          ].map((item) => (
+            <Card key={item.title} className="border border-white/5 bg-bgSecondary text-textPrimary">
+              <CardBody className="p-6">
+                <h2 className="mb-3 text-xl font-bold text-primary">{item.title}</h2>
+                <p className="leading-7 text-gray-300">{item.body}</p>
+              </CardBody>
+            </Card>
+          ))}
+        </section>
+
+        <section className="mt-12 space-y-4 leading-7 text-gray-300">
+          <h2 className="text-2xl font-bold text-textPrimary">Before you write to us</h2>
+          <p>
+            Many common questions, such as how to reset your password, how
+            payment verification works, and where to find your courses, are
+            already answered on our{' '}
+            <RouterLink to="/faq" className="text-primary hover:underline">FAQ page</RouterLink>{' '}
+            and in the{' '}
+            <RouterLink to="/help" className="text-primary hover:underline">Help Center</RouterLink>.
+            Checking there first is often the fastest way to get an answer.
+          </p>
+          <p>
+            We reply to messages in the order they arrive. Our support team is
+            available every day from 7 AM to 11 PM (Nepal time). Please send each question
+            once; sending the same message through several channels does not
+            make the reply faster. For your safety, we will never ask for your
+            password, and you should never send it to anyone claiming to be
+            from SRK University.
+          </p>
+          <p>
+            Looking for free learning material? Our{' '}
+            <RouterLink to="/articles" className="text-primary hover:underline">Articles</RouterLink>{' '}
+            section has step-by-step guides on design, video editing, digital
+            marketing, communication and career skills, open to everyone
+            without an account.
+          </p>
+        </section>
       </div>
     </main>
   );

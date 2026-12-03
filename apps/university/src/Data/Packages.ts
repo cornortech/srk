@@ -33,7 +33,7 @@ export const packages: IPackage[] = [
         strikethrough: true,
       },
       {
-        name: "24/7 exclusive, dedicated support system",
+        name: "Dedicated support every day, 7 AM to 11 PM",
         included: false,
         strikethrough: true,
       },
@@ -58,7 +58,7 @@ export const packages: IPackage[] = [
     features: [
       { name: "Access to 5 courses", included: true },
       { name: "Course completion certificate", included: true },
-      { name: "24/7 exclusive, dedicated support system", included: true },
+      { name: "Dedicated support every day, 7 AM to 11 PM", included: true },
       { name: "5+ Pro tips and mentorship", included: true },
       {
         name: "Complimentary access to advanced training systems",
@@ -89,7 +89,7 @@ export const packages: IPackage[] = [
         name: "Complimentary access to advanced training systems",
         included: true,
       },
-      { name: "24/7 exclusive, dedicated support system", included: true },
+      { name: "Dedicated support every day, 7 AM to 11 PM", included: true },
       {
         name: "Personalized coaching sessions by distinguished, certified coaches",
         included: true,
@@ -119,7 +119,7 @@ export const packages: IPackage[] = [
         name: "Complimentary access to advanced training systems",
         included: true,
       },
-      { name: "24/7 exclusive, dedicated support system", included: true },
+      { name: "Dedicated support every day, 7 AM to 11 PM", included: true },
       { name: "10+ Pro tips and mentorship", included: true },
       {
         name: "Personalized coaching sessions by distinguished, certified coaches",

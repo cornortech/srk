@@ -198,7 +198,7 @@ export default function AboutPage() {
             </a>
           </div>
           <p className="mt-6 text-sm text-gray-400">
-            Operated by SRK Industries
+            Operated by SRK Industries Pvt. Ltd. (OCR Reg. No. 357208)
           </p>
         </section>
       </article>

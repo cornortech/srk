@@ -4,8 +4,8 @@ export const Features = () => {
   const features = [
     {
       icon: Award,
-      title: 'Industry-Recognized Certificates',
-      description: 'Earn certificates valued by employers across industries, demonstrating your verified skills and knowledge.'
+      title: 'Course Completion Certificates',
+      description: 'Receive a course completion certificate within 7 days of finishing a course, which you can add to your resume and professional profiles.'
     },
     {
       icon: Users,
@@ -71,7 +71,7 @@ export const Features = () => {
           
           <div className="space-y-4">
             {[
-              '24/7 customer support via email, chat, and phone',
+              'Customer support by email and phone, every day from 7 AM to 11 PM',
               'Flexible payment options for all budgets',
               'No hidden fees - transparent pricing',
               'Live webinars and interactive Q&A sessions',

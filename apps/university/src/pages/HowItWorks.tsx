@@ -61,7 +61,7 @@ export const HowItWorks = () => {
     {
       number: 6,
       title: 'Complete & Earn',
-      description: 'Finish assignments, pass assessments, and earn your industry-recognized certificate.',
+      description: 'Finish assignments, pass assessments, and receive your course completion certificate within 7 days.',
       details: [
         'Track completion progress',
         'Pass final assessment',
@@ -98,8 +98,8 @@ export const HowItWorks = () => {
       icon: '📈'
     },
     {
-      title: '24/7 Support',
-      description: 'Get help whenever you need it from our dedicated support team.',
+      title: 'Support Every Day',
+      description: 'Get help from our dedicated support team every day from 7 AM to 11 PM.',
       icon: '💬'
     },
   ];

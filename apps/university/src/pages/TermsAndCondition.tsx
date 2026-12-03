@@ -287,8 +287,8 @@ const TermsAndConditions: React.FC = () => {
         <a href="https://thesrkuniversity.com" className="underline">
           thesrkuniversity.com
         </a>{" "}
-        (the "Site"), which is owned and operated by SRK Group Private
-        Limited ("SRK University", "the Company", "we", "us", or "our").
+        (the "Site"), which is owned and operated by SRK Industries Pvt.
+        Ltd. ("SRK University", "the Company", "we", "us", or "our").
       </p>
       <p className="mt-4">
         By accessing or using this website, you accept these Terms and
@@ -423,8 +423,8 @@ const TermsAndConditions: React.FC = () => {
           srkcaregroup@gmail.com
         </a>{" "}
         to request assistance. Refund requests are evaluated on a
-        case-by-case basis and granted solely at the discretion of SRK Group
-        Private Limited.
+        case-by-case basis and granted solely at the discretion of SRK Industries
+        Pvt. Ltd.
       </p>
 
       <Divider className="my-4" />

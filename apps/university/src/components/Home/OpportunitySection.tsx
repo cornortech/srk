@@ -7,7 +7,7 @@ export default function OpportunitySection() {
     "Access to 10 professional courses",
     "Course completion certificates",
     "Advanced learning resources",
-    "24/7 learner support",
+    "Learner support every day, 7 AM to 11 PM",
     "Personalized coaching sessions",
     "Expert mentorship",
     "Live learning sessions",

@@ -19,7 +19,7 @@ const plans = [
     features: [
       "Access to 5 courses",
       "Course completion certificate",
-      "24/7 exclusive, dedicated support system",
+      "Dedicated support every day, 7 AM to 11 PM",
       "5+ Pro tips and mentorship",
       "Complimentary access to advanced training systems",
     ],
@@ -32,7 +32,7 @@ const plans = [
       "Access to 7 courses",
       "Course completion certificate",
       "Complimentary access to advanced training systems",
-      "24/7 exclusive, dedicated support system",
+      "Dedicated support every day, 7 AM to 11 PM",
       "Personalized coaching sessions by certified coaches",
       "7+ Pro tips and mentorship",
       "Live Session",
@@ -46,7 +46,7 @@ const plans = [
       "Access to 10 courses",
       "Course completion certificate",
       "Complimentary access to advanced training systems",
-      "24/7 exclusive, dedicated support system",
+      "Dedicated support every day, 7 AM to 11 PM",
       "10+ Pro tips and mentorship",
       "Personalized coaching sessions by certified coaches",
       "Live Session",
@@ -58,10 +58,10 @@ const plans = [
 
 const whyChoose = [
   { icon: <BookOpen className="w-5 h-5" />, title: "Structured Curriculum", body: "Every course is built from foundational to advanced, with no gaps or assumptions. You learn the right way from the start." },
-  { icon: <Headphones className="w-5 h-5" />, title: "24/7 Dedicated Support", body: "Available in Standard, Premium, and PRO plans. Your questions get answered around the clock by a team that knows the material." },
+  { icon: <Headphones className="w-5 h-5" />, title: "Dedicated Support", body: "Available in Standard, Premium, and PRO plans. Our team answers your questions every day from 7 AM to 11 PM." },
   { icon: <Users className="w-5 h-5" />, title: "Community Access", body: "Every plan includes access to the SRK University community — a network of learners and mentors progressing alongside you." },
   { icon: <Clock className="w-5 h-5" />, title: "Self-Paced Learning", body: "No deadlines, no rigid schedules. Learn when it works for you and revisit lessons as many times as you need." },
-  { icon: <Award className="w-5 h-5" />, title: "Completion Certificates", body: "Every plan includes verifiable course completion certificates that demonstrate your skills to employers and clients." },
+  { icon: <Award className="w-5 h-5" />, title: "Completion Certificates", body: "Every plan includes a course completion certificate, issued within 7 days of finishing a course." },
   { icon: <Zap className="w-5 h-5" />, title: "Constantly Updated", body: "New courses and skills are added regularly. Your enrolment grows with the platform — not frozen at the point of purchase." },
 ];
 

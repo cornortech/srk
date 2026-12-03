@@ -14,7 +14,7 @@ export const Help = () => {
       icon: Mail,
       title: 'Email Support',
       description: 'Get detailed help via email within 24 hours',
-      link: 'mailto:support@srkuniversity.com'
+      link: 'mailto:srkcaregroup@gmail.com'
     },
     {
       icon: MessageSquare,
@@ -37,11 +37,15 @@ export const Help = () => {
     },
     {
       question: 'How do I access my courses?',
-      answer: 'After enrollment, go to your dashboard and click "My Courses" to access all course materials.'
+      answer: 'After enrollment, log in, open your dashboard and select "Courses" in the menu to open every course in your plan.'
     },
     {
-      question: 'How do I download certificates?',
-      answer: 'Once you complete a course, your certificate is available in your dashboard under "My Certificates".'
+      question: 'How do I get my certificate?',
+      answer: 'When you complete a course, your course completion certificate is issued within 7 days. If you have not received it after 7 days, contact support with your registered email address and the course name.'
+    },
+    {
+      question: 'My payment is done but my courses are locked',
+      answer: 'Payments are verified manually by our team, usually within 1 day. If your courses are still locked after that, contact us with your registered email address and a copy of your payment receipt.'
     },
     {
       question: 'Can I change my course selection?',
@@ -49,7 +53,7 @@ export const Help = () => {
     },
     {
       question: 'How do payments work?',
-      answer: 'We accept cards, digital wallets, and bank transfers. All transactions are secure and encrypted.'
+      answer: 'You can pay by bank transfer or with eSewa or Khalti by scanning the QR code shown during sign-up, then upload your payment receipt so we can match it to your account.'
     },
     {
       question: 'What if I have technical issues?',
@@ -103,12 +107,12 @@ export const Help = () => {
                 <a href="tel:+977976922301" className="text-primary font-bold text-2xl hover:text-textPrimary transition-colors">
                   +977 976-9223013
                 </a>
-                <p className="text-textPrimary/40 text-sm mt-2">Available Monday-Sunday, 9 AM - 9 PM</p>
+                <p className="text-textPrimary/40 text-sm mt-2">Available every day, 7 AM - 11 PM</p>
               </div>
               <div className="text-center">
                 <p className="text-textPrimary/50 mb-2 text-sm uppercase tracking-widest font-bold">Email</p>
-                <a href="mailto:support@srkuniversity.com" className="text-primary font-bold text-2xl hover:text-textPrimary transition-colors">
-                  support@srkuniversity.com
+                <a href="mailto:srkcaregroup@gmail.com" className="text-primary font-bold text-2xl hover:text-textPrimary transition-colors">
+                  srkcaregroup@gmail.com
                 </a>
                 <p className="text-textPrimary/40 text-sm mt-2">Response within 24 hours</p>
               </div>

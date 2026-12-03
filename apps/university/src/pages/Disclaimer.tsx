@@ -89,12 +89,12 @@ const DisclaimerPage = () => {
           <p className="text-gray-300 leading-relaxed">
             Pay the amount through TheSRKUniversity.com payment system or you
             can pay through the affiliate link, but the money should be received
-            in the account of SRK Group Private Limited only. If you pay the
+            in the account of SRK Industries Pvt. Ltd. only. If you pay the
             amount on any other suspicious links, it is not our responsibility.
             It's your own loss. Because we are well aware of the scams, frauds,
             and phishing happening in the age of the Internet. Pay the amount
             only after making sure that the account in which the amount is being
-            transferred is the official account of SRK Group Private Limited.
+            transferred is the official account of SRK Industries Pvt. Ltd.
           </p>
         </section>
 
@@ -151,7 +151,7 @@ const DisclaimerPage = () => {
           </h2>
           <p className="text-gray-300 leading-relaxed">
             All content provided on The SRK University website is copyrighted
-            material owned by SRK Group Private Limited. Unauthorized
+            material owned by SRK Industries Pvt. Ltd. Unauthorized
             distribution, reproduction, or sale of any content, including
             courses and materials, is strictly prohibited and may result in
             legal action. Any defamation or misuse of our courses is also
@@ -170,7 +170,7 @@ const DisclaimerPage = () => {
             in a way that portrays The SRK University in a negative light, it is
             the viewers' responsibility to distinguish between genuine and
             misleading promotions. Please remain vigilant and alert to such
-            activities. SRK Group Private Limited will not be held responsible
+            activities. SRK Industries Pvt. Ltd. will not be held responsible
             for any consequences arising from such actions.
           </p>
         </section>
@@ -182,7 +182,7 @@ const DisclaimerPage = () => {
           <p className="text-gray-300 leading-relaxed">
             All trademarks, service marks, trade names, logos, and other
             intellectual property used on The SRK University website are the
-            property of SRK Group Private Limited. Unauthorized use of these
+            property of SRK Industries Pvt. Ltd. Unauthorized use of these
             trademarks is prohibited and may violate trademark laws.
           </p>
         </section>
@@ -252,7 +252,7 @@ const DisclaimerPage = () => {
             you posting or spreading false information through social media apps
             or sites such as Facebook, Instagram, etc., or by any other means,
             including human communication or any misleading guidance by any
-            other person, against SRK Group Private Limited and
+            other person, against SRK Industries Pvt. Ltd. and
             TheSRKuniversity.com, which could harm the company or negatively
             affect its image, we will be compelled to take action against you
             based on Section 306 of the National Penal Code, which classifies
@@ -281,8 +281,8 @@ const DisclaimerPage = () => {
           <p className="text-gray-300 leading-relaxed">
             TheSRKuniversity.com is not a web portal for any physical
             universities in the world. TheSRKuniversity.com is an e-learning
-            platform, independently owned and operated by SRK Group Private
-            Limited. The SRK University is an e-learning platform determined to
+            platform, independently owned and operated by SRK Industries Pvt.
+            Ltd. The SRK University is an e-learning platform determined to
             provide quality education. By using our website and services, you
             agree to the terms outlined in this disclaimer. If you have any
             questions, please contact us at [contact email]. Thank you for

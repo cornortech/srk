@@ -15,7 +15,7 @@ export default function AboutPage() {
           </h1>
           <p className="mx-auto max-w-2xl text-lg leading-8 text-gray-300">
             SRK University is an online education platform operated by SRK
-            Industries. We help learners build practical knowledge through
+            Industries Pvt. Ltd. We help learners build practical knowledge through
             structured courses and digital learning resources.
           </p>
         </header>
@@ -48,6 +48,63 @@ export default function AboutPage() {
             </div>
           </CardBody>
         </Card>
+
+        <section className="mb-8 space-y-4 leading-7 text-gray-300">
+          <h2 className="text-2xl font-bold text-primary">Our Story</h2>
+          <p>
+            The SRK University started from a simple observation: many young
+            people in Nepal want to work in design, video, marketing and other
+            digital fields, but most of the learning material available to them
+            is either too theoretical or scattered across random videos with no
+            clear order. They know a skill is valuable, but not where to start
+            or what to learn next.
+          </p>
+          <p>
+            After months of curriculum development and testing, we launched the
+            platform officially in February 2025 from Modi-2, Parbat. Our
+            approach is to teach one practical skill at a time, in a clear order,
+            using the same tools professionals use at work: Adobe Premiere Pro,
+            Photoshop, After Effects and InDesign, DaVinci Resolve, and the
+            everyday tools of digital marketing.
+          </p>
+          <p>
+            Every course is planned by instructors who use these tools in their
+            own work. Lessons are recorded so learners can study around school,
+            jobs and family, and repeat anything that was difficult the first
+            time. Alongside the paid courses, we publish free, in-depth articles
+            so that anyone can start learning before they spend any money.
+          </p>
+        </section>
+
+        <section className="mb-8">
+          <h2 className="mb-5 text-2xl font-bold text-primary">What We Teach</h2>
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+            {[
+              { title: 'Premiere Pro Mastery', meta: 'Intermediate · about 10 weeks', text: 'Video editing from project setup to advanced techniques, cutting, transitions and export.' },
+              { title: 'Photoshop Essentials', meta: 'Beginner · about 8 weeks', text: 'Photo editing and retouching, layers, text and designing graphics for print and social media.' },
+              { title: 'Digital Marketing Mastery', meta: 'Intermediate · about 12 weeks', text: 'Search engine optimization, social media marketing, content and measuring campaign results.' },
+              { title: 'After Effects for Motion Graphics', meta: 'Advanced · about 12 weeks', text: 'Keyframe animation, motion design principles and advanced motion graphics workflows.' },
+              { title: 'Graphic Design Foundations', meta: 'Beginner · about 14 weeks', text: 'Design principles, typography and layout, colour and building a consistent brand.' },
+              { title: 'DaVinci Resolve Basics', meta: 'Beginner · about 10 weeks', text: 'Editing, colour correction and audio basics in a free professional editing tool.' },
+              { title: 'Adobe InDesign', meta: 'Beginner · about 8 weeks', text: 'Multi-page layouts such as brochures, magazines and reports, master pages and print preparation.' },
+              { title: 'Communication Skills', meta: 'Beginner · about 6 weeks', text: 'Verbal, non-verbal and written communication, active listening and public speaking.' },
+            ].map((course) => (
+              <Card key={course.title} className="bg-bgSecondary text-textPrimary">
+                <CardBody className="p-5">
+                  <h3 className="font-semibold">{course.title}</h3>
+                  <p className="mt-1 text-xs uppercase tracking-wider text-primary">{course.meta}</p>
+                  <p className="mt-2 text-sm leading-6 text-gray-400">{course.text}</p>
+                </CardBody>
+              </Card>
+            ))}
+          </div>
+          <p className="mt-4 text-sm leading-6 text-gray-400">
+            Want to try our teaching style first? Read our free{' '}
+            <Link to="/articles" className="text-primary hover:underline">articles and guides</Link>{' '}
+            on design, video editing, digital marketing, AI tools, communication
+            and career skills. No account is needed.
+          </p>
+        </section>
 
         <section className="mb-8">
           <h2 className="mb-5 text-2xl font-bold text-primary">
@@ -87,7 +144,7 @@ export default function AboutPage() {
           </div>
         </section>
 
-        <section className="mb-10">
+        <section id="team" className="mb-10 scroll-mt-32">
           <div className="mb-6 text-center">
             <p className="mb-2 text-sm font-semibold uppercase tracking-[0.2em] text-primary">
               Our People
@@ -111,20 +168,22 @@ export default function AboutPage() {
                 name: 'Mr. Krishna Ale Magar',
                 role: 'Video & Digital Marketing',
                 image: '/gallery/krishnaAle.webp',
-                description: 'Video production and digital growth instruction.',
+                description:
+                  'Teaches video production and digital marketing, including Premiere Pro, DaVinci Resolve, SEO and social media.',
               },
               {
                 name: 'Mr. Kushal Poudel',
                 role: 'Graphic Design Instructor',
                 image: '/gallery/kushalPoudel.jpg',
                 description:
-                  'Graphic design and professional visual education.',
+                  'Teaches graphic design, typography, colour and branding, with practical work in Photoshop and InDesign.',
               },
               {
                 name: 'Mr. Santosh Kunwar',
                 role: 'Motion Graphics Instructor',
                 image: '/gallery/santoshKunwar.avif',
-                description: 'Animation and motion graphics instruction.',
+                description:
+                  'Teaches animation and motion graphics in After Effects, from keyframes to complete motion design projects.',
               },
             ].map((person) => (
               <Card
@@ -151,6 +210,31 @@ export default function AboutPage() {
             ))}
           </div>
         </section>
+
+        <Card className="mb-8 bg-bgSecondary text-textPrimary">
+          <CardBody className="p-6 sm:p-8">
+            <h2 className="mb-4 text-2xl font-bold text-primary">
+              Company Information
+            </h2>
+            <dl className="grid grid-cols-1 gap-x-8 gap-y-3 text-sm sm:grid-cols-2">
+              {[
+                ['Legal name', 'SRK Industries Pvt. Ltd.'],
+                ['Registration', 'Office of the Company Registrar (OCR), Nepal, Reg. No. 357208'],
+                ['Address', 'Modi-2, Parbat, Nepal'],
+                ['Website', 'thesrkuniversity.com'],
+                ['Email', 'srkcaregroup@gmail.com'],
+                ['Phone', '+977 976-9223013'],
+                ['Support hours', 'Every day, 7:00 AM to 11:00 PM (Nepal time)'],
+                ['Launched', 'February 2025'],
+              ].map(([label, value]) => (
+                <div key={label}>
+                  <dt className="text-gray-500">{label}</dt>
+                  <dd className="text-gray-200">{value}</dd>
+                </div>
+              ))}
+            </dl>
+          </CardBody>
+        </Card>
 
         <Card className="mb-8 bg-bgSecondary text-textPrimary">
           <CardBody className="p-6 sm:p-8">

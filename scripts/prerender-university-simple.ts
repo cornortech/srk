@@ -28,19 +28,11 @@ const PAGES_TO_RENDER = [
   '/features',
   '/getting-started',
   '/help',
-  '/blog',
   '/articles',
   '/terms-and-conditions',
   '/privacy-policy',
   '/disclaimer',
   '/affiliate-terms',
-];
-
-// Blog post slugs
-const BLOG_SLUGS = [
-  'online-learning-future-education',
-  'digital-marketing-skills-2026',
-  'entrepreneurship-startup-guide',
 ];
 
 // Article slugs, sourced from the actual article data so this list can
@@ -52,7 +44,6 @@ function generateSitemap(): string {
   const staticEntries: Array<[string, string, string]> = [
     ['/', 'weekly', '1.0'],
     ['/articles', 'weekly', '0.9'],
-    ['/blog', 'weekly', '0.8'],
     ['/about', 'monthly', '0.8'],
     ['/features', 'monthly', '0.8'],
     ['/how-it-works', 'monthly', '0.8'],
@@ -67,9 +58,6 @@ function generateSitemap(): string {
   ];
 
   const dynamicEntries: Array<[string, string, string]> = [
-    ...BLOG_SLUGS.map(
-      (slug): [string, string, string] => [`/blog/${slug}`, 'monthly', '0.6']
-    ),
     ...ARTICLE_SLUGS.map(
       (slug): [string, string, string] => [`/articles/${slug}`, 'monthly', '0.7']
     ),
@@ -276,57 +264,6 @@ async function serveAndPrerender(): Promise<void> {
           }
         }
 
-        // Pre-render blog posts
-        console.log('\n📚 Blog Posts:');
-        for (const slug of BLOG_SLUGS) {
-          let pageInstance: Page | null = null;
-          try {
-            const pathname = `/blog/${slug}`;
-            const url = `${baseUrl}${pathname}`;
-            console.log(`  • Rendering ${pathname}...`);
-
-            pageInstance = await browser.newPage();
-
-            const response = await pageInstance.goto(url, {
-              waitUntil: 'networkidle2',
-              timeout: 10000,
-            });
-
-            if (!response || !response.ok()) {
-              throw new Error(`Navigation failed: ${response?.status()}`);
-            }
-
-            // Wait for content to be in DOM
-            await pageInstance.waitForFunction(
-              () => document.body.innerText.length > 100,
-              { timeout: 5000 }
-            );
-
-            await new Promise((r) => setTimeout(r, 1000));
-
-            const html = await pageInstance.content();
-
-            if (html.includes('<div id="root"></div>')) {
-              throw new Error('Page did not render - only got app shell');
-            }
-
-            await savePageAsStatic(pathname, html);
-            console.log(`    ✓ Saved (${html.length} bytes)`);
-          } catch (error) {
-            console.error(
-              `    ❌ Error: ${error instanceof Error ? error.message : String(error)}`
-            );
-          } finally {
-            if (pageInstance) {
-              try {
-                await pageInstance.close();
-              } catch (e) {
-                // ignore
-              }
-            }
-          }
-        }
-
         // Pre-render articles
         console.log('\n📰 Articles:');
         for (const slug of ARTICLE_SLUGS) {
@@ -390,7 +327,6 @@ async function serveAndPrerender(): Promise<void> {
         const pagesToInline = [
           '/',
           ...PAGES_TO_RENDER.filter((p) => p !== '/'),
-          ...BLOG_SLUGS.map((slug) => `/blog/${slug}`),
           ...ARTICLE_SLUGS.map((slug) => `/articles/${slug}`),
         ];
         for (const pathname of pagesToInline) {
@@ -427,10 +363,9 @@ async function serveAndPrerender(): Promise<void> {
         console.log('\n✨ Pre-rendering complete!\n');
         console.log('📊 Results:');
         console.log(`  ✓ Generated ${PAGES_TO_RENDER.length} static pages`);
-        console.log(`  ✓ Generated ${BLOG_SLUGS.length} blog post pages`);
         console.log(`  ✓ Generated ${ARTICLE_SLUGS.length} article pages`);
         console.log(
-          `  ✓ Total: ${PAGES_TO_RENDER.length + BLOG_SLUGS.length + ARTICLE_SLUGS.length} pages\n`
+          `  ✓ Total: ${PAGES_TO_RENDER.length + ARTICLE_SLUGS.length} pages\n`
         );
         console.log('🔍 Google crawler will now see:');
         console.log('  ✓ Fully rendered HTML with all React content');

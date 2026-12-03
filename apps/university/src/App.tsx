@@ -1,7 +1,7 @@
 import './App.css';
 import { lazy, Suspense } from 'react';
 import { QueryClientProvider, QueryClient } from '@tanstack/react-query';
-import { createBrowserRouter, RouterProvider } from 'react-router-dom';
+import { createBrowserRouter, Navigate, RouterProvider, useParams } from 'react-router-dom';
 import { Home } from './pages/Home';
 
 // Eagerly load layouts actually needed for the public homepage.
@@ -69,8 +69,6 @@ const SrkBonusFlow = lazy(() => import('./pages/affiliate/SrkBonusFlow'));
 const AdminSrkBonusFlow = lazy(() => import('./pages/admin/SrkBonusFlow'));
 const SrkBonusFlowAdminUser = lazy(() => import('./pages/admin/SrkBonusFlowAdminUser'));
 const TourTargetsPage = lazy(() => import('./pages/affiliate/TourTarget'));
-const Blog = lazy(() => import('./pages/Blog').then(m => ({ default: m.Blog })));
-const BlogPost = lazy(() => import('./pages/BlogPost').then(m => ({ default: m.BlogPost })));
 const FAQ = lazy(() => import('./pages/FAQ'));
 const Features = lazy(() => import('./pages/Features'));
 const GettingStarted = lazy(() => import('./pages/GettingStarted'));
@@ -108,6 +106,15 @@ const PageLoader = () => (
   </div>
 );
 
+// Old blog post URLs -> closest article (keep in sync with nginx).
+const BLOG_REDIRECTS: Record<string, string> = {
+  'online-learning-future-education': '/articles/how-online-learning-is-changing-higher-education',
+};
+const BlogRedirect = () => {
+  const { slug = '' } = useParams();
+  return <Navigate to={BLOG_REDIRECTS[slug] ?? '/articles'} replace />;
+};
+
 const queryClient = new QueryClient();
 
 const AppRouter = () => {
@@ -128,8 +135,9 @@ const AppRouter = () => {
         { path: '/about', element: <Suspense fallback={<PageLoader />}><AboutPage /></Suspense> },
         { path: '/contact', element: <Suspense fallback={<PageLoader />}><ContactPage /></Suspense> },
         { path: '/payment-gateway', element: <Suspense fallback={<PageLoader />}><PaymentGateway /></Suspense> },
-        { path: '/blog', element: <Suspense fallback={<PageLoader />}><Blog /></Suspense> },
-        { path: '/blog/:slug', element: <Suspense fallback={<PageLoader />}><BlogPost /></Suspense> },
+        // The blog was folded into Articles; nginx 301s these for crawlers.
+        { path: '/blog', element: <Navigate to="/articles" replace /> },
+        { path: '/blog/:slug', element: <BlogRedirect /> },
         { path: '/faq', element: <Suspense fallback={<PageLoader />}><FAQ /></Suspense> },
         { path: '/features', element: <Suspense fallback={<PageLoader />}><Features /></Suspense> },
         { path: '/getting-started', element: <Suspense fallback={<PageLoader />}><GettingStarted /></Suspense> },

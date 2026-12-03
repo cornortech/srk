@@ -8,7 +8,7 @@ export const Help = () => {
       icon: BookOpen,
       title: 'Documentation',
       description: 'Comprehensive guides and tutorials for all platform features',
-      link: '/blog'
+      link: '/articles'
     },
     {
       icon: Mail,
@@ -145,12 +145,12 @@ export const Help = () => {
             </Card>
           </Link>
 
-          <Link to="/blog">
+          <Link to="/articles">
             <Card className="bg-bgSecondary text-textPrimary h-full hover:ring-1 hover:ring-primary/50 transition-all">
               <CardBody className="p-8 text-center">
-                <span className="text-4xl block mb-4" role="img" aria-label="Blog">📚</span>
-                <h3 className="text-xl font-bold mb-2">Blog</h3>
-                <p className="text-textPrimary/60">Read helpful tips and guides</p>
+                <span className="text-4xl block mb-4" role="img" aria-label="Articles">📚</span>
+                <h3 className="text-xl font-bold mb-2">Articles</h3>
+                <p className="text-textPrimary/60">Free step-by-step guides on design, video, marketing and careers</p>
               </CardBody>
             </Card>
           </Link>

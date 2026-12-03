@@ -101,10 +101,10 @@ export function Footer() {
               </li>
               <li>
                 <Link
-                  to="/blog"
+                  to="/articles"
                   className="hover:text-white transition-colors"
                 >
-                  Blog
+                  Articles
                 </Link>
               </li>
               <li>

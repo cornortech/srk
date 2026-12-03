@@ -53,11 +53,6 @@ const PAGE_META: Record<string, { title: string; description: string }> = {
     description:
       "A step-by-step guide to creating your account and starting your first course at The SRK University.",
   },
-  "/blog": {
-    title: "Blog | SRK University",
-    description:
-      "Insights on online learning, digital skills, careers and entrepreneurship from The SRK University.",
-  },
   "/privacy-policy": {
     title: "Privacy and Refund Policy | SRK University",
     description:
@@ -91,7 +86,7 @@ export function canonicalPath(pathname: string): string {
 
 // Runs in the public layout on every navigation. Always points the
 // canonical at the current page (never at "/"), and sets title/description
-// for the pages listed above. Pages that call useSEO (articles, blog posts)
+// for the pages listed above. Pages that call useSEO (articles)
 // are not in PAGE_META, so their own title/description are left alone; the
 // canonical written here is the same URL they set.
 export function useRouteSEO() {
@@ -102,7 +97,7 @@ export function useRouteSEO() {
     const meta = PAGE_META[path];
     if (meta) {
       applySEO({ ...meta, path });
-    } else if (/^\/articles(\/|$)|^\/blog\/./.test(path)) {
+    } else if (/^\/articles(\/|$)/.test(path)) {
       // The page's own useSEO already set title/description.
       applySEO({ path });
     } else {

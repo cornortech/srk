@@ -1,9 +1,14 @@
 import { useParams, Link, Navigate } from "react-router-dom";
 import { useAOS } from "../lib/aos";
 import { useSEO } from "../lib/useSEO";
-import { ArrowLeft, Clock, BookOpen, ChevronRight } from "lucide-react";
+import { ArrowLeft, Clock, ChevronRight } from "lucide-react";
 import { allArticles } from "../data/articles";
 import type { ArticleBlock } from "../data/articles";
+import {
+  formatDate,
+  getArticleAuthor,
+  getArticleDates,
+} from "../data/articles/authors";
 
 function renderBlock(block: ArticleBlock, i: number) {
   if (block.type === "h2") {
@@ -107,6 +112,37 @@ export default function ArticlePage() {
 
   if (!article) return <Navigate to="/articles" replace />;
 
+  const author = getArticleAuthor(article.topicSlug);
+  const dates = getArticleDates(article.topicSlug);
+  const isPerson = author.id !== "srk-editorial";
+  const articleUrl = `https://thesrkuniversity.com/articles/${article.slug}`;
+  const structuredData = {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: article.title,
+    description: article.excerpt,
+    image: `https://thesrkuniversity.com${article.image}`,
+    datePublished: dates.published,
+    dateModified: dates.updated,
+    mainEntityOfPage: articleUrl,
+    author: isPerson
+      ? {
+          "@type": "Person",
+          name: author.name,
+          jobTitle: author.role,
+          url: "https://thesrkuniversity.com/about",
+          ...(author.linkedin ? { sameAs: [author.linkedin] } : {}),
+        }
+      : { "@type": "Organization", name: author.name, url: "https://thesrkuniversity.com/about" },
+    publisher: {
+      "@type": "Organization",
+      name: "The SRK University",
+      legalName: "SRK Industries Pvt. Ltd.",
+      url: "https://thesrkuniversity.com/",
+      logo: { "@type": "ImageObject", url: "https://thesrkuniversity.com/logo.png" },
+    },
+  };
+
   const related = allArticles
     .filter((a) => a.topicSlug === article.topicSlug && a.slug !== article.slug)
     .slice(0, 4);
@@ -138,16 +174,32 @@ export default function ArticlePage() {
             {article.excerpt}
           </p>
 
-          <div className="flex items-center gap-4 text-xs text-white/30">
-            <span className="flex items-center gap-1.5">
-              <Clock className="w-3.5 h-3.5" />
-              {article.readTime}
-            </span>
-            <span className="w-px h-3.5 bg-white/15" />
-            <span className="flex items-center gap-1.5">
-              <BookOpen className="w-3.5 h-3.5" />
-              SRK University
-            </span>
+          <div className="flex flex-wrap items-center gap-4">
+            <img
+              src={author.photo}
+              alt={author.name}
+              width={44}
+              height={44}
+              className="w-11 h-11 rounded-full object-cover bg-white/5"
+            />
+            <div className="text-sm">
+              <p className="text-white font-medium">
+                By {author.name}
+                <span className="text-white/40 font-normal"> · {author.role}</span>
+              </p>
+              <p className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-white/40 mt-1">
+                <span>
+                  Published <time dateTime={dates.published}>{formatDate(dates.published)}</time>
+                </span>
+                <span>
+                  Updated <time dateTime={dates.updated}>{formatDate(dates.updated)}</time>
+                </span>
+                <span className="flex items-center gap-1.5">
+                  <Clock className="w-3.5 h-3.5" />
+                  {article.readTime}
+                </span>
+              </p>
+            </div>
           </div>
 
         </div>
@@ -161,14 +213,46 @@ export default function ArticlePage() {
             {article.content.map((block, i) => renderBlock(block, i))}
           </article>
 
-          <div className="mt-16 pt-10 border-t border-white/[0.07] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
+          />
+
+          <aside className="mt-16 pt-10 border-t border-white/[0.07] flex flex-col sm:flex-row gap-5">
+            <img
+              src={author.photo}
+              alt={author.name}
+              width={80}
+              height={80}
+              loading="lazy"
+              className="w-20 h-20 rounded-full object-cover bg-white/5 shrink-0"
+            />
             <div>
-              <p className="text-xs text-white/25 uppercase tracking-widest mb-1.5">
-                Published by
+              <p className="text-xs text-white/30 uppercase tracking-widest mb-1.5">
+                About the author
               </p>
-              <p className="text-sm font-semibold text-white">SRK University</p>
-              <p className="text-xs text-white/35 mt-0.5">{article.topic}</p>
+              <p className="text-lg font-semibold text-white">{author.name}</p>
+              <p className="text-sm text-primary/80">{author.role}</p>
+              <p className="text-sm text-white/60 leading-relaxed mt-3">{author.bio}</p>
+              <div className="flex flex-wrap gap-4 mt-3 text-sm">
+                {author.linkedin && (
+                  <a
+                    href={author.linkedin}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-primary hover:underline"
+                  >
+                    LinkedIn profile
+                  </a>
+                )}
+                <Link to="/about#team" className="text-primary hover:underline">
+                  Meet our instructors
+                </Link>
+              </div>
             </div>
+          </aside>
+
+          <div className="mt-10 flex">
             <Link
               to="/articles"
               className="inline-flex items-center gap-2 px-5 py-2.5 border border-primary/30 text-primary/65 text-sm font-medium transition-all duration-200 hover:border-primary hover:bg-primary hover:text-black"

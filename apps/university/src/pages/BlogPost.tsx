@@ -3,6 +3,7 @@ import { ArrowLeft, User, Clock } from 'lucide-react';
 import { useEffect } from 'react';
 import { Card, CardBody } from '@nextui-org/react';
 import { PrimaryButton } from '../components/ReusableComponents';
+import { useSEO } from '../lib/useSEO';
 
 interface BlogPostType {
   id: string;
@@ -275,6 +276,12 @@ export const BlogPost = () => {
       navigate('/blog');
     }
   }, [post, navigate]);
+
+  useSEO({
+    title: post ? `${post.title} | SRK University` : 'Blog | SRK University',
+    description: post?.excerpt ?? 'Insights from The SRK University.',
+    path: post ? `/blog/${post.slug}` : '/blog',
+  });
 
   if (!post) {
     return null;

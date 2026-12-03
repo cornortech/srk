@@ -85,9 +85,15 @@ function LazySection({
   height?: string;
 }) {
   const ref = useRef<HTMLDivElement>(null);
-  const [visible, setVisible] = useState(false);
+  // The prerender crawl (Puppeteer, navigator.webdriver) never scrolls, so
+  // without this the static homepage HTML that Google sees contains only
+  // empty placeholders below the hero. Real visitors keep lazy loading.
+  const [visible, setVisible] = useState(
+    () => typeof navigator !== 'undefined' && navigator.webdriver === true
+  );
 
   useEffect(() => {
+    if (visible) return;
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {

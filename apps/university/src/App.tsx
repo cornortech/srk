@@ -137,6 +137,7 @@ const AppRouter = () => {
         { path: '/how-it-works', element: <Suspense fallback={<PageLoader />}><HowItWorks /></Suspense> },
         { path: '/affiliate-terms', element: <Suspense fallback={<PageLoader />}><AffiliateTerms /></Suspense> },
         { path: '/privacy-policy', element: <Suspense fallback={<PageLoader />}><PrivacyRefundPolicy /></Suspense> },
+        { path: '/terms-and-conditions', element: <Suspense fallback={<PageLoader />}><TermsAndConditions /></Suspense> },
         { path: '/termsAndCondition', element: <Suspense fallback={<PageLoader />}><TermsAndConditions /></Suspense> },
         { path: '/disclaimer', element: <Suspense fallback={<PageLoader />}><DisclaimerPage /></Suspense> },
         { path: '/learn/who-is-it-for', element: <Suspense fallback={<PageLoader />}><WhoIsItForPage /></Suspense> },

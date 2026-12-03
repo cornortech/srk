@@ -191,7 +191,7 @@ export function Footer() {
                 Disclaimer
               </Link>
               <Link
-                to="/termsAndCondition"
+                to="/terms-and-conditions"
                 className="hover:text-white transition-colors"
               >
                 Terms Of Use

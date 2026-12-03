@@ -74,6 +74,12 @@ export default function AboutPage() {
             time. Alongside the paid courses, we publish free, in-depth articles
             so that anyone can start learning before they spend any money.
           </p>
+          <p>
+            The SRK University was founded by Sandip Khadka, an entrepreneur
+            who wanted to help people gain the skills they need to stand
+            strong in today&apos;s competitive world. Since launch, more than
+            500 learners have studied with us across 9 courses.
+          </p>
         </section>
 
         <section className="mb-8">
@@ -159,10 +165,11 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {[
               {
-                name: 'SRK Leadership',
-                role: 'Chief Executive Officer',
+                name: 'Mr. Sandip Khadka',
+                role: 'Founder & CEO',
                 image: '/gallery/srkLeader.png',
-                description: 'Guiding the vision and growth of SRK University.',
+                description:
+                  'An entrepreneur who founded SRK University to give people the practical skills they need to compete in today\'s world.',
               },
               {
                 name: 'Mr. Krishna Ale Magar',
@@ -225,7 +232,9 @@ export default function AboutPage() {
                 ['Email', 'srkcaregroup@gmail.com'],
                 ['Phone', '+977 976-9223013'],
                 ['Support hours', 'Every day, 7:00 AM to 11:00 PM (Nepal time)'],
+                ['Founder & CEO', 'Sandip Khadka'],
                 ['Launched', 'February 2025'],
+                ['Learners taught', '500+ across 9 courses'],
               ].map(([label, value]) => (
                 <div key={label}>
                   <dt className="text-gray-500">{label}</dt>

@@ -28,7 +28,7 @@ export const authors: Record<string, Author> = {
     name: "Kushal Poudel",
     role: "Graphic Design Instructor",
     photo: "/gallery/kushalPoudel.jpg",
-    bio: "Kushal teaches graphic design at The SRK University, including layout, typography, colour and branding, and practical work in Photoshop and Adobe InDesign.",
+    bio: "Kushal teaches graphic design at The SRK University, including layout, typography, colour and branding, and practical work in Photoshop and Adobe InDesign. He also writes our guides on AI tools, communication and career skills for students.",
     linkedin: "",
   },
   "santosh-kunwar": {
@@ -57,9 +57,9 @@ export const topicAuthor: Record<string, string> = {
   "graphic-design": "kushal-poudel",
   "indesign": "kushal-poudel",
   "after-effects": "santosh-kunwar",
-  "ai-automation": "srk-editorial",
-  "communication": "srk-editorial",
-  "student-success": "srk-editorial",
+  "ai-automation": "kushal-poudel",
+  "communication": "kushal-poudel",
+  "student-success": "kushal-poudel",
 };
 
 // First published / last updated, taken from when each topic's articles

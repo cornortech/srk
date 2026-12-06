@@ -12,11 +12,13 @@ import { useAOS } from '../lib/aos';
 const LogoScroller = lazy(() => import('../components/Home/LogoScroll'));
 
 // Lazy-load everything below the fold to reduce initial JS execution
-const ComparisonSection = lazy(() =>
-  import('../components/Home/Comparison').then((m) => ({
-    default: m.ComparisonSection,
-  }))
-);
+// Hidden for AdSense review: the "$15,000+ vs $100" cost comparison reads as
+// an unverifiable money claim. Restore this import and the usage below to re-enable.
+// const ComparisonSection = lazy(() =>
+//   import('../components/Home/Comparison').then((m) => ({
+//     default: m.ComparisonSection,
+//   }))
+// );
 const ProvideSection = lazy(() =>
   import('../components/Home/WhatYouWillLearn').then((m) => ({
     default: m.ProvideSection,
@@ -178,9 +180,11 @@ export const Home = () => {
         </LazySection>
 
         {/* Below fold — lazy loaded when scrolled near */}
+        {/* Hidden for AdSense review (see note at the import above).
         <LazySection height="300px">
           <ComparisonSection />
         </LazySection>
+        */}
         <LazySection height="600px">
           <ProvideSection />
         </LazySection>

@@ -1,7 +1,8 @@
 import { Avatar, Accordion, AccordionItem, Image } from "@nextui-org/react";
 import { Clock, Users, Award, CheckCircle } from "lucide-react";
 import { Courses } from "../Data/CourseData";
-import { useNavigate, useParams } from "react-router-dom";
+import { Link, useNavigate, useParams } from "react-router-dom";
+import { authors } from "../data/articles/authors";
 import { AnimationButton } from "../components/AnimationButton";
 import { getUniversityAssetUrl } from "../lib/cdn";
 
@@ -9,6 +10,9 @@ export function CourseDetails() {
   const { courseId } = useParams();
   const course = Courses.find((c) => c.id === courseId);
   const navigate = useNavigate();
+  const instructorProfile = Object.values(authors).find(
+    (a) => a.name === course?.instructor.name.replace(/^Mr\.\s*/, "")
+  );
   
   const proPackageId = import.meta.env.VITE_PRO_PACKAGE_ID;
   if (!course) {
@@ -97,6 +101,21 @@ export function CourseDetails() {
               </div>
             </div>
             <p>{course?.instructor.bio}</p>
+            <div className="mt-3 flex flex-wrap gap-4 text-sm">
+              {instructorProfile?.linkedin && (
+                <a
+                  href={instructorProfile.linkedin}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-primary hover:underline"
+                >
+                  LinkedIn profile
+                </a>
+              )}
+              <Link to="/about#team" className="text-primary hover:underline">
+                Meet all instructors
+              </Link>
+            </div>
           </div>
         </div>
 

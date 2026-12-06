@@ -1,5 +1,5 @@
 import { Avatar, Accordion, AccordionItem, Image } from "@nextui-org/react";
-import { Clock, Users, Award, CheckCircle } from "lucide-react";
+import { Clock, Award, CheckCircle } from "lucide-react";
 import { Courses } from "../Data/CourseData";
 import { Link, useNavigate, useParams } from "react-router-dom";
 import { authors } from "../data/articles/authors";
@@ -36,13 +36,9 @@ export function CourseDetails() {
                   <Clock className="w-5 h-5 mr-2 text-primary" />
                   <span>{course?.duration}</span>
                 </div>
-                <div className="flex items-center mb-4 sm:mb-0">
-                  <Users className="w-5 h-5 mr-2 text-primary" />
-                  <span>{course?.students} students</span>
-                </div>
                 <div className="flex items-center">
                   <Award className="w-5 h-5 mr-2 text-primary" />
-                  <span>{course?.rating} rating</span>
+                  <span>{course?.level} level</span>
                 </div>
               </div>
             </div>

@@ -3,6 +3,7 @@
 <!DOCTYPE html>
 <html lang="en" class="dark" style="color-scheme: dark">
   <head>
+    <meta name="google-adsense-account" content="ca-pub-4699443071845718" />
     <!-- Preload LCP hero image for fastest possible paint. Deliberately a
          single fixed size, not responsive srcset/sizes: Chrome's preload
          scanner has to guess which srcset candidate a "100vw" sizes value
@@ -129,13 +130,9 @@
     -->
     <script>
       (function () {
-        // AdSense isn't approved yet and Auto ads is off — this script (and
-        // the ~190KB it pulls in behind it) is currently pure LCP/TBT cost
-        // with zero benefit, since no ads are being shown either way. Flip
-        // this back to true once you're approved and ready to monetize —
-        // everything else below (LCP-gated, crawl-safe loading) still works
-        // unchanged.
-        var ADSENSE_ENABLED = false;
+        // AdSense account: ca-pub-4699443071845718 (matches public/ads.txt).
+        // The script loads after LCP so it doesn't compete with first paint.
+        var ADSENSE_ENABLED = true;
         if (!ADSENSE_ENABLED) return;
         if (navigator.webdriver) return;
         var triggered = false;
@@ -145,7 +142,7 @@
           var loadAds = function () {
             var s = document.createElement('script');
             s.async = true;
-            s.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7145379318898250';
+            s.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4699443071845718';
             s.crossOrigin = 'anonymous';
             document.head.appendChild(s);
           };

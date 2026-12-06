@@ -175,13 +175,19 @@ export default function ArticlePage() {
           </p>
 
           <div className="flex flex-wrap items-center gap-4">
-            <img
-              src={author.photo}
-              alt={author.name}
-              width={44}
-              height={44}
-              className="w-11 h-11 rounded-full object-cover bg-white/5"
-            />
+            {author.photo ? (
+              <img
+                src={author.photo}
+                alt={author.name}
+                width={44}
+                height={44}
+                className="w-11 h-11 rounded-full object-cover bg-white/5"
+              />
+            ) : (
+              <div className="w-11 h-11 rounded-full bg-white/10 text-primary font-semibold text-sm flex items-center justify-center shrink-0">
+                {author.name.split(" ").map((w) => w[0]).join("")}
+              </div>
+            )}
             <div className="text-sm">
               <p className="text-white font-medium">
                 By {author.name}
@@ -219,14 +225,20 @@ export default function ArticlePage() {
           />
 
           <aside className="mt-16 pt-10 border-t border-white/[0.07] flex flex-col sm:flex-row gap-5">
-            <img
-              src={author.photo}
-              alt={author.name}
-              width={80}
-              height={80}
-              loading="lazy"
-              className="w-20 h-20 rounded-full object-cover bg-white/5 shrink-0"
-            />
+            {author.photo ? (
+              <img
+                src={author.photo}
+                alt={author.name}
+                width={80}
+                height={80}
+                loading="lazy"
+                className="w-20 h-20 rounded-full object-cover bg-white/5 shrink-0"
+              />
+            ) : (
+              <div className="w-20 h-20 rounded-full bg-white/10 text-primary font-semibold text-2xl flex items-center justify-center shrink-0">
+                {author.name.split(" ").map((w) => w[0]).join("")}
+              </div>
+            )}
             <div>
               <p className="text-xs text-white/30 uppercase tracking-widest mb-1.5">
                 About the author

@@ -182,15 +182,17 @@ export default function AboutPage() {
                 name: 'Mr. Kushal Poudel',
                 role: 'Graphic Design Instructor',
                 image: '/gallery/kushalPoudel.jpg',
+                linkedin: 'https://www.linkedin.com/in/kushalpoudelll',
                 description:
                   'Teaches graphic design, typography, colour and branding, with practical work in Photoshop and InDesign.',
               },
               {
-                name: 'Mr. Santosh Kunwar',
+                name: 'Mr. Sushil Poudel',
                 role: 'Motion Graphics Instructor',
-                image: '/gallery/santoshKunwar.avif',
+                image: '',
+                linkedin: 'https://www.linkedin.com/in/sushil-poudel-6a5765353',
                 description:
-                  'Teaches animation and motion graphics in After Effects, from keyframes to complete motion design projects.',
+                  'Teaches motion graphics and animation, with a focus on After Effects, keyframes and complete motion design projects.',
               },
             ].map((person) => (
               <Card
@@ -198,11 +200,17 @@ export default function AboutPage() {
                 className="overflow-hidden border border-white/5 bg-bgSecondary text-textPrimary"
               >
                 <div className="h-56 overflow-hidden bg-black/20">
-                  <img
-                    src={person.image}
-                    alt={person.name}
-                    className="h-full w-full object-cover object-center transition-transform duration-500 hover:scale-105"
-                  />
+                  {person.image ? (
+                    <img
+                      src={person.image}
+                      alt={person.name}
+                      className="h-full w-full object-cover object-center transition-transform duration-500 hover:scale-105"
+                    />
+                  ) : (
+                    <div className="flex h-full w-full items-center justify-center text-5xl font-bold text-primary/70">
+                      {person.name.replace('Mr. ', '').split(' ').map((w) => w[0]).join('')}
+                    </div>
+                  )}
                 </div>
                 <CardBody className="p-5">
                   <p className="text-xs font-semibold uppercase tracking-wider text-primary">
@@ -212,6 +220,16 @@ export default function AboutPage() {
                   <p className="mt-2 text-sm leading-6 text-gray-400">
                     {person.description}
                   </p>
+                  {person.linkedin && (
+                    <a
+                      href={person.linkedin}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mt-3 inline-block text-sm text-primary hover:underline"
+                    >
+                      LinkedIn profile
+                    </a>
+                  )}
                 </CardBody>
               </Card>
             ))}

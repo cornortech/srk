@@ -8,7 +8,7 @@ export interface Author {
   id: string;
   name: string;
   role: string;
-  photo: string;
+  photo: string; // leave "" to show initials
   bio: string;
   /** Full profile URL, e.g. https://www.linkedin.com/in/username. Leave empty to hide. */
   linkedin?: string;
@@ -29,15 +29,15 @@ export const authors: Record<string, Author> = {
     role: "Graphic Design Instructor",
     photo: "/gallery/kushalPoudel.jpg",
     bio: "Kushal teaches graphic design at The SRK University, including layout, typography, colour and branding, and practical work in Photoshop and Adobe InDesign. He also writes our guides on AI tools, communication and career skills for students.",
-    linkedin: "",
+    linkedin: "https://www.linkedin.com/in/kushalpoudelll",
   },
-  "santosh-kunwar": {
-    id: "santosh-kunwar",
-    name: "Santosh Kunwar",
+  "sushil-poudel": {
+    id: "sushil-poudel",
+    name: "Sushil Poudel",
     role: "Motion Graphics Instructor",
-    photo: "/gallery/santoshKunwar.avif",
-    bio: "Santosh teaches animation and motion graphics at The SRK University, with a focus on After Effects, keyframe animation and motion design workflows.",
-    linkedin: "",
+    photo: "",
+    bio: "Sushil teaches motion graphics and animation at The SRK University, with a focus on After Effects, keyframe animation and motion design workflows.",
+    linkedin: "https://www.linkedin.com/in/sushil-poudel-6a5765353",
   },
   "srk-editorial": {
     id: "srk-editorial",
@@ -56,7 +56,7 @@ export const topicAuthor: Record<string, string> = {
   "photoshop": "kushal-poudel",
   "graphic-design": "kushal-poudel",
   "indesign": "kushal-poudel",
-  "after-effects": "santosh-kunwar",
+  "after-effects": "sushil-poudel",
   "ai-automation": "kushal-poudel",
   "communication": "kushal-poudel",
   "student-success": "kushal-poudel",

@@ -227,6 +227,7 @@ export default function AboutPage() {
               {[
                 ['Legal name', 'SRK Industries Pvt. Ltd.'],
                 ['Registration', 'Office of the Company Registrar (OCR), Nepal, Reg. No. 357208'],
+                ['PAN', '621265334'],
                 ['Address', 'Modi-2, Parbat, Nepal'],
                 ['Website', 'thesrkuniversity.com'],
                 ['Email', 'srkcaregroup@gmail.com'],

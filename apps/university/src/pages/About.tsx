@@ -189,7 +189,7 @@ export default function AboutPage() {
               {
                 name: 'Mr. Sushil Poudel',
                 role: 'Motion Graphics Instructor',
-                image: '',
+                image: '/gallery/sushilPoudel.jpg',
                 linkedin: 'https://www.linkedin.com/in/sushil-poudel-6a5765353',
                 description:
                   'Teaches motion graphics and animation, with a focus on After Effects, keyframes and complete motion design projects.',

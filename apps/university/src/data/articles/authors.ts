@@ -35,7 +35,7 @@ export const authors: Record<string, Author> = {
     id: "sushil-poudel",
     name: "Sushil Poudel",
     role: "Motion Graphics Instructor",
-    photo: "",
+    photo: "/gallery/sushilPoudel.jpg",
     bio: "Sushil teaches motion graphics and animation at The SRK University, with a focus on After Effects, keyframe animation and motion design workflows.",
     linkedin: "https://www.linkedin.com/in/sushil-poudel-6a5765353",
   },

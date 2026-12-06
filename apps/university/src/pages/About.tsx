@@ -168,6 +168,7 @@ export default function AboutPage() {
                 name: 'Mr. Sandip Khadka',
                 role: 'Founder & CEO',
                 image: '/gallery/srkLeader.png',
+                instagram: 'https://www.instagram.com/realsandipsinghkhadka/',
                 description:
                   'An entrepreneur who founded SRK University to give people the practical skills they need to compete in today\'s world.',
               },
@@ -220,6 +221,16 @@ export default function AboutPage() {
                   <p className="mt-2 text-sm leading-6 text-gray-400">
                     {person.description}
                   </p>
+                  {person.instagram && (
+                    <a
+                      href={person.instagram}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mt-3 inline-block text-sm text-primary hover:underline"
+                    >
+                      Instagram profile
+                    </a>
+                  )}
                   {person.linkedin && (
                     <a
                       href={person.linkedin}

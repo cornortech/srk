@@ -75,9 +75,9 @@ export default function AboutPage() {
             so that anyone can start learning before they spend any money.
           </p>
           <p>
-            The SRK University was founded by Sandip Khadka, an entrepreneur
-            who wanted to help people gain the skills they need to stand
-            strong in today&apos;s competitive world. Since launch, more than
+            The SRK University is led by its CEO, Sandip Khadka, an
+            entrepreneur who wants to help people gain the skills they need to
+            stand strong in today&apos;s competitive world. Since launch, more than
             500 learners have studied with us across 9 courses.
           </p>
         </section>
@@ -166,16 +166,17 @@ export default function AboutPage() {
             {[
               {
                 name: 'Mr. Sandip Khadka',
-                role: 'Founder & CEO',
+                role: 'Chief Executive Officer',
                 image: '/gallery/srkLeader.png',
                 instagram: 'https://www.instagram.com/realsandipsinghkhadka/',
                 description:
-                  'An entrepreneur who founded SRK University to give people the practical skills they need to compete in today\'s world.',
+                  'An entrepreneur who leads SRK University, helping people gain the practical skills they need to compete in today\'s world.',
               },
               {
                 name: 'Mr. Krishna Ale Magar',
                 role: 'Video & Digital Marketing',
                 image: '/gallery/krishnaAle.webp',
+                linkedin: 'https://www.linkedin.com/in/krishna-ale-magar',
                 description:
                   'Teaches video production and digital marketing, including Premiere Pro, DaVinci Resolve, SEO and social media.',
               },
@@ -262,7 +263,7 @@ export default function AboutPage() {
                 ['Email', 'srkcaregroup@gmail.com'],
                 ['Phone', '+977 976-9223013'],
                 ['Support hours', 'Every day, 7:00 AM to 11:00 PM (Nepal time)'],
-                ['Founder & CEO', 'Sandip Khadka'],
+                ['CEO', 'Sandip Khadka'],
                 ['Launched', 'February 2025'],
                 ['Learners taught', '500+ across 9 courses'],
               ].map(([label, value]) => (

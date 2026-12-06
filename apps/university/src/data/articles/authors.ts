@@ -27,7 +27,7 @@ export const authors: Record<string, Author> = {
     id: "kushal-poudel",
     name: "Kushal Poudel",
     role: "Graphic Design Instructor",
-    photo: "/gallery/kushalPoudel.jpg",
+    photo: "/gallery/kushalPoudel2.jpg",
     bio: "Kushal teaches graphic design at The SRK University, including layout, typography, colour and branding, and practical work in Photoshop and Adobe InDesign. He also writes our guides on AI tools, communication and career skills for students.",
     linkedin: "https://www.linkedin.com/in/kushalpoudelll",
   },

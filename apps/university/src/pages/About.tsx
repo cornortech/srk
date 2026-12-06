@@ -181,7 +181,7 @@ export default function AboutPage() {
               {
                 name: 'Mr. Kushal Poudel',
                 role: 'Graphic Design Instructor',
-                image: '/gallery/kushalPoudel.jpg',
+                image: '/gallery/kushalPoudel2.jpg',
                 linkedin: 'https://www.linkedin.com/in/kushalpoudelll',
                 description:
                   'Teaches graphic design, typography, colour and branding, with practical work in Photoshop and InDesign.',

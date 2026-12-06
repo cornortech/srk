@@ -70,7 +70,7 @@ export const Courses = [
     time: '3h 45m',
     instructor: {
       name: 'Mr. Kushal Poudel',
-      avatar: '/gallery/kushalPoudel.jpg',
+      avatar: '/gallery/kushalPoudel2.jpg',
       bio: 'Kushal Poudel is a graphic designer with 10 years of experience creating stunning visuals for leading brands.',
     },
     whatYoullLearn: [
@@ -237,7 +237,7 @@ export const Courses = [
     time: '4h 45m',
     instructor: {
       name: 'Mr. Kushal Poudel',
-      avatar: '/gallery/kushalPoudel.jpg',
+      avatar: '/gallery/kushalPoudel2.jpg',
       bio: 'Kushal Poudel is an instructor at SRK University with practical experience in graphic design and visual communication.',
     },
     whatYoullLearn: [
@@ -377,7 +377,7 @@ export const Courses = [
     time: '3h 45m',
     instructor: {
       name: 'Mr. Kushal Poudel',
-      avatar: '/gallery/kushalPoudel.jpg',
+      avatar: '/gallery/kushalPoudel2.jpg',
       bio: 'Kushal Poudel is an instructor at SRK University with practical experience in publishing and graphic design.',
     },
     whatYoullLearn: [

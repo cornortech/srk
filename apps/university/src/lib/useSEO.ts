@@ -24,7 +24,8 @@ export function applySEO({
   title,
   description,
   path,
-}: { path: string } & Partial<Omit<SEOProps, "path">>) {
+  noindex,
+}: { path: string; noindex?: boolean } & Partial<Omit<SEOProps, "path">>) {
   const url = path === "/" ? `${SITE_URL}/` : `${SITE_URL}${path}`;
 
   if (title) {
@@ -38,6 +39,9 @@ export function applySEO({
     setMetaTag("name", "twitter:description", description);
   }
   setMetaTag("property", "og:url", url);
+  if (noindex !== undefined) {
+    setMetaTag("name", "robots", noindex ? "noindex, follow" : "index, follow");
+  }
 
   let canonical = document.querySelector<HTMLLinkElement>(
     'link[rel="canonical"]'

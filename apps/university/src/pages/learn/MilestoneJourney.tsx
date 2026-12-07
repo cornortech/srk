@@ -141,7 +141,7 @@ export default function MilestoneJourneyPage() {
 
                     {/* Card header */}
                     <div className="relative p-6 sm:p-8 border-b border-white/[0.06] flex items-start gap-5">
-                      <img src={m.badge} alt={`${m.month} Badge`} className="w-16 h-16 shrink-0" />
+                      <img src={m.badge} alt={`${m.month} Badge`} loading="lazy" className="w-16 h-16 shrink-0" />
                       <div>
                         <span className="inline-flex items-center px-2.5 py-0.5 rounded-md bg-primary/10 border border-primary/20 text-primary text-[10px] font-semibold tracking-widest uppercase mb-2">
                           {m.month}

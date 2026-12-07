@@ -36,13 +36,12 @@ const TradingSchool: React.FC<{
   index: number;
   knowMoreRoute?: string;
   knowMoreCaption?: string;
-}> = ({ feature, index, knowMoreRoute, knowMoreCaption }) => {
+}> = ({ feature, knowMoreRoute, knowMoreCaption }) => {
   // Safely extract properties
   const title = "title" in feature ? feature.title : "";
   const titleHighlight =
     "titleHighlight" in feature ? feature.titleHighlight : "";
   const description = "description" in feature ? feature.description : "";
-  const imageAlt = "imageAlt" in feature ? feature.imageAlt : "Feature Image";
 
   // Determine points
   const points =
@@ -64,19 +63,17 @@ const TradingSchool: React.FC<{
       className="h-fit bg-black border-l border-r border-b md:border border-primary shadow-md text-white flex items-center justify-center w-[95%] md:w-[80%] mx-auto rounded-[20px] px-4 py-12"
     >
       {/* Main Content */}
-      <div
-        className={`flex flex-col-reverse md:flex-row items-center justify-between w-full max-w-6xl ${
-          index % 2 === 0 ? "md:flex-row-reverse flex-row-reverse" : ""
-        }`}
-      >
-        {/* Left Section: Text and Button */}
-        <div className="flex flex-col items-center md:items-start md:w-1/2 space-y-6">
+      {/* TODO(images): add a real screenshot or photo for each card (course
+          player, live session, community) with descriptive alt text. Every
+          card used to show the logo as a stand-in. */}
+      <div className="w-full max-w-3xl">
+        <div className="flex flex-col items-center md:items-start space-y-6">
           <span className="inline-block px-4 py-1 text-sm font-semibold text-gray-300 bg-[#121212] rounded-full">
             Education
           </span>
-          <h1 className="text-3xl md:text-3xl text-start font-bold leading-tight">
+          <h2 className="text-3xl md:text-3xl text-start font-bold leading-tight">
             {title} {titleHighlight}
-          </h1>
+          </h2>
           {description && (
             <p className="text-lg text-start text-gray-400">{description}</p>
           )}
@@ -109,23 +106,6 @@ const TradingSchool: React.FC<{
               )}
             </div>
           )}
-        </div>
-
-        {/* Right Section: Image */}
-        <div className="md:w-1/2 flex flex-col items-center mt-10 md:mt-0">
-          <div className="relative w-64 h-64 md:w-80 md:h-80">
-            {/* Chart-like Background */}
-            <div className="absolute rounded-full animate-spin-slow" />
-            <img
-              src={"/logo/transparentLogo.png"}
-              alt={imageAlt}
-              width={320}
-              height={320}
-              loading="lazy"
-              decoding="async"
-              className="w-full h-full object-contain relative z-10"
-            />
-          </div>
         </div>
       </div>
     </div>

@@ -62,7 +62,7 @@ const faqGroups: FAQGroup[] = [
       {
         question: 'Do I get a certificate?',
         answer:
-          'Yes. When you complete a course, you receive a course completion certificate within 7 days. If you have not received it after 7 days, contact our support team with your registered email address and the course name.',
+          'Yes. When you complete a course, you receive a course completion certificate within 7 days. If you have not received it after 7 days, contact our support team with your registered email address and the course name. It is a completion certificate, not an academic degree or accredited qualification.',
       },
       {
         question: 'Where do I find my courses after enrolling?',

@@ -26,7 +26,7 @@ export const IntroSection = () => {
       {/* Background Image: Keep its existing animation */}
       <img
         src="/team/landingImage1-1080.webp"
-        alt="Landing Image"
+        alt="A person working on a laptop in front of The SRK University emblem"
         className="absolute inset-0 w-full h-full object-cover animate-zoom-in"
         loading="eager"
         fetchPriority="high"
@@ -38,13 +38,13 @@ export const IntroSection = () => {
 
       {/* Stationary Text Content */}
       <div className="relative z-10 w-full max-w-7xl mx-auto px-6 flex flex-col items-start justify-center h-full text-left">
-        <h1 className="text-white text-sm font-semibold mb-2 tracking-widest">
+        <p className="text-white text-sm font-semibold mb-2 tracking-widest">
           Welcome to The SRK University
-        </h1>
+        </p>
 
-        <h2 className="text-white text-3xl sm:text-3xl md:text-3xl lg:text-3xl font-bold mb-4">
+        <h1 className="text-white text-3xl sm:text-3xl md:text-3xl lg:text-3xl font-bold mb-4">
           PRACTICAL LEARNING FOR FUTURE SUCCESS
-        </h2>
+        </h1>
 
         <p className="text-gray-300 text-base md:text-lg mb-8 max-w-lg">
           Develop important skills with flexible online courses and guidance

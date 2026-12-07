@@ -14,12 +14,12 @@ export const EnrollSection = () => {
           <p className="text-primary text-sm sm:text-base font-semibold uppercase tracking-wider mb-3">
             Start Building Your Skills Today
           </p>
-          <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mb-6 sm:mb-8 leading-snug sm:leading-tight">
+          <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mb-6 sm:mb-8 leading-snug sm:leading-tight">
             <span className="text-white">ENROLL </span>
             <span className="text-primary">TODAY</span>
             <span className="text-white"> AND BEGIN YOUR NEW JOURNEY </span>
             <span className="text-primary">TOMORROW</span>
-          </h1>
+          </h2>
 
           <p className="text-gray-300 text-base sm:text-lg leading-relaxed">
             Expand your understanding with courses that match real-world

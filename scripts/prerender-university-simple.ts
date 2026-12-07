@@ -13,6 +13,7 @@ import http from 'http';
 import puppeteer, { Browser, Page } from 'puppeteer';
 import Beasties from 'beasties';
 import { allArticles } from '../apps/university/src/data/articles';
+import { getArticleDates } from '../apps/university/src/data/articles/authors';
 
 const DIST_DIR = path.resolve(__dirname, '../dist/apps/university');
 const PORT = 3334;
@@ -33,46 +34,56 @@ const PAGES_TO_RENDER = [
   '/privacy-policy',
   '/disclaimer',
   '/affiliate-terms',
+  // Course pages, and the /learn pages (which carry "noindex").
+  ...['1', '2', '3', '4', '5', '6', '7', '8', '9'].map((id) => `/course/${id}`),
+  ...[
+    'who-is-it-for', 'why-srk-university', 'course-tracks', 'seize-your-moment',
+    'milestone-journey', 'why-enroll', 'uncover-essentials', 'exclusive-community',
+    'learn-from-experts', 'structured-learning', 'live-mentorship',
+    'achiever-community', 'upcoming-skills', 'choose-your-plan',
+  ].map((slug) => `/learn/${slug}`),
 ];
+
+// The untouched app shell. nginx serves it for every route that is not
+// prerendered; index.html cannot be used because it becomes the homepage.
+const SHELL = path.join(DIST_DIR, 'app.html');
+
+function writeAppShell(): void {
+  const html = fs.readFileSync(path.join(DIST_DIR, 'index.html'), 'utf-8');
+  if (!html.includes('<div id="root"></div>')) {
+    throw new Error('index.html is already prerendered. Run nx build first.');
+  }
+  // Drop everything that belongs to the homepage only.
+  const shell = html
+    .replace(/<div id="persistent-hero"[\s\S]*?<\/script>/, '')
+    .replace(/<link rel="preload" as="image"[\s\S]*?\/?>/, '')
+    .replace(/<link rel="canonical"[^>]*>/, '')
+    .replace(/<meta property="og:url"[^>]*>/, '')
+    .replace(/<meta name="robots"[^>]*>/, '');
+  fs.writeFileSync(SHELL, shell, 'utf-8');
+}
+
+let failures = 0;
 
 // Article slugs, sourced from the actual article data so this list can
 // never drift out of sync with what's really on /articles.
 const ARTICLE_SLUGS = allArticles.map((article) => article.slug);
 
+// Content pages only: no login, payment or sales-funnel URLs. lastmod is
+// given only where we know the real date (articles).
 function generateSitemap(): string {
-  const lastmod = new Date().toISOString().split('T')[0];
-  const staticEntries: Array<[string, string, string]> = [
-    ['/', 'weekly', '1.0'],
-    ['/articles', 'weekly', '0.9'],
-    ['/about', 'monthly', '0.8'],
-    ['/features', 'monthly', '0.8'],
-    ['/how-it-works', 'monthly', '0.8'],
-    ['/getting-started', 'monthly', '0.8'],
-    ['/faq', 'monthly', '0.7'],
-    ['/help', 'monthly', '0.7'],
-    ['/contact', 'monthly', '0.6'],
-    ['/privacy-policy', 'yearly', '0.3'],
-    ['/terms-and-conditions', 'yearly', '0.3'],
-    ['/disclaimer', 'yearly', '0.3'],
-    ['/affiliate-terms', 'yearly', '0.3'],
+  const staticPaths = [
+    '/', '/articles', '/about', '/features', '/how-it-works', '/getting-started',
+    '/faq', '/help', '/contact', '/privacy-policy', '/terms-and-conditions',
+    '/disclaimer', '/affiliate-terms',
   ];
-
-  const dynamicEntries: Array<[string, string, string]> = [
-    ...ARTICLE_SLUGS.map(
-      (slug): [string, string, string] => [`/articles/${slug}`, 'monthly', '0.7']
+  const urls = [
+    ...staticPaths.map((loc) => `  <url>\n    <loc>${SITE_URL}${loc}</loc>\n  </url>`),
+    ...allArticles.map(
+      (a) =>
+        `  <url>\n    <loc>${SITE_URL}/articles/${a.slug}</loc>\n    <lastmod>${getArticleDates(a.topicSlug).updated}</lastmod>\n  </url>`
     ),
-  ];
-
-  const urls = [...staticEntries, ...dynamicEntries]
-    .map(
-      ([loc, changefreq, priority]) => `  <url>
-    <loc>${SITE_URL}${loc}</loc>
-    <lastmod>${lastmod}</lastmod>
-    <changefreq>${changefreq}</changefreq>
-    <priority>${priority}</priority>
-  </url>`
-    )
-    .join('\n');
+  ].join('\n');
 
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`;
 }
@@ -132,6 +143,8 @@ async function serveAndPrerender(): Promise<void> {
     process.exit(1);
   }
 
+  writeAppShell();
+
   // Start static server
   const server = http.createServer((req, res) => {
     let filePath = path.join(DIST_DIR, req.url);
@@ -176,8 +189,8 @@ async function serveAndPrerender(): Promise<void> {
       return;
     }
 
-    // Fall back to main index.html for SPA routing
-    fs.readFile(path.join(DIST_DIR, 'index.html'), (err, data) => {
+    // Fall back to the app shell for SPA routing
+    fs.readFile(SHELL, (err, data) => {
       if (err) {
         res.writeHead(404);
         res.end('Not found');
@@ -250,6 +263,7 @@ async function serveAndPrerender(): Promise<void> {
             await savePageAsStatic(page, html);
             console.log(`    ✓ Saved (${html.length} bytes)`);
           } catch (error) {
+            failures++;
             console.error(
               `    ❌ Error: ${error instanceof Error ? error.message : String(error)}`
             );
@@ -301,6 +315,7 @@ async function serveAndPrerender(): Promise<void> {
             await savePageAsStatic(pathname, html);
             console.log(`    ✓ Saved (${html.length} bytes)`);
           } catch (error) {
+            failures++;
             console.error(
               `    ❌ Error: ${error instanceof Error ? error.message : String(error)}`
             );
@@ -388,7 +403,8 @@ async function serveAndPrerender(): Promise<void> {
         }
         server.close(() => {
           resolve();
-          process.exit(0);
+          if (failures) console.error(`❌ ${failures} page(s) failed to prerender`);
+          process.exit(failures ? 1 : 0);
         });
       }
     });

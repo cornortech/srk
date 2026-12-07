@@ -1,10 +1,10 @@
-import { Avatar, Accordion, AccordionItem, Image } from "@nextui-org/react";
+import { Avatar, Accordion, AccordionItem } from "@nextui-org/react";
+import { CertificateNote } from "../components/CertificateNote";
 import { Clock, Award, CheckCircle } from "lucide-react";
 import { Courses } from "../Data/CourseData";
 import { Link, useNavigate, useParams } from "react-router-dom";
 import { authors } from "../data/articles/authors";
 import { AnimationButton } from "../components/AnimationButton";
-import { getUniversityAssetUrl } from "../lib/cdn";
 
 export function CourseDetails() {
   const { courseId } = useParams();
@@ -19,11 +19,20 @@ export function CourseDetails() {
     return <h1>Course not found</h1>;
   }
   return (
-    <div className="min-h-screen bg-bgPrimary text-white p-8">
-      <div className="max-w-custom mx-auto px-6 flex items-center flex-col gap-8">
+    <div className="min-h-screen bg-bgPrimary text-white p-4 sm:p-8 overflow-x-hidden">
+      <div className="max-w-custom mx-auto sm:px-6 flex items-center flex-col gap-8">
         <div className="flex md:flex-row-reverse flex-col py-8  gap-10">
-          <div className="">
-            <Image src={getUniversityAssetUrl(course.img)} alt="img" width={800} />
+          <div className="min-w-0">
+            {/* Served from this site: the CDN copy of these files returns 404. */}
+            {course.img && (
+              <img
+                src={course.img}
+                alt={`${course.title} course banner`}
+                width={600}
+                height={337}
+                className="w-full max-w-[800px] h-auto rounded-xl"
+              />
+            )}
           </div>
           <div className=" text-textPrimary mb-8 flex flex-col justify-center ">
             <div className="w-[80%]">
@@ -130,6 +139,8 @@ export function CourseDetails() {
             </ul>
           </div>
         </div>
+
+        <CertificateNote />
 
         <div className="text-center">
           <AnimationButton

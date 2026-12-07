@@ -19,9 +19,9 @@ export const MoneySection = () => {
             data-aos-easing="linear"
             data-aos-duration="1200"
           >
-            <h1 className="text-4xl font-semibold ">
+            <h2 className="text-4xl font-semibold ">
               Build Skills That Create Long-Term Value
-            </h1>
+            </h2>
             <div className="space-y-4 text-lg  lg:w-[40rem]">
               <h2 className="text-gray-300">
                 Learning is a way to grow both personally and

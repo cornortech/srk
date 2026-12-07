@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { CERTIFICATE_NOTE } from "../CertificateNote";
 
 export function FAQSection() {
   const [openIndexes, setOpenIndexes] = useState<number[]>([]);
@@ -23,6 +24,10 @@ export function FAQSection() {
       question: "Is lifetime access available?",
       answer:
         "Lifetime access may be available with selected plans or special offers. Please contact our team for the latest information.",
+    },
+    {
+      question: "Is the certificate a degree?",
+      answer: CERTIFICATE_NOTE,
     },
     {
       question: "How can I get support if I need help?",

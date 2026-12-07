@@ -6,6 +6,7 @@ export const LogoNavbar = () => {
       <Link to={"/"}>
         <img
           src="/logo.png"
+          alt="The SRK University logo"
           loading="lazy"
           className="w-24 h-24 cursor-pointer"
         />

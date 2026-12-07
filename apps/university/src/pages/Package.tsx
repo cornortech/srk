@@ -21,7 +21,13 @@ export const PackagePage = () => {
   const navigate = useNavigate();
 
   if (!packages) {
-    return <div></div>;
+    return (
+      <main className="w-full min-h-screen bg-bgPrimary text-textPrimary px-6 py-10">
+        <h1 className="text-4xl pt-8 pb-6 font-bold text-center text-white">
+          Choose Your Plan
+        </h1>
+      </main>
+    );
   }
 
   const srkLitePackageId = "67d2e42d2033036da8f85204";

@@ -94,6 +94,7 @@ const BonusTimeline = () => {
                   <img
                     src={milestone.badge}
                     alt={`${milestone.month} Badge`}
+                    loading="lazy"
                     width={48}
                     height={48}
                     loading="lazy"
@@ -129,6 +130,7 @@ const BonusTimeline = () => {
                 <img
                   src={milestone.badge}
                   alt={`${milestone.month} Badge`}
+                    loading="lazy"
                   width={64}
                   height={64}
                   loading="lazy"

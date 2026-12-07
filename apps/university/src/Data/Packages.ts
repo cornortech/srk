@@ -38,7 +38,7 @@ export const packages: IPackage[] = [
         strikethrough: true,
       },
       {
-        name: "Personalized coaching sessions by distinguished, certified coaches",
+        name: "Personalized coaching sessions",
         included: false,
         strikethrough: true,
       },
@@ -65,7 +65,7 @@ export const packages: IPackage[] = [
         included: true,
       },
       {
-        name: "Personalized coaching sessions by distinguished, certified coaches",
+        name: "Personalized coaching sessions",
         included: false,
         strikethrough: true,
       },
@@ -91,7 +91,7 @@ export const packages: IPackage[] = [
       },
       { name: "Dedicated support every day, 7 AM to 11 PM", included: true },
       {
-        name: "Personalized coaching sessions by distinguished, certified coaches",
+        name: "Personalized coaching sessions",
         included: true,
       },
 
@@ -122,7 +122,7 @@ export const packages: IPackage[] = [
       { name: "Dedicated support every day, 7 AM to 11 PM", included: true },
       { name: "10+ Pro tips and mentorship", included: true },
       {
-        name: "Personalized coaching sessions by distinguished, certified coaches",
+        name: "Personalized coaching sessions",
         included: true,
       },
       { name: "Live Session", included: true },

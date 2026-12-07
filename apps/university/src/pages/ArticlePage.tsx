@@ -10,7 +10,7 @@ import {
   getArticleDates,
 } from "../data/articles/authors";
 
-function renderBlock(block: ArticleBlock, i: number) {
+function renderBlock(block: ArticleBlock, i: number, alt: string) {
   if (block.type === "h2") {
     return (
       <h2
@@ -71,7 +71,7 @@ function renderBlock(block: ArticleBlock, i: number) {
       <img
         key={i}
         src={block.src}
-        alt=""
+        alt={alt}
         loading="lazy"
         className="w-full aspect-[16/9] object-cover border border-white/[0.08] my-8"
       />
@@ -216,7 +216,7 @@ export default function ArticlePage() {
         <div className="max-w-3xl mx-auto">
 
           <article>
-            {article.content.map((block, i) => renderBlock(block, i))}
+            {article.content.map((block, i) => renderBlock(block, i, article.title))}
           </article>
 
           <script

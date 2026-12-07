@@ -7,10 +7,8 @@ import { useQuery } from "@tanstack/react-query";
 import { getUserDetailsApi } from "../lib/apiClient";
 import useAuthStore from "../store/useAuth";
 import AuthLocalStorage from "../lib/localstorage/auth";
-import { useRouteSEO } from "../lib/useRouteSEO";
 
 const LayoutWithNavbar = () => {
-  useRouteSEO();
   const navigate = useNavigate();
   const userId = AuthLocalStorage.getUserData("user")?._id;
   const { setAuthDetails } = useAuthStore();

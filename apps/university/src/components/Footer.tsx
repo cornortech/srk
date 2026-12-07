@@ -6,6 +6,7 @@ import {
   Youtube,
 } from "lucide-react";
 import { Link } from "react-router-dom";
+import { CertificateNote } from "./CertificateNote";
 
 export function Footer() {
   const affiliateLink = "/affiliate-landing";
@@ -16,7 +17,7 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {/* EXPLORE Section */}
           <div className="flex flex-col items-center md:items-start">
-            <Image src="/logo-280.webp" width={140} />
+            <Image src="/logo-280.webp" width={140} alt="The SRK University logo" loading="lazy" />
           </div>
 
           <div>
@@ -149,7 +150,7 @@ export function Footer() {
               </li>
               <li className="flex gap-2 items-center">
                 <ContactRound className="w-4 h-4" />
-                <a href="tel:+977976922301" className="hover:text-white transition-colors">
+                <a href="tel:+9779769223013" className="hover:text-white transition-colors">
                   +977 976-9223013
                 </a>
               </li>
@@ -174,6 +175,7 @@ export function Footer() {
             </ul>
           </div>
         </div>
+        <CertificateNote className="mt-8" />
         <div className=" mt-8 rounded-xl bg-gray-800">
           <div className=" p-4 flex flex-col sm:flex-row justify-between items-center text-sm">
             <p>@ THE SRK University 2026. All Right Reserved</p>

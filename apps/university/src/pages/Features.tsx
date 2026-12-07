@@ -41,7 +41,7 @@ export const Features = () => {
         <div className="max-w-4xl mx-auto text-center">
           <h1 className="text-5xl font-bold mb-4">Why Choose SRK University?</h1>
           <p className="text-xl text-orange-100">
-            Discover the features that make us the premier choice for online learning
+            Discover what you get when you learn with us
           </p>
         </div>
       </div>
@@ -92,7 +92,7 @@ export const Features = () => {
         <div className="mt-16 text-center">
           <h2 className="text-3xl font-bold mb-6">Ready to Get Started?</h2>
           <p className="text-gray-300 mb-8 text-lg">
-            Join thousands of students taking their learning to the next level
+            Take your learning to the next level
           </p>
           <a
             href="/packages"

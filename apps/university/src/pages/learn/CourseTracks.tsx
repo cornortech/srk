@@ -26,7 +26,7 @@ const tracks = [
       "Marketing Creative",
       "Brand Designer",
     ],
-    insight: "Photoshop proficiency is listed as a required skill in over 60% of creative industry job postings globally. Mastering it opens doors across photography, marketing, publishing, and digital art.",
+    insight: "Photoshop is widely used in creative work. Learning it is useful across photography, marketing, publishing, and digital art.",
   },
   {
     id: "graphic-design",
@@ -76,7 +76,7 @@ const tracks = [
       "Post-Production Specialist",
       "YouTube Channel Producer",
     ],
-    insight: "Video content consumption has grown by over 150% in the last five years. Skilled video editors are among the most in-demand creative professionals today, with opportunities spanning every industry.",
+    insight: "Video is used across marketing, education and entertainment, so editing is a practical skill in many kinds of work.",
   },
   {
     id: "after-effects",
@@ -248,6 +248,7 @@ export default function CourseTracksPage() {
                 <img
                   src={track.img}
                   alt={track.name}
+                  loading="lazy"
                   className="w-14 h-14 rounded-xl object-cover bg-bgPrimary shrink-0"
                 />
                 <div className="flex-1">

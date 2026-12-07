@@ -18,7 +18,7 @@ const PaymentGateway = () => {
   return (
     <div className="w-full my-8">
       <div className="max-w-4xl mx-auto text-center mb-8">
-        <h2 className="text-3xl font-bold">Payment Gateway</h2>
+        <h1 className="text-3xl font-bold">Payment Gateway</h1>
         <p className="mt-2 text-muted-foreground">
           Today's payment gateway is this, you can use this QR for purchasing the
           courses.

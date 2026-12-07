@@ -84,7 +84,7 @@ export const HowItWorks = () => {
     },
     {
       title: 'Community Support',
-      description: 'Connect with thousands of learners pursuing similar goals.',
+      description: 'Connect with other learners pursuing similar goals.',
       icon: '👥'
     },
     {
@@ -211,7 +211,7 @@ export const HowItWorks = () => {
         <div className="text-center">
           <h2 className="text-3xl font-bold mb-6">Ready to Start Your Journey?</h2>
           <p className="text-gray-300 mb-8 text-lg max-w-2xl mx-auto">
-            Join thousands of successful learners who have completed courses and advanced their careers with SRK University.
+            Start building practical skills with SRK University.
           </p>
           <div className="flex gap-4 justify-center flex-wrap">
             <Link

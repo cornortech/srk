@@ -1,7 +1,9 @@
 import './App.css';
 import { lazy, Suspense } from 'react';
 import { QueryClientProvider, QueryClient } from '@tanstack/react-query';
-import { createBrowserRouter, Navigate, RouterProvider, useParams } from 'react-router-dom';
+import { createBrowserRouter, Navigate, Outlet, RouterProvider, useParams } from 'react-router-dom';
+import { useRouteSEO } from './lib/useRouteSEO';
+import NotFound from './pages/NotFound';
 import { Home } from './pages/Home';
 
 // Eagerly load layouts actually needed for the public homepage.
@@ -116,8 +118,13 @@ const BlogRedirect = () => {
 
 const queryClient = new QueryClient();
 
+const RootLayout = () => {
+  useRouteSEO();
+  return <Outlet />;
+};
+
 const AppRouter = () => {
-  const router = createBrowserRouter([
+  const router = createBrowserRouter([{ element: <RootLayout />, children: [
     {
       path: '',
       element: <LayoutWithNavbar />,
@@ -165,6 +172,7 @@ const AppRouter = () => {
         { path: '/learn/choose-your-plan', element: <Suspense fallback={<PageLoader />}><ChooseYourPlanPage /></Suspense> },
         { path: '/articles', element: <Suspense fallback={<PageLoader />}><ArticlesPage /></Suspense> },
         { path: '/articles/:slug', element: <Suspense fallback={<PageLoader />}><ArticlePage /></Suspense> },
+        { path: '*', element: <NotFound />, handle: { notFound: true } },
       ],
     },
     {
@@ -303,7 +311,7 @@ const AppRouter = () => {
         },
       ],
     },
-  ]);
+  ] }]);
 
   return <RouterProvider router={router} />;
 };

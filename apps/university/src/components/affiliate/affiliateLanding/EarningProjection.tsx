@@ -42,9 +42,9 @@ export default function EarningProjection() {
 
         {/* How It Works Section */}
         <div className="mb-20 text-center">
-          <h1 className="text-4xl font-bold text-center mb-4">
+          <h2 className="text-4xl font-bold text-center mb-4">
             How Your <span className="text-primary">Contribution</span> Works
-          </h1>
+          </h2>
           <p className="text-gray-400 max-w-2xl mx-auto mb-12">
             Every learner you introduce to SRK University strengthens our
             educational community. Here's how your impact grows over time.

@@ -206,6 +206,7 @@ export default function AboutPage() {
                     <img
                       src={person.image}
                       alt={person.name}
+                      loading="lazy"
                       className="h-full w-full object-cover object-center transition-transform duration-500 hover:scale-105"
                     />
                   ) : (

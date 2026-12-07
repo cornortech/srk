@@ -90,7 +90,7 @@ Empty or "coming soon" pages: none public. "Coming Soon" appears only in admin s
 - "Enroll Now" appears in 9 homepage components; "Continue Building New Skills" in `WhatYouWillLearn.tsx` and `upCommingCoureses.tsx`.
 - After Effects exists as two courses (ids 4 and 7); id 7 uses `AI_c.webp`.
 - `coursesCommunicationSkill_c.webp`: the repo path has the slash and the file exists locally. It fails live only because of the CDN problem above.
-- `logo.png` as preview/feature image: I did not find this in page content. It is the social share image (`og:image`) for every page and the editorial author photo.
+- **Correction (Phase 2):** all six homepage feature cards showed the logo (`/logo/transparentLogo.png`, hard-coded in `components/Home/Test.tsx`) in place of their own images. The first version of this audit missed it. `logo.png` is also the social share image and the editorial author photo.
 - Missing files: `/videos/LightBlackAnimation3.mp4` (`AccessFeatures.ts`; `LightBlackAnimation4.mp4` exists), `/login.png` (`loginComponent.tsx`), `/avatars/0*.png` (admin only).
 - Each article uses one image twice (top card and inside the body); inline images have empty alt text.
 - Article text: no sentence is repeated across articles.

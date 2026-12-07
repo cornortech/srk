@@ -27,7 +27,8 @@ export const accessFeatures: IAccessFeature[] = [
   {
     title: "A COMMUNITY THAT GROWS TOGETHER",
     description: "",
-    image: "/videos/LightBlackAnimation3.mp4",
+    // TODO(image): no media for this card yet.
+    image: "",
 
     points: [
       "Connect with learners from different backgrounds.",

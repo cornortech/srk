@@ -8,6 +8,7 @@ import {
   getPackageDetailsApi,
 } from "../lib/apiClient";
 import { getUniversityAssetUrl } from "../lib/cdn";
+import { useSEO } from "../lib/useSEO";
 
 export default function PackageSinglePage() {
   const navigate = useNavigate();
@@ -31,6 +32,15 @@ export default function PackageSinglePage() {
       return data;
     },
     enabled: !!id,
+  });
+
+  useSEO({
+    title: packageDetails?.title
+      ? `${packageDetails.title} Plan | SRK University`
+      : "Learning Plan | SRK University",
+    description:
+      packageDetails?.description ?? "Details of an SRK University learning plan.",
+    path: `/packages/${id ?? ""}`,
   });
 
   const handleRedirect = () => {
@@ -117,7 +127,8 @@ export default function PackageSinglePage() {
                 <Card className="max-w-md">
                   <CardBody className="p-0">
                     <Image
-                      alt="Communication Skills Course"
+                      alt={`${course.title} course`}
+                      loading="lazy"
                       src={getUniversityAssetUrl(course.image)}
                       className="w-full object-cover h-[250px]"
                     />

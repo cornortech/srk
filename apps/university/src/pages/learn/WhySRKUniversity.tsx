@@ -319,8 +319,8 @@ export default function WhySRKUniversityPage() {
             See It for Yourself
           </h2>
           <p className="text-white/40 text-sm mb-8">
-            Explore our courses, read student stories, and find the learning
-            path that's right for you.
+            Explore our courses and find the learning path that's right for
+            you.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link

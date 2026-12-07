@@ -54,11 +54,14 @@ const UpCommingCoureses = lazy(() =>
     default: m.UpCommingCoureses,
   }))
 );
-const TestimonialCarousel = lazy(() =>
-  import('../components/Home/TestimonialSection').then((m) => ({
-    default: m.TestimonialCarousel,
-  }))
-);
+// Testimonials are hidden until we have real quotes with written permission.
+// To restore: re-enable this import and the usage below, and the
+// /learn/all-reviews route in App.tsx. Replace the old quotes first.
+// const TestimonialCarousel = lazy(() =>
+//   import('../components/Home/TestimonialSection').then((m) => ({
+//     default: m.TestimonialCarousel,
+//   }))
+// );
 const FAQSection = lazy(() =>
   import('../components/Home/FAQSection').then((m) => ({
     default: m.FAQSection,
@@ -212,9 +215,11 @@ export const Home = () => {
         <LazySection height="400px">
           <UpCommingCoureses />
         </LazySection>
+        {/* Hidden until real testimonials exist (see note at the import above).
         <LazySection height="500px">
           <TestimonialCarousel />
         </LazySection>
+        */}
         <LazySection height="300px">
           <FAQSection />
         </LazySection>

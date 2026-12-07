@@ -87,7 +87,6 @@ const WhySRKUniversityPage = lazy(() => import('./pages/learn/WhySRKUniversity')
 const CourseTracksPage = lazy(() => import('./pages/learn/CourseTracks'));
 const SeizeYourMomentPage = lazy(() => import('./pages/learn/SeizeYourMoment'));
 const MilestoneJourneyPage = lazy(() => import('./pages/learn/MilestoneJourney'));
-const AllReviewsPage = lazy(() => import('./pages/learn/AllReviews'));
 const WhyEnrollPage = lazy(() => import('./pages/learn/WhyEnroll'));
 const UncoverEssentialsPage = lazy(() => import('./pages/learn/UncoverEssentials'));
 const ExclusiveCommunityPage = lazy(() => import('./pages/learn/ExclusiveCommunity'));
@@ -153,7 +152,8 @@ const AppRouter = () => {
         { path: '/learn/course-tracks', element: <Suspense fallback={<PageLoader />}><CourseTracksPage /></Suspense> },
         { path: '/learn/seize-your-moment', element: <Suspense fallback={<PageLoader />}><SeizeYourMomentPage /></Suspense> },
         { path: '/learn/milestone-journey', element: <Suspense fallback={<PageLoader />}><MilestoneJourneyPage /></Suspense> },
-        { path: '/learn/all-reviews', element: <Suspense fallback={<PageLoader />}><AllReviewsPage /></Suspense> },
+        // Reviews page is hidden until real testimonials exist (see Home.tsx).
+        { path: '/learn/all-reviews', element: <Navigate to="/" replace /> },
         { path: '/learn/why-enroll', element: <Suspense fallback={<PageLoader />}><WhyEnrollPage /></Suspense> },
         { path: '/learn/uncover-essentials', element: <Suspense fallback={<PageLoader />}><UncoverEssentialsPage /></Suspense> },
         { path: '/learn/exclusive-community', element: <Suspense fallback={<PageLoader />}><ExclusiveCommunityPage /></Suspense> },

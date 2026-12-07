@@ -344,9 +344,7 @@ export const Courses = [
     slogan:
       'Transform your creativity into stunning visuals! Enroll in After Effects and master the tools to design, edit, and create like a pro—unlock your artistic potential today!',
     level: 'Beginner',
-    // TODO(image): add an After Effects banner for this course. It showed the
-    // Adobe Illustrator banner (courses/AI_c.webp) before.
-    img: '',
+    img: '/courses/AE_basics_c.webp',
     students: 2200,
     rating: 4.9,
     time: '3h 45m',

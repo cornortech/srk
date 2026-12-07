@@ -95,8 +95,13 @@ export default function ContactPage() {
                   className="inline-flex h-12 items-center justify-center gap-2 rounded-xl bg-primary px-6 font-bold text-black transition hover:brightness-110 sm:col-span-2"
                 >
                   <Send className="h-5 w-5" />
-                  Send Message
+                  Open in My Email App
                 </button>
+                <p className="text-sm text-gray-400 sm:col-span-2">
+                  This opens your email app with the message filled in; press
+                  send there. No email app? Write to srkcaregroup@gmail.com
+                  from any mail service.
+                </p>
               </form>
             </CardBody>
           </Card>

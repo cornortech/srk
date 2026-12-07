@@ -166,8 +166,21 @@ export const applyPromocodeApi = async (promocode: string) => {
 
 // packages
 
+// TODO: remove once the five plans are corrected in the database. The stored
+// feature text claims "certified coaches", which we cannot back up.
+const withCorrectedFeatureText = <T,>(pkg: T): T => {
+  const features = (pkg as { features?: { text: string }[] } | null)?.features;
+  features?.forEach((f) => {
+    if (f.text.includes('certified coaches')) {
+      f.text = 'Personalized coaching sessions';
+    }
+  });
+  return pkg;
+};
+
 export const getAllPackagesApi = async () => {
   const response = await apiClient.get('/package/all');
+  response.data?.forEach?.(withCorrectedFeatureText);
   return response.data;
 };
 
@@ -175,7 +188,7 @@ export const getPackageDetailsApi = async (
   id: string
 ): Promise<TPackage | null> => {
   const response = await apiClient.get(`/package/${id}`);
-  return response.data;
+  return withCorrectedFeatureText(response.data);
 };
 
 export const addPackageApi = async (data: TCreatePackagePayload) => {

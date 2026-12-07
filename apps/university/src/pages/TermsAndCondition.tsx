@@ -133,12 +133,7 @@ const TermsAndConditions: React.FC = () => {
         <li>
           Online directory distributors may link to our Website in the same
           manner as they hyperlink to the Websites of other listed
-          businesses; and
-        </li>
-        <li>
-          System wide Accredited Businesses except soliciting non-profit
-          organizations, charity shopping malls, and charity fundraising
-          groups which may not hyperlink to our Web site.
+          businesses.
         </li>
       </ul>
       <p className="mt-2">
@@ -164,7 +159,7 @@ const TermsAndConditions: React.FC = () => {
       <p className="mt-2">
         We will approve link requests from these organizations if we decide
         that: (a) the link would not make us look unfavorably to ourselves
-        or to our accredited businesses; (b) the organization does not have
+        or to our business; (b) the organization does not have
         any negative records with us; (c) the benefit to us from the
         visibility of the hyperlink compensates the absence of
         thesrkuniversity; and (d) the link is in the context of general

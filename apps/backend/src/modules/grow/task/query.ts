@@ -13,6 +13,12 @@ import { srkTaskUserBalanceModel } from '../../../model/task/srkTaskUserBalanceM
 import { growPackageTodoModel } from '../../../model/growPackageTodoModel';
 import { growSocialMediaPackageEnrollmentModel } from '../../../model/growSocialMediaPackageEnrollment';
 import { srkTaskUserPaymentDetailsRequestModel } from '../../../model/task/srkTaskUserPaymentDetailsRequestModel';
+import {
+  getArchivedDoneTodoIds,
+  getTaskArchive,
+  getTaskArchiveMap,
+  unionArchivedCredits,
+} from '../../../services/taskArchiveService';
 
 const getAllSrkTasksActionSubmissionByStatusForAdmin: AppRouteImplementationOrOptions<
   typeof srkTaskContract.getAllSrkTasksActionSubmissionByStatusForAdmin
@@ -78,7 +84,7 @@ const getAllSrkTasksActionSubmissionByStatusForAdmin: AppRouteImplementationOrOp
         if (!taskUser) return null;
 
         // Get lifetime statistics for this user
-        const [approvedCount, totalSubmissions, balance] = await Promise.all([
+        const [approvedCount, liveSubmissions, balance, archive] = await Promise.all([
           srkTaskActionSubmissionModel.countDocuments({
             taskUserId: taskUser._id,
             status: 'approved',
@@ -94,7 +100,9 @@ const getAllSrkTasksActionSubmissionByStatusForAdmin: AppRouteImplementationOrOp
               ],
             })
             .lean(),
+          getTaskArchive(taskUser._id),
         ]);
+        const totalSubmissions = liveSubmissions + archive.submissionsCount;
 
         return {
           _id: group.submissionId.toString(), // Returning a reference submission ID for UI compatibility
@@ -190,7 +198,9 @@ const getSrkTaskUserProfile: AppRouteImplementationOrOptions<
         },
       },
     ]);
-    const totalCoinsEarned = totalCoinsEarnedAgg[0]?.totalCoins ?? 0;
+    const archive = await getTaskArchive(taskUserId);
+    const totalCoinsEarned =
+      (totalCoinsEarnedAgg[0]?.totalCoins ?? 0) + archive.coinsEarned;
 
     const totalEarningsAgg = await srkTasksEarningsPayoutModel.aggregate([
       {
@@ -224,9 +234,9 @@ const getSrkTaskUserProfile: AppRouteImplementationOrOptions<
     );
 
     const totalTasksSubmitted =
-      await srkTaskActionSubmissionModel.countDocuments({
+      (await srkTaskActionSubmissionModel.countDocuments({
         taskUserId,
-      });
+      })) + archive.submissionsCount;
 
     const successRate =
       totalTasksSubmitted > 0
@@ -415,6 +425,9 @@ const getSrkTaskUserAnalytics: AppRouteImplementationOrOptions<
     ]);
 
     const coinStats = coinEarningStats[0] ?? {};
+    const archive = await getTaskArchive(taskUserId);
+    coinStats.allTimeCoins =
+      (coinStats.allTimeCoins ?? 0) + archive.coinsEarned;
 
     const peakDayCoinsAgg = await srkTaskEarningStatementModel.aggregate([
       {
@@ -445,7 +458,10 @@ const getSrkTaskUserAnalytics: AppRouteImplementationOrOptions<
       { $limit: 1 },
     ]);
 
-    const peakDayCoins = peakDayCoinsAgg[0]?.dailyCoins ?? 0;
+    const peakDayCoins = Math.max(
+      peakDayCoinsAgg[0]?.dailyCoins ?? 0,
+      archive.peakDayCoins
+    );
 
     // Task stats aggregation
     const taskStatsAgg = await srkTaskActionSubmissionModel.aggregate([
@@ -470,8 +486,9 @@ const getSrkTaskUserAnalytics: AppRouteImplementationOrOptions<
     ]);
 
     const taskStats = taskStatsAgg[0] ?? { totalTasks: 0, completedTasks: 0 };
-    const taskCompletionRate = taskStats.totalTasks
-      ? (taskStats.completedTasks / taskStats.totalTasks) * 100
+    const totalTasks = taskStats.totalTasks + archive.submissionsCount;
+    const taskCompletionRate = totalTasks
+      ? (taskStats.completedTasks / totalTasks) * 100
       : 0;
 
     const daysSinceJoin = Math.max(
@@ -574,10 +591,14 @@ const getAllSrkTaskUserEarningsLeaderboard: AppRouteImplementationOrOptions<
         }
       : {};
 
+    // Cleaned-up credits are older than every limited time range
+    const archived = startDate ? [] : [unionArchivedCredits()];
+
     // Aggregate leaderboard
     const earningsLeaderboardAgg = await srkTaskEarningStatementModel.aggregate(
       [
         { $match: { type: 'credit', ...dateFilter } },
+        ...archived,
         {
           $group: {
             _id: '$taskUserId',
@@ -666,6 +687,7 @@ const getAllSrkTaskUserEarningsLeaderboard: AppRouteImplementationOrOptions<
     // Total users for pagination
     const totalRecordsAgg = await srkTaskEarningStatementModel.aggregate([
       { $match: { type: 'credit', ...dateFilter } },
+      ...archived,
       { $group: { _id: '$taskUserId' } },
       { $count: 'totalUsers' },
     ]);
@@ -684,6 +706,13 @@ const getAllSrkTaskUserEarningsLeaderboard: AppRouteImplementationOrOptions<
             ...dateFilter,
           },
         },
+        ...(startDate
+          ? []
+          : [
+              unionArchivedCredits({
+                _id: new mongoose.Types.ObjectId(currentUserId),
+              }),
+            ]),
         {
           $group: {
             _id: '$taskUserId',
@@ -1431,7 +1460,7 @@ const getSrkTaskActionsByPlatforms: AppRouteImplementationOrOptions<
 
     // Only the ids are needed, so skip full document hydration; the user's
     // submitted todos are independent of the enrollments, so fetch both at once.
-    const [growPackageEnrollments, submittedTodoIds] = await Promise.all([
+    const [growPackageEnrollments, liveTodoIds, archivedTodoIds] = await Promise.all([
       growSocialMediaPackageEnrollmentModel
         .find({
           isActive: true,
@@ -1447,7 +1476,11 @@ const getSrkTaskActionsByPlatforms: AppRouteImplementationOrOptions<
             .lean()
             .then((submissions) => submissions.map((s) => s.growPackageTodoId))
         : Promise.resolve([] as any[]),
+      srkTaskUserId
+        ? getArchivedDoneTodoIds(srkTaskUserId)
+        : Promise.resolve([] as any[]),
     ]);
+    const submittedTodoIds = [...liveTodoIds, ...archivedTodoIds];
 
     const enrollmentIds = growPackageEnrollments.map((e) => e._id);
 
@@ -1599,6 +1632,8 @@ const getAllSrkTaskUsersForAdmin: AppRouteImplementationOrOptions<
       },
     ]);
 
+    const archiveMap = await getTaskArchiveMap(userIds);
+
     // Get KYC status for each user
     const kycAgg = await srkTaskOnboardingVerificationRequestModel.aggregate([
       {
@@ -1634,8 +1669,14 @@ const getAllSrkTaskUsersForAdmin: AppRouteImplementationOrOptions<
     const data = users.map((user) => {
       const userId = user._id.toString();
       const universityUser = user.srkUniversityUserId as any;
-      const coins = coinsMap.get(userId) || 0;
-      const tasks = tasksMap.get(userId) || { total: 0, completed: 0 };
+      const archive = archiveMap.get(userId);
+      const coins =
+        (coinsMap.get(userId) || 0) + (archive?.coinsEarned ?? 0);
+      const liveTasks = tasksMap.get(userId) || { total: 0, completed: 0 };
+      const tasks = {
+        total: liveTasks.total + (archive?.submissionsCount ?? 0),
+        completed: liveTasks.completed,
+      };
       const kycStatus = kycMap.get(userId) || null;
 
       return {

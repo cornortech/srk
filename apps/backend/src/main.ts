@@ -4,6 +4,7 @@ import { app } from "./app";
 import connectDB from "./config/database";
 import { env, validateEnv } from "./config/env";
 import { startEventLoopMonitor } from "./utils/perfMonitor";
+import { startTaskCleanupJob } from "./utils/cronjob/taskCleanup";
 
 
 async function startServer() {
@@ -36,6 +37,7 @@ async function startServer() {
     console.log(`[SERVER] ✓ Server running on http://0.0.0.0:${PORT}`);
     console.log(`[SERVER] ✓ Health check available at http://0.0.0.0:${PORT}/health`);
     startEventLoopMonitor();
+    startTaskCleanupJob();
   });
 
   // Handle unhandled rejections

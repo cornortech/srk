@@ -10,6 +10,7 @@ import { growSocialMediaPackageEnrollmentModel } from '../../../model/growSocial
 import { srkTaskUserBalanceModel } from '../../../model/task/srkTaskUserBalanceModel';
 import { srkTaskEarningStatementModel } from '../../../model/task/srkTaskEarningStatementModel';
 import { srkTaskUserPaymentDetailsRequestModel } from '../../../model/task/srkTaskUserPaymentDetailsRequestModel';
+import { isTaskArchivedAsDone } from '../../../services/taskArchiveService';
 import mongoose from 'mongoose';
 import { cleanupDataUrlUploads } from '../../../utils/dataUrlUploadMiddleware';
 
@@ -438,7 +439,10 @@ const srkTaskActionSubmission: AppRouteImplementationOrOptions<
       taskUserId: body.srkTaskUserId,
     });
 
-    if (existingSubmissionExist) {
+    if (
+      existingSubmissionExist ||
+      (await isTaskArchivedAsDone(body.srkTaskUserId, body.actionTodoId))
+    ) {
       return {
         status: 400,
         body: {
@@ -482,23 +486,14 @@ const srkTaskActionSubmission: AppRouteImplementationOrOptions<
 
     const actionSubmissionDescription = `Task action submission for ${actionType} a ${targetType} of ${userName}`;
 
-    if (existingSubmissionExist) {
-      existingSubmissionExist.description = actionSubmissionDescription;
-      existingSubmissionExist.type = taskType;
-      existingSubmissionExist.screenshotUrl = body.actionVerificationImageUrl;
-      existingSubmissionExist.status = 'pending';
-      existingSubmissionExist.rejectionReason = undefined;
-      await existingSubmissionExist.save();
-    } else {
-      await srkTaskActionSubmissionModel.create({
-        growPackageTodoId: body.actionTodoId,
-        type: taskType,
-        taskUserId: body.srkTaskUserId,
-        screenshotUrl: body.actionVerificationImageUrl,
-        status: 'pending',
-        description: actionSubmissionDescription,
-      });
-    }
+    await srkTaskActionSubmissionModel.create({
+      growPackageTodoId: body.actionTodoId,
+      type: taskType,
+      taskUserId: body.srkTaskUserId,
+      screenshotUrl: body.actionVerificationImageUrl,
+      status: 'pending',
+      description: actionSubmissionDescription,
+    });
 
     isSuccessful = true;
 

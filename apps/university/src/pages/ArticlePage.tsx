@@ -141,17 +141,13 @@ function renderBlock(block: ArticleBlock, i: number, alt: string) {
     );
   }
   if (block.type === "ol") {
+    // Numbering comes from the list itself. Typing numbers into the items as well
+    // makes anything that ignores the CSS show "1.1.".
     return (
-      <ol key={i} className="mb-6 flex flex-col gap-2.5 pl-1 list-none">
+      <ol key={i} className="mb-6 list-decimal pl-6 space-y-2.5 marker:text-primary/65 marker:font-mono marker:text-sm">
         {block.items?.map((item, j) => (
-          <li
-            key={j}
-            className="flex items-start gap-3 text-white/60 text-base leading-[1.8]"
-          >
-            <span className="text-primary/65 font-mono text-xs mt-[0.48rem] flex-shrink-0 w-5 tabular-nums">
-              {j + 1}.
-            </span>
-            <span className="min-w-0">{inline(item)}</span>
+          <li key={j} className="pl-2 text-white/60 text-base leading-[1.8] break-words">
+            {inline(item)}
           </li>
         ))}
       </ol>

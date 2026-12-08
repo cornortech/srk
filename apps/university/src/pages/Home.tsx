@@ -78,6 +78,17 @@ const LibrarySection = lazy(() =>
   }))
 );
 
+const LatestArticles = lazy(() =>
+  import('../components/Home/LatestArticles').then((m) => ({
+    default: m.LatestArticles,
+  }))
+);
+const CourseOutlines = lazy(() =>
+  import('../components/Home/CourseOutlines').then((m) => ({
+    default: m.CourseOutlines,
+  }))
+);
+
 const SectionPlaceholder = ({ height = '400px' }: { height?: string }) => (
   <div style={{ minHeight: height }} />
 );
@@ -190,6 +201,12 @@ export const Home = () => {
         */}
         <LazySection height="600px">
           <ProvideSection />
+        </LazySection>
+        <LazySection height="900px">
+          <LatestArticles />
+        </LazySection>
+        <LazySection height="700px">
+          <CourseOutlines />
         </LazySection>
         <LazySection height="500px">
           <PackageSection />

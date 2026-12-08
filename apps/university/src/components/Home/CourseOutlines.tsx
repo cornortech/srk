@@ -28,9 +28,9 @@ export function CourseOutlines() {
 
               <ol className="mt-5 space-y-4 flex-1">
                 {course.curriculum.map((module) => (
-                  <li key={module.week} className="border-l-2 border-primary/50 pl-4">
+                  <li key={module.module} className="border-l-2 border-primary/50 pl-4">
                     <h4 className="text-sm font-semibold text-white">
-                      Week {module.week}: {module.title}
+                      Module {module.module}: {module.title}
                     </h4>
                     <ul className="list-disc pl-5 mt-1 text-sm text-white/60 leading-relaxed marker:text-primary/60">
                       {module.topics.map((topic) => (

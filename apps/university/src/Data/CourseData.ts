@@ -18,39 +18,48 @@ export const Courses = [
       bio: 'Krishna Ale Magar teaches video production and digital marketing at The SRK University, covering editing in Premiere Pro and DaVinci Resolve, SEO, social media and measuring campaign results.',
     },
     whatYoullLearn: [
-      "Navigate Premiere Pro's interface",
-      'Edit and trim video clips effectively',
-      'Add transitions and effects',
-      'Color correct and grade videos',
-      'Export high-quality video content',
-      'Master audio editing and mixing',
+      'Navigate the Premiere Pro workspace',
+      'Import and organize your media',
+      'Cut, trim and arrange clips',
+      'Add transitions, effects and keyframe animation',
+      'Add and edit audio',
+      'Export videos for YouTube and other platforms',
     ],
     curriculum: [
       {
-        week: 1,
-        title: 'Getting Started with Premiere Pro',
+        module: 1,
+        title: 'Getting Started',
         topics: [
-          'Understanding the interface',
-          'Setting up projects',
-          'Importing media files',
+          'Overview of video editing basics',
+          'Exploring the Premiere Pro workspace',
+          'Importing and organizing media',
         ],
       },
       {
-        week: 2,
-        title: 'Editing Basics',
+        module: 2,
+        title: 'Editing on the Timeline',
         topics: [
-          'Using the timeline',
-          'Cutting and trimming clips',
-          'Adding transitions',
+          'Cutting, trimming and arranging clips',
+          'Adding transitions between clips',
+          'Working with the timeline and sequence settings',
         ],
       },
       {
-        week: 3,
-        title: 'Advanced Editing Techniques',
+        module: 3,
+        title: 'Effects, Audio and Animation',
         topics: [
-          'Color grading',
-          'Keyframing animations',
-          'Exporting projects',
+          'Applying video effects',
+          'Adding and editing audio',
+          'Using keyframes for animation',
+        ],
+      },
+      {
+        module: 4,
+        title: 'Exporting Your Video',
+        topics: [
+          'Understanding export settings',
+          'Exporting for YouTube and other platforms',
+          'Tips for optimizing video quality',
         ],
       },
     ],
@@ -83,30 +92,46 @@ export const Courses = [
     ],
     curriculum: [
       {
-        week: 1,
-        title: 'Introduction to Photoshop',
+        module: 1,
+        title: 'Getting Started',
         topics: [
-          'Navigating the interface',
-          'Basic tools and shortcuts',
-          'Setting up a new project',
+          'Getting started with Photoshop',
+          'Exploring the Photoshop interface',
+          'File formats and creating a new document',
         ],
       },
       {
-        week: 2,
-        title: 'Photo Editing and Retouching',
+        module: 2,
+        title: 'Selections and Layers',
         topics: [
-          'Adjusting brightness and contrast',
-          'Removing imperfections',
-          'Working with adjustment layers',
+          'Introduction to selection tools',
+          'Crop, resize and rotate images',
+          'Working with layers and layer masks',
         ],
       },
       {
-        week: 3,
-        title: 'Designing with Layers and Text',
+        module: 3,
+        title: 'Photo Editing',
         topics: [
-          'Layer organization',
-          'Adding text and shapes',
-          'Applying effects and blending modes',
+          'Adjusting brightness, contrast and color',
+          'Removing blemishes and unwanted objects',
+          'Introduction to filters and effects',
+        ],
+      },
+      {
+        module: 4,
+        title: 'Text, Shapes and Styles',
+        topics: [
+          'Adding and formatting text',
+          'Drawing and editing shapes',
+          'Using layer styles for creative effects',
+        ],
+      },
+      {
+        module: 5,
+        title: 'Project',
+        topics: [
+          'Create a social media post or flyer',
         ],
       },
     ],
@@ -115,7 +140,7 @@ export const Courses = [
     id: '3',
     title: 'Digital Marketing Mastery',
     description:
-      'Learn how to use SEO, Social Media, Paid Ads, and Content Marketing in real-world situations. Find out how to create, run, and improve digital marketing campaigns effectively.',
+      'Learn how to use SEO, Social Media, Email, and Content Marketing in real-world situations. Find out how to create, run, and improve digital marketing campaigns effectively.',
     duration: '12 weeks',
     slogan:
       'Boost Your Career! Join Digital Marketing Mastery to learn SEO, social media strategies, and analytics—drive growth, build brands, and master online marketing success',
@@ -131,35 +156,65 @@ export const Courses = [
       bio: 'Krishna Ale Magar teaches video production and digital marketing at The SRK University, covering editing in Premiere Pro and DaVinci Resolve, SEO, social media and measuring campaign results.',
     },
     whatYoullLearn: [
-      'Craft effective digital marketing strategies',
-      'Master SEO techniques to drive organic traffic',
-      'Leverage social media platforms for branding',
-      'Create impactful Google Ads campaigns',
-      'Analyze and optimize marketing performance',
-      'Build a portfolio showcasing your expertise',
+      'Set marketing goals and define your audience',
+      'Use SEO and keyword research to attract visitors',
+      'Create content for social media',
+      'Build an email list and write email campaigns',
+      'Understand affiliate marketing models',
+      'Plan a marketing strategy for a small business',
     ],
     curriculum: [
       {
-        week: 1,
-        title: 'Introduction to Digital Marketing',
+        module: 1,
+        title: 'Digital Marketing Basics',
         topics: [
-          'Understanding the digital marketing ecosystem',
-          'Basics of online branding',
-          'Goal setting and KPIs',
+          'Introduction to digital marketing',
+          'Overview of marketing channels',
+          'Setting goals and defining target audiences',
         ],
       },
       {
-        week: 2,
-        title: 'Search Engine Optimization (SEO)',
-        topics: ['On-page SEO', 'Off-page SEO', 'Keyword research'],
-      },
-      {
-        week: 3,
+        module: 2,
         title: 'Social Media Marketing',
         topics: [
-          'Facebook and Instagram Ads',
-          'Content strategy for social media',
-          'Analytics and performance tracking',
+          'Social media marketing',
+          'Creating engaging content',
+          'Understanding analytics and performance',
+        ],
+      },
+      {
+        module: 3,
+        title: 'Search Engine Optimization',
+        topics: [
+          'Basics of SEO and keyword research',
+          'On-page and off-page optimization',
+          'Tools for tracking SEO performance',
+        ],
+      },
+      {
+        module: 4,
+        title: 'Email and Content Marketing',
+        topics: [
+          'Building an email list',
+          'Creating effective email campaigns',
+          'What content marketing is',
+          'Types of content marketing',
+          'Creating a content marketing strategy',
+        ],
+      },
+      {
+        module: 5,
+        title: 'Affiliate Marketing',
+        topics: [
+          'What affiliate marketing is',
+          'Types of affiliate marketing models',
+        ],
+      },
+      {
+        module: 6,
+        title: 'Project',
+        topics: [
+          'Create a digital marketing strategy for a small business',
         ],
       },
     ],
@@ -193,7 +248,7 @@ export const Courses = [
     ],
     curriculum: [
       {
-        week: 1,
+        module: 1,
         title: 'Getting Started with After Effects',
         topics: [
           'Interface overview',
@@ -202,7 +257,7 @@ export const Courses = [
         ],
       },
       {
-        week: 2,
+        module: 2,
         title: 'Animating with Keyframes',
         topics: [
           'Working with layers and masks',
@@ -211,7 +266,7 @@ export const Courses = [
         ],
       },
       {
-        week: 3,
+        module: 3,
         title: 'Advanced Motion Graphics',
         topics: [
           'Using expressions',
@@ -225,7 +280,7 @@ export const Courses = [
     id: '5',
     title: 'Graphic Design Foundations',
     description:
-      'Build a strong foundation in graphic design by learning principles of typography, layout, and color theory. Perfect for aspiring designers and anyone looking to create stunning visuals.',
+      'Build a strong foundation in graphic design by learning the design process, composition, layout and branding. Perfect for aspiring designers and anyone looking to create stunning visuals.',
     duration: '14 weeks',
     slogan:
       'Build Your Creative Future! Enroll in Graphic Design Foundations to master design principles, typography, and layouts—turn your ideas into professional designs today!',
@@ -241,39 +296,45 @@ export const Courses = [
       bio: 'Kushal Poudel teaches graphic design at The SRK University, including layout, typography, colour and branding, with practical work in Photoshop and Adobe InDesign.',
     },
     whatYoullLearn: [
-      'Master basic graphic design principles',
-      'Understand typography and font pairing',
-      'Create balanced layouts',
-      'Work with color theory effectively',
-      'Design logos and brand identities',
-      'Build a professional design portfolio',
+      'Understand what graphic design is and how the design process works',
+      'Apply the basics of composition and layout',
+      'Tell print and digital design apart',
+      'Understand the basics of branding and identity',
+      'Find inspiration and design resources',
+      'Start building a design portfolio',
     ],
     curriculum: [
       {
-        week: 1,
+        module: 1,
         title: 'Introduction to Graphic Design',
         topics: [
-          'Understanding design principles',
-          'The role of a graphic designer',
-          'Setting up your workspace',
+          'What is graphic design',
+          'Overview of design tools and software',
+          'Understanding the design process',
         ],
       },
       {
-        week: 2,
-        title: 'Typography and Layout',
+        module: 2,
+        title: 'Composition and Layout',
         topics: [
-          'Choosing and pairing fonts',
-          'Creating grids and layouts',
-          'Using white space effectively',
+          'Basics of composition and layout',
         ],
       },
       {
-        week: 3,
-        title: 'Color and Branding',
+        module: 3,
+        title: 'Print, Digital and Branding',
         topics: [
-          'Color psychology',
-          'Designing logos',
-          'Building cohesive brand identities',
+          'Print vs. digital design',
+          'Introduction to branding and identity',
+        ],
+      },
+      {
+        module: 4,
+        title: 'Inspiration and Portfolio',
+        topics: [
+          'Finding design inspiration',
+          'Using free and paid design resources',
+          'Building a design portfolio',
         ],
       },
     ],
@@ -307,7 +368,7 @@ export const Courses = [
     ],
     curriculum: [
       {
-        week: 1,
+        module: 1,
         title: 'Getting Started with DaVinci Resolve',
         topics: [
           'Interface and project setup',
@@ -316,7 +377,7 @@ export const Courses = [
         ],
       },
       {
-        week: 2,
+        module: 2,
         title: 'Editing and Audio',
         topics: [
           'Trimming, cutting and ripple edits',
@@ -325,7 +386,7 @@ export const Courses = [
         ],
       },
       {
-        week: 3,
+        module: 3,
         title: 'Colour and Delivery',
         topics: [
           'Primary colour correction',
@@ -363,30 +424,38 @@ export const Courses = [
     ],
     curriculum: [
       {
-        week: 1,
-        title: 'After Effects Basics',
+        module: 1,
+        title: 'Getting Started',
         topics: [
-          'Interface and compositions',
-          'Importing assets',
-          'Layers and the timeline',
+          'Overview of motion graphics and animation',
+          'Exploring the After Effects interface',
+          'Importing media and creating compositions',
         ],
       },
       {
-        week: 2,
-        title: 'Animation Fundamentals',
+        module: 2,
+        title: 'Keyframe Animation',
         topics: [
-          'Keyframes and easing',
-          'Animating text',
-          'Shape layers and masks',
+          'Working with keyframes',
+          'Animating position, scale and rotation',
         ],
       },
       {
-        week: 3,
-        title: 'Effects and Output',
+        module: 3,
+        title: 'Text, Effects and Masks',
         topics: [
-          'Applying basic effects',
-          'Simple compositing',
-          'Rendering and exporting',
+          'Creating text animations',
+          'Adding effects and presets',
+          'Using masks and mattes',
+        ],
+      },
+      {
+        module: 4,
+        title: 'Rendering and Export',
+        topics: [
+          'Understanding render settings',
+          'Exporting animations for different platforms',
+          'Best practices for file management',
         ],
       },
     ],
@@ -419,7 +488,7 @@ export const Courses = [
     ],
     curriculum: [
       {
-        week: 1,
+        module: 1,
         title: 'InDesign Foundations',
         topics: [
           'Interface and workspace',
@@ -428,7 +497,7 @@ export const Courses = [
         ],
       },
       {
-        week: 2,
+        module: 2,
         title: 'Text and Layout',
         topics: [
           'Typography and text frames',
@@ -437,7 +506,7 @@ export const Courses = [
         ],
       },
       {
-        week: 3,
+        module: 3,
         title: 'Images, Colour and Export',
         topics: [
           'Placing and fitting images',
@@ -466,39 +535,34 @@ export const Courses = [
       bio: 'Kushal Poudel is an instructor at The SRK University. Alongside graphic design, he writes our free guides on communication skills, AI tools and career development for students.',
     },
     whatYoullLearn: [
-      'Develop strong verbal and non-verbal communication',
-      'Improve active listening skills',
-      'Master public speaking and presentation techniques',
-      'Enhance professional and business communication',
-      'Build confidence in social and workplace interactions',
-      'Handle conflicts and difficult conversations effectively',
+      'Understand what communication is and why it matters',
+      'Exchange ideas clearly',
+      'Build stronger connections with people',
+      'Use verbal communication well',
+      'Read and use non-verbal communication',
+      'Write clear messages',
     ],
     curriculum: [
       {
-        week: 1,
-        title: 'Introduction to Effective Communication',
+        module: 1,
+        title: 'Communication Basics',
         topics: [
-          'Understanding communication basics',
-          'Verbal vs. non-verbal communication',
-          'Overcoming communication barriers',
+          'Introduction to communication',
+          'What communication is',
+          'Exchanging ideas',
+          'Building strong connections',
+          'Communication as a two-way process',
+          'Why communication matters',
         ],
       },
       {
-        week: 2,
-        title: 'Active Listening and Interpersonal Skills',
+        module: 2,
+        title: 'Types of Communication',
         topics: [
-          'The importance of active listening',
-          'Developing empathy in conversations',
-          'Building rapport and trust',
-        ],
-      },
-      {
-        week: 3,
-        title: 'Public Speaking and Presentation Skills',
-        topics: [
-          'Overcoming stage fear',
-          'Structuring impactful speeches',
-          'Using body language effectively',
+          'The three main types',
+          'Verbal communication',
+          'Non-verbal communication',
+          'Written communication',
         ],
       },
     ],

@@ -62,18 +62,18 @@ export function CourseDetails() {
           </div>
           <div>
             <Accordion variant="splitted">
-              {(course.curriculum || []).map((week, index) => (
+              {(course.curriculum || []).map((item, index) => (
                 <AccordionItem
                   key={index}
-                  aria-label={`Week ${week.week}: ${week.title}`}
-                  title={`Week ${week.week}: ${week.title}`}
+                  aria-label={`Module ${item.module}: ${item.title}`}
+                  title={`Module ${item.module}: ${item.title}`}
                   className="text-textPrimary bg-bgPrimary my-1"
                   classNames={{
                     title: "text-textPrimary",
                   }}
                 >
                   <ul className="list-disc pl-5">
-                    {week.topics.map((topic, topicIndex) => (
+                    {item.topics.map((topic, topicIndex) => (
                       <li key={topicIndex}>{topic}</li>
                     ))}
                   </ul>

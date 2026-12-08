@@ -1,8 +1,10 @@
 export interface ArticleBlock {
-  type: "h2" | "h3" | "h4" | "p" | "ul" | "ol" | "image";
+  type: "h2" | "h3" | "h4" | "p" | "ul" | "ol" | "image" | "quote" | "table";
   text?: string;
   items?: string[];
   src?: string;
+  headers?: string[];
+  rows?: string[][];
 }
 
 export interface Article {
@@ -12,6 +14,7 @@ export interface Article {
   topicSlug: string;
   excerpt: string;
   readTime: string;
+  updated?: string; // YYYY-MM-DD, overrides the topic's updated date
   image: string;
   content: ArticleBlock[];
 }

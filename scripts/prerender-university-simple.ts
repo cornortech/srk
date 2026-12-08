@@ -81,7 +81,7 @@ function generateSitemap(): string {
     ...staticPaths.map((loc) => `  <url>\n    <loc>${SITE_URL}${loc}</loc>\n  </url>`),
     ...allArticles.map(
       (a) =>
-        `  <url>\n    <loc>${SITE_URL}/articles/${a.slug}</loc>\n    <lastmod>${getArticleDates(a.topicSlug).updated}</lastmod>\n  </url>`
+        `  <url>\n    <loc>${SITE_URL}/articles/${a.slug}</loc>\n    <lastmod>${a.updated ?? getArticleDates(a.topicSlug).updated}</lastmod>\n  </url>`
     ),
   ].join('\n');
 

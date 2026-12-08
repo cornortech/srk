@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import { useParams, Link, Navigate } from "react-router-dom";
 import { useAOS } from "../lib/aos";
 import { useSEO } from "../lib/useSEO";
@@ -9,6 +10,27 @@ import {
   getArticleAuthor,
   getArticleDates,
 } from "../data/articles/authors";
+
+// Article text supports **bold** and `code` only.
+function inline(text = ""): ReactNode[] {
+  return text.split(/(\*\*[^*]+\*\*|`[^`]+`)/g).map((part, i) => {
+    if (part.startsWith("**") && part.endsWith("**")) {
+      return (
+        <strong key={i} className="text-white/90 font-semibold">
+          {inline(part.slice(2, -2))}
+        </strong>
+      );
+    }
+    if (part.startsWith("`") && part.endsWith("`")) {
+      return (
+        <code key={i} className="text-sm text-primary/80 bg-white/[0.06] px-1.5 py-0.5 break-words">
+          {part.slice(1, -1)}
+        </code>
+      );
+    }
+    return part;
+  });
+}
 
 function renderBlock(block: ArticleBlock, i: number, alt: string) {
   if (block.type === "h2") {
@@ -47,7 +69,7 @@ function renderBlock(block: ArticleBlock, i: number, alt: string) {
         key={i}
         className="text-white/65 text-base leading-[1.85] mb-5"
       >
-        {block.text}
+        {inline(block.text)}
       </p>
     );
   }
@@ -60,10 +82,50 @@ function renderBlock(block: ArticleBlock, i: number, alt: string) {
             className="flex items-start gap-3 text-white/60 text-base leading-[1.8]"
           >
             <span className="w-1 h-1 rounded-full bg-primary/60 mt-[0.72rem] flex-shrink-0" />
-            {item}
+            <span className="min-w-0">{inline(item)}</span>
           </li>
         ))}
       </ul>
+    );
+  }
+  if (block.type === "quote") {
+    return (
+      <blockquote key={i} className="mb-6 border-l-2 border-white/15 bg-white/[0.03] px-5 py-4">
+        {block.items?.map((line, j) => (
+          <p key={j} className="text-white/65 text-base leading-[1.8] mb-2 last:mb-0">
+            {inline(line)}
+          </p>
+        ))}
+      </blockquote>
+    );
+  }
+  if (block.type === "table") {
+    const { headers = [], rows = [] } = block;
+    return (
+      <div key={i} className="mb-6 overflow-x-auto">
+        <table className="w-full text-left text-sm border border-white/[0.08]">
+          <thead>
+            <tr>
+              {headers.map((cell, j) => (
+                <th key={j} className="text-white/90 font-semibold px-4 py-2.5 border-b border-white/[0.08]">
+                  {inline(cell)}
+                </th>
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            {rows.map((row, j) => (
+              <tr key={j} className="border-b border-white/[0.05]">
+                {row.map((cell, k) => (
+                  <td key={k} className="text-white/60 px-4 py-2.5 align-top">
+                    {inline(cell)}
+                  </td>
+                ))}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
     );
   }
   if (block.type === "image") {
@@ -88,7 +150,7 @@ function renderBlock(block: ArticleBlock, i: number, alt: string) {
             <span className="text-primary/65 font-mono text-xs mt-[0.48rem] flex-shrink-0 w-5 tabular-nums">
               {j + 1}.
             </span>
-            {item}
+            <span className="min-w-0">{inline(item)}</span>
           </li>
         ))}
       </ol>
@@ -113,7 +175,8 @@ export default function ArticlePage() {
   if (!article) return <Navigate to="/articles" replace />;
 
   const author = getArticleAuthor(article.topicSlug);
-  const dates = getArticleDates(article.topicSlug);
+  const topicDates = getArticleDates(article.topicSlug);
+  const dates = { ...topicDates, updated: article.updated ?? topicDates.updated };
   const isPerson = author.id !== "srk-editorial";
   const articleUrl = `https://thesrkuniversity.com/articles/${article.slug}`;
   const structuredData = {

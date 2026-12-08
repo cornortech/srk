@@ -69,6 +69,22 @@ let failures = 0;
 // never drift out of sync with what's really on /articles.
 const ARTICLE_SLUGS = allArticles.map((article) => article.slug);
 
+// Stop the build rather than publish an article with a missing or wrong date,
+// or two articles fighting over one URL.
+const isDate = (value: string) => /^\d{4}-\d{2}-\d{2}$/.test(value) && !Number.isNaN(Date.parse(value));
+const badArticles = allArticles.filter(
+  (a, i) =>
+    !isDate(a.published ?? '') ||
+    (a.updated !== undefined && (!isDate(a.updated) || a.updated < a.published)) ||
+    ARTICLE_SLUGS.indexOf(a.slug) !== i,
+);
+if (badArticles.length) {
+  console.error(
+    'Fix the published/updated date or duplicate slug for:\n  ' + badArticles.map((a) => a.slug).join('\n  '),
+  );
+  process.exit(1);
+}
+
 // Content pages only: no login, payment or sales-funnel URLs. lastmod is
 // given only where we know the real date (articles).
 function generateSitemap(): string {
@@ -81,7 +97,7 @@ function generateSitemap(): string {
     ...staticPaths.map((loc) => `  <url>\n    <loc>${SITE_URL}${loc}</loc>\n  </url>`),
     ...allArticles.map(
       (a) =>
-        `  <url>\n    <loc>${SITE_URL}/articles/${a.slug}</loc>\n    <lastmod>${a.updated ?? getArticleDates(a.topicSlug).updated}</lastmod>\n  </url>`
+        `  <url>\n    <loc>${SITE_URL}/articles/${a.slug}</loc>\n    <lastmod>${getArticleDates(a).updated}</lastmod>\n  </url>`
     ),
   ].join('\n');
 

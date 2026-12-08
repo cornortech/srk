@@ -12,6 +12,8 @@ export const photoshopArticles: Article[] = [
     readTime: '10 min read',
     image:
       '/articles/how-to-create-social-media-graphics-using-photoshop-1.webp',
+    published: "2026-05-31",
+    updated: "2026-11-27",
     content: [
       {
         type: 'p',

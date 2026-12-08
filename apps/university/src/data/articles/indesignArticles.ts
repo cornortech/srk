@@ -9,6 +9,7 @@ export const indesignArticles: Article[] = [
     excerpt: "Set up, lay out and export a print-ready tri-fold brochure in InDesign, with panel sizes, bleed settings, image checks and a pre-print checklist.",
     readTime: "6 min read",
     image: "/articles/how-to-design-professional-brochures-in-adobe-indesign-1.webp",
+    published: "2026-05-31",
     updated: "2026-12-08",
     content: [
       { type: "p", text: "A brochure has little space and one job: help a reader decide to do something, such as visit, call or enrol. Good design makes the information easy to find. It also has to survive printing, folding and trimming." },
@@ -76,6 +77,7 @@ export const indesignArticles: Article[] = [
     excerpt: "InDesign now calls master pages \"parent pages\". Learn to create them, add automatic page numbers and running headers, and override items safely.",
     readTime: "5 min read",
     image: "/articles/master-pages-in-adobe-indesign-explained-1.webp",
+    published: "2026-05-31",
     updated: "2026-12-08",
     content: [
       { type: "p", text: "Imagine a 40-page report with the same footer, margins and page number position on every page. Building these by hand takes a long time, and one change means 40 edits. Parent pages solve this." },

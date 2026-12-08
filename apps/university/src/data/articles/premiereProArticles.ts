@@ -9,6 +9,7 @@ export const premiereProArticles: Article[] = [
     excerpt: "Learn how to install, edit, time and export Motion Graphics Templates (.mogrt) in Premiere Pro, with a worked lower-third example and fixes for common problems.",
     readTime: "7 min read",
     image: "/articles/a-complete-guide-to-motion-graphics-templates-in-premiere-pro-1.webp",
+    published: "2026-05-31",
     updated: "2026-12-08",
     content: [
       { type: "p", text: "A Motion Graphics Template is a ready-made animated graphic that you can reuse in Premiere Pro. Instead of building a name title from scratch for every video, you drag in a template, type the new name and move on. The files end in `.mogrt`." },

@@ -22,7 +22,7 @@ import { indesignArticles } from "./indesignArticles";
 import { communicationArticles } from "./communicationArticles";
 import { studentSuccessArticles } from "./studentSuccessArticles";
 
-export const allArticles = [
+const unsorted = [
   ...premiereProArticles,
   ...photoshopArticles,
   ...digitalMarketingArticles,
@@ -34,6 +34,14 @@ export const allArticles = [
   ...communicationArticles,
   ...studentSuccessArticles,
 ];
+
+// Newest first, so a new article appears at the top of /articles and the
+// homepage. Articles published on the same day are ordered by last update.
+export const allArticles = unsorted.sort(
+  (a, b) =>
+    b.published.localeCompare(a.published) ||
+    (b.updated ?? b.published).localeCompare(a.updated ?? a.published),
+);
 
 export const topics = [
   { slug: "premiere-pro", label: "Premiere Pro" },

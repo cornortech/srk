@@ -172,8 +172,7 @@ export default function ArticlePage() {
   if (!article) return <Navigate to="/articles" replace />;
 
   const author = getArticleAuthor(article.topicSlug);
-  const topicDates = getArticleDates(article.topicSlug);
-  const dates = { ...topicDates, updated: article.updated ?? topicDates.updated };
+  const dates = getArticleDates(article);
   const isPerson = author.id !== "srk-editorial";
   const articleUrl = `https://thesrkuniversity.com/articles/${article.slug}`;
   const structuredData = {

@@ -11,6 +11,8 @@ export const graphicDesignArticles: Article[] = [
     readTime: '5 min read',
     image:
       '/articles/principles-of-visual-hierarchy-every-designer-should-know-1.webp',
+    published: "2026-05-31",
+    updated: "2026-11-27",
     content: [
       {
         type: 'p',

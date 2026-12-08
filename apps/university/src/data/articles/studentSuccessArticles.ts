@@ -11,6 +11,8 @@ export const studentSuccessArticles: Article[] = [
     readTime: '7 min read',
     image:
       '/articles/essential-digital-skills-every-student-should-learn-1.webp',
+    published: "2026-07-22",
+    updated: "2026-11-27",
     content: [
       {
         type: 'p',
@@ -126,6 +128,8 @@ export const studentSuccessArticles: Article[] = [
     readTime: '6 min read',
     image:
       '/articles/how-internships-help-students-build-successful-careers-1.webp',
+    published: "2026-07-22",
+    updated: "2026-11-27",
     content: [
       {
         type: 'p',
@@ -230,6 +234,8 @@ export const studentSuccessArticles: Article[] = [
       'Good grades matter, but so do communication, time management, teamwork and adaptability. These are the college skills employers keep asking for, and how to build each one.',
     readTime: '7 min read',
     image: '/articles/top-skills-every-college-student-should-develop-1.webp',
+    published: "2026-07-22",
+    updated: "2026-11-27",
     content: [
       {
         type: 'p',
@@ -333,6 +339,8 @@ export const studentSuccessArticles: Article[] = [
       'You do not need a title to practice leadership. Clubs, group projects and small responsibilities are all ways to build skills employers look for.',
     readTime: '6 min read',
     image: '/articles/how-to-develop-leadership-skills-in-college-1.webp',
+    published: "2026-07-22",
+    updated: "2026-11-27",
     content: [
       {
         type: 'p',
@@ -439,6 +447,8 @@ export const studentSuccessArticles: Article[] = [
       'You do not need your whole life mapped out, but a simple plan helps. Here is how to work out your interests, explore options, build experience and prepare for the job market.',
     readTime: '7 min read',
     image: '/articles/best-career-planning-tips-for-university-students-1.webp',
+    published: "2026-07-22",
+    updated: "2026-11-27",
     content: [
       {
         type: 'p',
@@ -541,6 +551,8 @@ export const studentSuccessArticles: Article[] = [
       'Technical ability gets you the interview. Soft skills like communication, teamwork and adaptability often decide whether you keep the job and move up. Here is why they matter and how to improve them.',
     readTime: '7 min read',
     image: '/articles/why-soft-skills-matter-for-career-success-1.webp',
+    published: "2026-07-22",
+    updated: "2026-11-27",
     content: [
       {
         type: 'p',
@@ -646,6 +658,8 @@ export const studentSuccessArticles: Article[] = [
       'Online learning has changed who can go to university, how classes are taught and what skills graduates bring to work. Here is a balanced look at the benefits, the drawbacks and how to succeed as an online student.',
     readTime: '8 min read',
     image: '/articles/how-online-learning-is-changing-higher-education-1.webp',
+    published: "2026-07-22",
+    updated: "2026-11-27",
     content: [
       {
         type: 'p',
@@ -771,6 +785,8 @@ export const studentSuccessArticles: Article[] = [
       'Graduation opens several paths: a full-time job, further study or your own business. Here is how to think through each option and prepare for the one you choose.',
     readTime: '7 min read',
     image: '/articles/career-opportunities-after-graduation-1.webp',
+    published: "2026-07-22",
+    updated: "2026-11-27",
     content: [
       {
         type: 'p',
@@ -889,6 +905,8 @@ export const studentSuccessArticles: Article[] = [
       'You can write a good resume without much work experience. This guide shows how to choose a format, write each section and avoid the mistakes that get resumes ignored.',
     readTime: '7 min read',
     image: '/articles/how-to-build-a-strong-resume-as-a-student-1.webp',
+    published: "2026-07-22",
+    updated: "2026-11-27",
     content: [
       {
         type: 'p',
@@ -1005,6 +1023,8 @@ export const studentSuccessArticles: Article[] = [
       'Technology, remote work, green industries and data are reshaping the job market. Here is what students should know to prepare for the careers ahead.',
     readTime: '7 min read',
     image: '/articles/future-career-trends-every-student-should-know-1.webp',
+    published: "2026-07-22",
+    updated: "2026-11-27",
     content: [
       {
         type: 'p',
@@ -1109,6 +1129,8 @@ export const studentSuccessArticles: Article[] = [
       'Good notes help you understand, remember and revise. Learn the Cornell method, outlining, mapping and the habits that turn messy class notes into useful study material.',
     readTime: '7 min read',
     image: '/articles/effective-note-taking-methods-for-better-learning-1.webp',
+    published: "2026-07-22",
+    updated: "2026-11-27",
     content: [
       {
         type: 'p',

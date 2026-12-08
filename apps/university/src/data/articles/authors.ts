@@ -62,27 +62,12 @@ export const topicAuthor: Record<string, string> = {
   "student-success": "kushal-poudel",
 };
 
-// First published / last updated, taken from when each topic's articles
-// were added and last edited. Update `updated` when you revise a topic.
-export const topicDates: Record<string, { published: string; updated: string }> = {
-  "premiere-pro": { published: "2026-05-31", updated: "2026-08-02" },
-  "davinci-resolve": { published: "2026-05-31", updated: "2026-08-02" },
-  "digital-marketing": { published: "2026-05-31", updated: "2026-11-27" },
-  "photoshop": { published: "2026-05-31", updated: "2026-11-27" },
-  "graphic-design": { published: "2026-05-31", updated: "2026-11-27" },
-  "indesign": { published: "2026-05-31", updated: "2026-08-02" },
-  "after-effects": { published: "2026-05-31", updated: "2026-08-02" },
-  "ai-automation": { published: "2026-05-31", updated: "2026-08-02" },
-  "communication": { published: "2026-05-31", updated: "2026-08-02" },
-  "student-success": { published: "2026-07-22", updated: "2026-11-27" },
-};
-
 export function getArticleAuthor(topicSlug: string): Author {
   return authors[topicAuthor[topicSlug] ?? "srk-editorial"] ?? authors["srk-editorial"];
 }
 
-export function getArticleDates(topicSlug: string) {
-  return topicDates[topicSlug] ?? { published: "2026-05-31", updated: "2026-11-27" };
+export function getArticleDates(article: { published: string; updated?: string }) {
+  return { published: article.published, updated: article.updated ?? article.published };
 }
 
 export function formatDate(iso: string): string {

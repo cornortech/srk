@@ -14,7 +14,8 @@ export interface Article {
   topicSlug: string;
   excerpt: string;
   readTime: string;
-  updated?: string; // YYYY-MM-DD, overrides the topic's updated date
+  published: string; // YYYY-MM-DD, the day the article first went live
+  updated?: string; // YYYY-MM-DD, set when you revise the article
   image: string;
   content: ArticleBlock[];
 }

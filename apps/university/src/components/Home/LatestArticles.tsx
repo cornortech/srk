@@ -1,17 +1,11 @@
 import { Link } from "react-router-dom";
 import { ArrowRight, Clock } from "lucide-react";
 import { allArticles } from "../../data/articles";
-import { formatDate, getArticleAuthor, getArticleDates } from "../../data/articles/authors";
+import { formatDate, getArticleAuthor } from "../../data/articles/authors";
 import { imageAlt } from "../../data/articles/imageAlt";
 
-const latest = allArticles
-  .map((article) => {
-    const dates = getArticleDates(article.topicSlug);
-    return { article, published: dates.published, updated: article.updated ?? dates.updated };
-  })
-  // Newest first; articles published on the same day are ordered by last update.
-  .sort((a, b) => b.published.localeCompare(a.published) || b.updated.localeCompare(a.updated))
-  .slice(0, 6);
+// allArticles is already sorted newest first.
+const latest = allArticles.slice(0, 6);
 
 export function LatestArticles() {
   return (
@@ -23,7 +17,7 @@ export function LatestArticles() {
         </h2>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 text-left">
-          {latest.map(({ article, published }) => (
+          {latest.map((article) => (
             <Link
               key={article.slug}
               to={`/articles/${article.slug}`}
@@ -43,7 +37,7 @@ export function LatestArticles() {
                 <p className="text-sm text-white/60 leading-relaxed line-clamp-3 mb-4 flex-1">{article.excerpt}</p>
                 <p className="text-xs text-white/70">By {getArticleAuthor(article.topicSlug).name}</p>
                 <p className="flex items-center gap-3 text-xs text-white/40 mt-1">
-                  <time dateTime={published}>{formatDate(published)}</time>
+                  <time dateTime={article.published}>{formatDate(article.published)}</time>
                   <span className="flex items-center gap-1">
                     <Clock className="w-3 h-3" />
                     {article.readTime}

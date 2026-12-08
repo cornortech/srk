@@ -97,7 +97,6 @@ const BonusTimeline = () => {
                     loading="lazy"
                     width={48}
                     height={48}
-                    loading="lazy"
                     decoding="async"
                     className="w-12 h-12"
                   />
@@ -133,7 +132,6 @@ const BonusTimeline = () => {
                     loading="lazy"
                   width={64}
                   height={64}
-                  loading="lazy"
                   decoding="async"
                   className="w-16 h-16"
                 />

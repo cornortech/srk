@@ -629,7 +629,7 @@ export const digitalMarketingArticles: Article[] = [
     readTime: '9 min read',
     image:
       '/articles/how-to-measure-digital-marketing-performance-effectively-1.webp',
-    published: "2026-05-31",
+    published: "2026-07-22",
     updated: "2026-11-27",
     content: [
       {
@@ -785,7 +785,7 @@ export const digitalMarketingArticles: Article[] = [
     readTime: '10 min read',
     image:
       '/articles/how-to-create-a-successful-content-marketing-strategy-1.webp',
-    published: "2026-05-31",
+    published: "2026-07-22",
     updated: "2026-11-27",
     content: [
       {
@@ -932,7 +932,7 @@ export const digitalMarketingArticles: Article[] = [
       'Learn how search engines work and how to do keyword research, on-page SEO, technical checks and link building, with a practical checklist and a realistic timeline.',
     readTime: '10 min read',
     image: '/articles/beginners-guide-to-search-engine-optimization-1.webp',
-    published: "2026-05-31",
+    published: "2026-07-22",
     updated: "2026-11-27",
     content: [
       {
@@ -1066,7 +1066,7 @@ export const digitalMarketingArticles: Article[] = [
     readTime: '9 min read',
     image:
       '/articles/social-media-marketing-trends-every-business-should-know-1.webp',
-    published: "2026-05-31",
+    published: "2026-07-22",
     updated: "2026-11-27",
     content: [
       {

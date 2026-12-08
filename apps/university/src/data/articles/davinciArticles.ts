@@ -9,7 +9,7 @@ export const davinciArticles: Article[] = [
     excerpt: "Clean up dialogue, balance it with music and set final loudness in DaVinci Resolve, with starting settings, a worked example and common fixes.",
     readTime: "6 min read",
     image: "/articles/audio-editing-essentials-in-davinci-resolve-1.webp",
-    published: "2026-05-31",
+    published: "2026-07-22",
     updated: "2026-12-08",
     content: [
       { type: "p", text: "Viewers will forgive a slightly soft picture sooner than speech they cannot follow. You do not need a sound studio to fix most problems. You need to work in a sensible order and use your ears." },

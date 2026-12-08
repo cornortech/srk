@@ -9,7 +9,7 @@ export const afterEffectsArticles: Article[] = [
     excerpt: "Five widely used After Effects add-ons for glow, light and easing, how to install them, a worked neon title and what you can already do without them.",
     readTime: "6 min read",
     image: "/articles/best-after-effects-plugins-for-motion-designers-1.webp",
-    published: "2026-05-31",
+    published: "2026-07-22",
     updated: "2026-12-08",
     content: [
       { type: "p", text: "A good plugin saves time on something you do often. A pile of plugins you barely understand makes projects harder to open, share and fix. This guide covers five well-known add-ons, what each one does and when the built-in tools are enough." },

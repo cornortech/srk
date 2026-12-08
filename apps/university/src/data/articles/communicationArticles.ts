@@ -9,7 +9,7 @@ export const communicationArticles: Article[] = [
     excerpt: "Build speaking, listening and writing skills through class discussions, group work and messages to teachers, with examples and a two-week practice plan.",
     readTime: "5 min read",
     image: "/articles/how-to-improve-communication-skills-for-students-1.webp",
-    published: "2026-05-31",
+    published: "2026-07-22",
     updated: "2026-12-08",
     content: [
       { type: "p", text: "Students communicate all day: asking a question in class, working in a group, messaging a teacher, answering in an interview. These are skills, which means they improve with practice. You do not need to be naturally confident or talkative." },
@@ -90,7 +90,7 @@ export const communicationArticles: Article[] = [
     excerpt: "Practical ways to write clearer messages, listen well, run useful meetings and give feedback, with before-and-after examples you can copy.",
     readTime: "6 min read",
     image: "/articles/how-to-improve-professional-communication-skills-at-work-1.webp",
-    published: "2026-05-31",
+    published: "2026-07-22",
     updated: "2026-12-08",
     content: [
       { type: "p", text: "Most workplace misunderstandings come from ordinary things: a message with no clear request, a meeting that ends without a decision, or feedback so vague that nobody can act on it. These are habits, and you can change them one at a time." },
@@ -168,7 +168,7 @@ export const communicationArticles: Article[] = [
     excerpt: "Plan, practise and deliver a talk with more confidence, with a simple structure, a worked three-minute example and ways to handle nerves.",
     readTime: "5 min read",
     image: "/articles/public-speaking-tips-for-better-confidence-and-clear-communication-1.webp",
-    published: "2026-05-31",
+    published: "2026-07-22",
     updated: "2026-12-08",
     content: [
       { type: "p", text: "Feeling nervous before speaking is normal. A fast heartbeat, a dry mouth and the fear of forgetting your words affect experienced speakers too. The goal is not to remove nerves. It is to be prepared enough that your message still gets through." },

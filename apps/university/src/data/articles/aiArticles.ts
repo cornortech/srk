@@ -9,7 +9,7 @@ export const aiArticles: Article[] = [
     excerpt: "What AI changes for writers, designers and video makers, what it does badly, and a practical workflow that keeps content accurate and original.",
     readTime: "5 min read",
     image: "/articles/how-ai-is-transforming-content-creation-1.webp",
-    published: "2026-05-31",
+    published: "2026-07-22",
     updated: "2026-12-08",
     content: [
       { type: "p", text: "A few years ago, producing a first draft, a rough image or a set of captions took hours. Now a tool can produce all three in minutes. That changes how content is made, but not what makes it worth reading." },
@@ -83,7 +83,7 @@ export const aiArticles: Article[] = [
     excerpt: "A practical look at AI tools for writing, images, layouts and video, with a worked campaign example, the checks to make before publishing and common mistakes.",
     readTime: "6 min read",
     image: "/articles/best-ai-tools-for-designers-and-marketers-1.webp",
-    published: "2026-05-31",
+    published: "2026-07-22",
     updated: "2026-12-08",
     content: [
       { type: "p", text: "AI tools can draft a caption, remove a background or transcribe a video in a few moments. They cannot decide what your customer cares about, and they often get details wrong. The useful question is not which tool is best overall, but which one saves time on a job you already do." },
@@ -148,7 +148,7 @@ export const aiArticles: Article[] = [
     excerpt: "Pick the right task, automate it safely and keep a person in charge, with a worked enquiry-handling example and a checklist for small businesses.",
     readTime: "5 min read",
     image: "/articles/how-to-automate-repetitive-business-tasks-with-ai-1.webp",
-    published: "2026-05-31",
+    published: "2026-07-22",
     updated: "2026-12-08",
     content: [
       { type: "p", text: "Small businesses lose hours to copying details between apps, answering the same questions and building the same report. Some of this can be automated. Not all of it needs AI." },
@@ -222,7 +222,7 @@ export const aiArticles: Article[] = [
     excerpt: "Use AI for the repetitive parts of creative work without losing your own judgement: reusable prompts, a worked client project and the checks that matter.",
     readTime: "5 min read",
     image: "/articles/ai-productivity-tips-for-creative-professionals-1.webp",
-    published: "2026-05-31",
+    published: "2026-07-22",
     updated: "2026-12-08",
     content: [
       { type: "p", text: "Creative jobs include a surprising amount of work that is not very creative: renaming files, summarising client notes, resizing, transcribing and writing the same email again. That is where AI tools tend to help most." },

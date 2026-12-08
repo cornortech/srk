@@ -148,6 +148,7 @@ export default function BankRequest() {
                       <TableCell>{(page - 1) * 10 + index + 1}</TableCell>
                       <TableCell>
                         <Image
+                          alt={`${user.username} profile photo`}
                           src={getUniversityAssetUrl(user.profilePicture)}
                           width={30}
                           height={30}

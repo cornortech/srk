@@ -39,6 +39,7 @@ export default function ProfileSection({
   return (
     <div className="flex flex-col items-center  text-center">
       <Avatar
+        alt="Your profile photo"
         src={getUniversityAssetUrl(userDetails.profilePicture)}
         className="w-24 h-24 text-large"
         fallback={<User size={24} />}

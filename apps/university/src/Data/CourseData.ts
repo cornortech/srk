@@ -456,7 +456,7 @@ export const Courses = [
     slogan:
       'Master the art of communication! Build confidence, express ideas clearly, and connect with others effectively—unlock your full potential today!',
     level: 'Beginner',
-    img: '/coursesCommunicationSkill_c.webp',
+    img: '/courses/communicationSkills_c.webp',
     students: 3100,
     rating: 4.8,
     time: '2h 30m',

@@ -173,14 +173,14 @@ const AffiliateRequestVerification = () => {
                 <h3 className="text-2xl font-bold text-white mb-4">
                   Left Thumb
                   <div className="w-[130px] h-[150px] bg-white rounded-md">
-                    <img />
+                    <img alt="" />
                   </div>
                 </h3>
                 <div>
                   <h3 className="text-2xl font-bold text-white mb-4 ">
                     Right Thumb
                     <div className="w-[130px] h-[150px] bg-white rounded-md">
-                      <img />
+                      <img alt="" />
                     </div>
                   </h3>
                 </div>

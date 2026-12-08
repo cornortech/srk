@@ -74,6 +74,7 @@ export const UpdateProfilePicture = ({
         <CardBody>
           <div className="flex items-center justify-center">
             <Image
+              alt="Your profile photo"
               src={
                 file
                   ? URL.createObjectURL(file)

@@ -64,7 +64,7 @@ const LoginUserMenu = () => {
     <Dropdown>
       <DropdownTrigger>
         <NavbarItem className="hidden md:flex gap-x-4 items-center cursor-pointer">
-          <Avatar src={getUniversityAssetUrl(userDetails?.profilePicture) || ""} isBordered />
+          <Avatar src={getUniversityAssetUrl(userDetails?.profilePicture) || ""} alt="Your profile photo" isBordered />
           <div>
             <h1 className="font-bold">
               {userDetails?.firstName} {userDetails?.lastName}

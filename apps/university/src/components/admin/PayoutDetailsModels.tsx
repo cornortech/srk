@@ -177,6 +177,7 @@ export function PayoutDetailsModal({
             <div className="cursor-pointer">
               <h1 className="font-medium text-medium">QR Code</h1>
               <Image
+                alt="Payout QR code"
                 onClick={() => window.open(getUniversityAssetUrl(payout.qrUrl), "_blank")}
                 width={100}
                 height={100}

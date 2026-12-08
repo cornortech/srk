@@ -122,7 +122,7 @@ const AdminSrkBankPage: React.FC = () => {
                   </TableCell>
                   <TableCell>
                     <div className="flex gap-x-2 items-center">
-                      <Avatar src={getUniversityAssetUrl(statement?.profilePicture)} />
+                      <Avatar alt={`${statement?.username} profile photo`} src={getUniversityAssetUrl(statement?.profilePicture)} />
                       {statement?.username}
                     </div>
                   </TableCell>

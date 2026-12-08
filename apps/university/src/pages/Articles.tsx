@@ -4,6 +4,7 @@ import { useSEO } from "../lib/useSEO";
 import { Link } from "react-router-dom";
 import { ArrowRight, Clock, BookOpen } from "lucide-react";
 import { allArticles, topics } from "../data/articles";
+import { imageAlt } from "../data/articles/imageAlt";
 
 export default function ArticlesPage() {
   useAOS();
@@ -98,7 +99,7 @@ export default function ArticlesPage() {
               >
                 <img
                   src={featured.image}
-                  alt={featured.title}
+                  alt={imageAlt[featured.image] ?? featured.title}
                   className="w-full md:w-72 aspect-[16/10] md:aspect-auto object-cover flex-shrink-0"
                   loading="eager"
                 />
@@ -150,7 +151,7 @@ export default function ArticlesPage() {
                     >
                       <img
                         src={article.image}
-                        alt={article.title}
+                        alt={imageAlt[article.image] ?? article.title}
                         className="w-full aspect-[16/10] object-cover"
                         loading="lazy"
                       />

@@ -181,7 +181,7 @@ const tracks = [
   {
     id: "communication",
     name: "Communication Skills",
-    img: "/coursesCommunicationSkill.webp",
+    img: "/courses/communicationSkills.webp",
     category: "Professional Development",
     level: "Beginner",
     duration: "6 weeks",
@@ -247,7 +247,7 @@ export default function CourseTracksPage() {
               <div className="relative p-6 sm:p-8 border-b border-white/[0.06] flex flex-col sm:flex-row sm:items-center gap-4">
                 <img
                   src={track.img}
-                  alt={track.name}
+                  alt={`${track.name} course cover`}
                   loading="lazy"
                   className="w-14 h-14 rounded-xl object-cover bg-bgPrimary shrink-0"
                 />

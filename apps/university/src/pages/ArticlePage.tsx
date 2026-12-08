@@ -4,6 +4,7 @@ import { useAOS } from "../lib/aos";
 import { useSEO } from "../lib/useSEO";
 import { ArrowLeft, Clock, ChevronRight } from "lucide-react";
 import { allArticles } from "../data/articles";
+import { imageAlt } from "../data/articles/imageAlt";
 import type { ArticleBlock } from "../data/articles";
 import {
   formatDate,
@@ -133,7 +134,7 @@ function renderBlock(block: ArticleBlock, i: number, alt: string) {
       <img
         key={i}
         src={block.src}
-        alt={alt}
+        alt={imageAlt[block.src ?? ""] ?? alt}
         loading="lazy"
         className="w-full aspect-[16/9] object-cover border border-white/[0.08] my-8"
       />
@@ -374,7 +375,7 @@ export default function ArticlePage() {
                 >
                   <img
                     src={a.image}
-                    alt={a.title}
+                    alt={imageAlt[a.image] ?? a.title}
                     className="w-full aspect-[16/10] object-cover"
                     loading="lazy"
                   />

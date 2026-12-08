@@ -166,7 +166,7 @@ export const studentSuccessArticles: Article[] = [
       },
       {
         type: 'p',
-        text: 'Technical skills improve too. Depending on the field, you might pick up tools like CRM software, design platforms, data dashboards or lab equipment. Mention the specific tools in your resume; vague phrases like worked with software say very little.',
+        text: 'Technical skills improve too. Depending on the field, you might pick up tools like CRM software, design platforms, data dashboards or lab equipment. Mention the specific tools in your resume; vague phrases like “worked with software” say very little.',
       },
       { type: 'h3', text: 'Professional contacts' },
       {
@@ -271,7 +271,7 @@ export const studentSuccessArticles: Article[] = [
       { type: 'h3', text: 'Critical thinking' },
       {
         type: 'p',
-        text: 'Critical thinking means not accepting a claim just because it sounds confident. Ask what evidence supports it, who benefits if you believe it, and what an opposing view would say. In seminars, try questions like why do we think that is true or what would change this conclusion. Over time you will notice weak arguments faster, in readings and in everyday life.',
+        text: 'Critical thinking means not accepting a claim just because it sounds confident. Ask what evidence supports it, who benefits if you believe it, and what an opposing view would say. In seminars, try questions like “Why do we think that is true?” or “What would change this conclusion?” Over time you will notice weak arguments faster, in readings and in everyday life.',
       },
       { type: 'h3', text: 'Teamwork' },
       {
@@ -382,7 +382,7 @@ export const studentSuccessArticles: Article[] = [
       },
       {
         type: 'p',
-        text: 'Leaders must decide with imperfect information. A useful approach is to gather the key facts, hear from the people affected, choose, and then review the outcome. You will make some poor calls. That is normal. What matters is admitting it, fixing it and learning from it. Teams respect a leader who says that did not work, here is what we will change.',
+        text: 'Leaders must decide with imperfect information. A useful approach is to gather the key facts, hear from the people affected, choose, and then review the outcome. You will make some poor calls. That is normal. What matters is admitting it, fixing it and learning from it. Teams respect a leader who says, “That did not work. Here is what we will change.”',
       },
       { type: 'h2', text: 'Working With Other People' },
       { type: 'h3', text: 'Teamwork' },
@@ -421,7 +421,7 @@ export const studentSuccessArticles: Article[] = [
       { type: 'h2', text: 'Showing Leadership on Your Resume' },
       {
         type: 'p',
-        text: 'When you describe leadership experience, use specifics. Instead of president of the debate club, say organized weekly practice sessions for 25 members and coordinated travel to two tournaments. Numbers and outcomes make your experience credible.',
+        text: 'When you describe leadership experience, use specifics. Instead of “President of the debate club”, write “Organized weekly practice sessions for 25 members and coordinated travel to two tournaments”. Numbers and outcomes make your experience credible.',
       },
       { type: 'h2', text: 'Conclusion' },
       {
@@ -460,7 +460,7 @@ export const studentSuccessArticles: Article[] = [
       },
       {
         type: 'p',
-        text: 'Then set loose goals. For example: in five years I want a job where I use writing and research, ideally in a mission-driven organization. Goals like these are specific enough to guide choices but flexible enough to change.',
+        text: 'Then set loose goals. For example: “In five years I want a job where I use writing and research, ideally in a mission-driven organization.” Goals like these are specific enough to guide choices but flexible enough to change.',
       },
       { type: 'h3', text: 'Research real careers' },
       {
@@ -562,7 +562,7 @@ export const studentSuccessArticles: Article[] = [
       },
       {
         type: 'p',
-        text: 'Many workplace mistakes come from simple misunderstandings. A colleague who confirms the plan in writing, or says let me repeat that to make sure I have it right, prevents a lot of rework. Clear communication saves time and builds trust.',
+        text: 'Many workplace mistakes come from simple misunderstandings. A colleague who confirms the plan in writing, or says, “Let me repeat that to make sure I have it right,” prevents a lot of rework. Clear communication saves time and builds trust.',
       },
       { type: 'h3', text: 'Teamwork' },
       {
@@ -615,7 +615,7 @@ export const studentSuccessArticles: Article[] = [
       { type: 'h3', text: 'Ask for honest feedback' },
       {
         type: 'p',
-        text: 'Ask a friend, colleague or mentor one specific question, such as how could I make my presentations clearer? Specific questions get more useful answers than general ones. Then try one change at a time, so you can see what works.',
+        text: 'Ask a friend, colleague or mentor one specific question, such as “How could I make my presentations clearer?” Specific questions get more useful answers than general ones. Then try one change at a time, so you can see what works.',
       },
       { type: 'h3', text: 'Why employers care' },
       {
@@ -624,7 +624,7 @@ export const studentSuccessArticles: Article[] = [
       },
       {
         type: 'p',
-        text: 'Technical skills can be taught on the job, often within weeks. Attitude and ways of working are harder to change. A new hire who listens, learns quickly and gets along with the team is a safer bet than one who is brilliant but difficult. That is why interviewers ask behavioral questions such as tell me about a time you disagreed with a colleague.',
+        text: 'Technical skills can be taught on the job, often within weeks. Attitude and ways of working are harder to change. A new hire who listens, learns quickly and gets along with the team is a safer bet than one who is brilliant but difficult. That is why interviewers ask behavioral questions such as “Tell me about a time you disagreed with a colleague”.',
       },
       {
         type: 'p',
@@ -792,7 +792,7 @@ export const studentSuccessArticles: Article[] = [
       { type: 'h3', text: 'Searching for the right roles' },
       {
         type: 'p',
-        text: 'Start by listing the kinds of roles that fit your degree, skills and interests. Look at job boards, company websites, your university career service and professional networks. Read postings carefully and focus on roles where you meet most, though not necessarily all, of the requirements. Many employers will consider candidates who match about 70 percent of a list.',
+        text: 'Start by listing the kinds of roles that fit your degree, skills and interests. Look at job boards, company websites, your university career service and professional networks. Read postings carefully and focus on roles where you meet most, though not necessarily all, of the requirements. Many employers will consider candidates who do not match every item on the list.',
       },
       {
         type: 'p',
@@ -805,11 +805,11 @@ export const studentSuccessArticles: Article[] = [
       { type: 'h3', text: 'Preparing for interviews' },
       {
         type: 'p',
-        text: 'Research the company before the interview: what it does, who its customers are and what is in the news. Practice answers to common questions such as tell me about yourself, why do you want this role and describe a time you worked in a team. Use real examples, and structure them simply: situation, action, result.',
+        text: 'Research the company before the interview: what it does, who its customers are and what is in the news. Practice answers to common questions such as “Tell me about yourself”, “Why do you want this role?” and “Describe a time you worked in a team”. Use real examples, and structure them simply: situation, action, result.',
       },
       {
         type: 'p',
-        text: 'Prepare two or three questions of your own, such as what does success look like in the first six months. Arrive early, dress appropriately for the setting and send a short thank-you message afterward. If you are rejected, ask for feedback. Not everyone replies, but those who do give useful insight.',
+        text: 'Prepare two or three questions of your own, such as “What does success look like in the first six months?” Arrive early, dress appropriately for the setting and send a short thank-you message afterward. If you are rejected, ask for feedback. Not everyone replies, but those who do give useful insight.',
       },
       { type: 'h2', text: 'Path Two: Further Study' },
       { type: 'h3', text: 'Choosing the right program' },
@@ -925,7 +925,7 @@ export const studentSuccessArticles: Article[] = [
       { type: 'h3', text: 'Summary' },
       {
         type: 'p',
-        text: 'A short summary of two or three lines at the top can help. State your field, your strongest skills and what you are looking for. For example: Final-year business student with experience in social media and customer service, seeking a marketing internship. Avoid empty phrases like hard-working team player; show those qualities through your examples instead.',
+        text: 'A short summary of two or three lines at the top can help. State your field, your strongest skills and what you are looking for. For example: “Final-year business student with experience in social media and customer service, seeking a marketing internship.” Avoid empty phrases like “hard-working team player”; show those qualities through your examples instead.',
       },
       { type: 'h3', text: 'Education' },
       {
@@ -950,7 +950,7 @@ export const studentSuccessArticles: Article[] = [
       { type: 'h3', text: 'Projects, activities and volunteering' },
       {
         type: 'p',
-        text: 'These sections can carry a student resume. Describe projects in a line or two: what the project was, what you did and the result. For example, built a budgeting spreadsheet for a student society of 60 members that reduced event overspending. Numbers and results help.',
+        text: 'These sections can carry a student resume. Describe projects in a line or two: what the project was, what you did and the result. For example: “Built a budgeting spreadsheet for a student society of 60 members that reduced event overspending.” Numbers and results help.',
       },
       {
         type: 'p',
@@ -959,11 +959,11 @@ export const studentSuccessArticles: Article[] = [
       { type: 'h3', text: 'Work experience' },
       {
         type: 'p',
-        text: 'Include internships, part-time jobs, freelance work and even short-term roles. A weekend job in a shop shows customer service, cash handling and reliability. Start each bullet with an action verb, such as managed, organized, designed or improved, and focus on achievements instead of duties.',
+        text: 'Include internships, part-time jobs, freelance work and even short-term roles. A weekend job in a shop shows customer service, cash handling and reliability. Start each bullet with an action verb, such as “managed”, “organized”, “designed” or “improved”, and focus on achievements instead of duties.',
       },
       {
         type: 'p',
-        text: 'Compare these two lines. Worked at a cafe is vague. Served up to 150 customers per shift and trained two new staff members tells the reader something real.',
+        text: 'Compare these two lines. “Worked at a cafe” is vague. “Served up to 150 customers per shift and trained two new staff members” tells the reader something real.',
       },
       { type: 'h2', text: 'Polishing the Final Version' },
       { type: 'h3', text: 'Mistakes to avoid' },
@@ -1166,7 +1166,7 @@ export const studentSuccessArticles: Article[] = [
       { type: 'h3', text: 'Be brief' },
       {
         type: 'p',
-        text: "You cannot write everything, and you should not try. Focus on key ideas, definitions, examples, formulas and anything the lecturer repeats or writes on the board. Use abbreviations and symbols you will understand later, such as w/ for with or → for leads to. Leave gaps if you miss something, and fill them in after class using the textbook or a classmate's notes.",
+        text: "You cannot write everything, and you should not try. Focus on key ideas, definitions, examples, formulas and anything the lecturer repeats or writes on the board. Use abbreviations and symbols you will understand later, such as “w/” for “with” or “→” for “leads to”. Leave gaps if you miss something, and fill them in after class using the textbook or a classmate's notes.",
       },
       { type: 'h3', text: 'Use headings and structure' },
       {
@@ -1188,7 +1188,7 @@ export const studentSuccessArticles: Article[] = [
       { type: 'h3', text: 'Mark the important parts, sparingly' },
       {
         type: 'p',
-        text: 'Highlighting can help if used with restraint. If most of the page is yellow, nothing stands out. Pick a simple system, such as one color for definitions and one for examples, and use it only on the key lines. Writing short comments in the margin, like exam question or ask lecturer, is often more useful than highlighting.',
+        text: 'Highlighting can help if used with restraint. If most of the page is yellow, nothing stands out. Pick a simple system, such as one color for definitions and one for examples, and use it only on the key lines. Writing short comments in the margin, like “exam question” or “ask lecturer”, is often more useful than highlighting.',
       },
       { type: 'h3', text: 'Keep everything in one place' },
       {

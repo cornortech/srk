@@ -232,7 +232,7 @@ export const aiArticles: Article[] = [
       { type: "p", text: "A useful prompt gives five things:" },
       { type: "ol", items: ["**Role of the output:** what it is for.","**Audience:** who will see it.","**Material:** the facts or text to work from.","**Limits:** length, tone and what to avoid.","**Format:** a list, a table, three options."] },
       { type: "p", text: "Here is a template for turning messy client notes into a brief:" },
-      { type: "quote", items: ["Turn the notes below into a one-page design brief with these headings: goal, audience, deliverables, deadline, open questions. Use only what the notes say. If something is missing, list it under open questions and do not guess.","[paste notes]"] },
+      { type: "quote", items: ["Turn the notes below into a one-page design brief with these headings: goal, audience, deliverables, deadline, open questions. Use only what the notes say. If something is missing, list it under open questions and do not guess.","(Paste your notes here.)"] },
       { type: "p", text: "The last two sentences matter. They reduce the chance of the tool filling gaps with invented details." },
       { type: "p", text: "Save your best prompts in a simple document with a short title for each. Improve them when the result disappoints." },
       { type: "h2", text: "Good uses" },

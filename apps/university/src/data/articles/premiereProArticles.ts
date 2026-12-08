@@ -67,7 +67,7 @@ export const premiereProArticles: Article[] = [
       { type: "h3", text: "Can I use the same template in many videos?" },
       { type: "p", text: "Usually yes, but the template's licence decides this. Templates you created yourself are yours to reuse." },
       { type: "h2", text: "Practice exercise" },
-      { type: "p", text: "Take any short clip of a person talking. Add a lower third, change both lines of text, set it to five seconds and check Safe Margins. Then export your own version as a new template and use it on a second clip. After that, you have used the whole workflow once from start to finish." },
+      { type: "p", text: "Take any short clip of a person talking. Add a lower third, change both lines of text, set it to five seconds and check Safe Margins. Then export your own version as a new template and use it on a second clip. By then you will have used the whole workflow once, from start to finish." },
     ],
   },
 ];

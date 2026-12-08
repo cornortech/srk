@@ -40,7 +40,7 @@ export const afterEffectsArticles: Article[] = [
       { type: "p", text: "**Good for:** matching the feel of many layers after you have tuned one." },
       { type: "image", src: "/articles/best-after-effects-plugins-for-motion-designers-2.webp" },
       { type: "h2", text: "5. Motion Bro, for presets" },
-      { type: "p", text: "Motion Bro is an extension for browsing and applying preset packs such as transitions and text animations. The packs have their own prices and licences Check the maker's page for the price and supported After Effects versions." },
+      { type: "p", text: "Motion Bro is an extension for browsing and applying preset packs such as transitions and text animations. The packs have their own prices and licences. Check the maker's page for the price and supported After Effects versions." },
       { type: "p", text: "**Good for:** quick drafts when time is short." },
       { type: "p", text: "**Watch out for:** videos that look like everyone else's. Change colours, fonts and timing." },
       { type: "h2", text: "Worked example: a neon title with Saber" },

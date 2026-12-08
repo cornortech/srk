@@ -35,7 +35,7 @@ Here is a template for turning messy client notes into a brief:
 
 > Turn the notes below into a one-page design brief with these headings: goal, audience, deliverables, deadline, open questions. Use only what the notes say. If something is missing, list it under open questions and do not guess.
 >
-> [paste notes]
+> (Paste your notes here.)
 
 The last two sentences matter. They reduce the chance of the tool filling gaps with invented details.
 

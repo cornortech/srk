@@ -625,7 +625,7 @@ export const digitalMarketingArticles: Article[] = [
     topic: 'Digital Marketing',
     topicSlug: 'digital-marketing',
     excerpt:
-      "Traffic and likes are easy to count, but they don't tell you if marketing is paying off. Here are the metrics that matter, the formulas behind them, and a worked example with real numbers.",
+      "Traffic and likes are easy to count, but they don't tell you if marketing is paying off. Here are the metrics that matter, the formulas behind them, and a worked example.",
     readTime: '9 min read',
     image:
       '/articles/how-to-measure-digital-marketing-performance-effectively-1.webp',
@@ -697,7 +697,7 @@ export const digitalMarketingArticles: Article[] = [
         type: 'image',
         src: '/articles/how-to-measure-digital-marketing-performance-effectively-2.webp',
       },
-      { type: 'h2', text: '3. A Worked Example With Real Numbers' },
+      { type: 'h2', text: '3. A Worked Example With Numbers' },
       {
         type: 'p',
         text: 'Imagine an online shop selling a product for 45 dollars that costs 20 dollars to make and ship. It spends 500 dollars on ads in one month. The ads get 2,000 clicks and 40 purchases. This is a hypothetical example, but the arithmetic works for any business.',
@@ -708,7 +708,7 @@ export const digitalMarketingArticles: Article[] = [
       },
       {
         type: 'p',
-        text: 'Now the part most people skip. Gross profit = 1,800 − (40 × 20) = 1,000 dollars. Marketing ROI = (1,000 − 500) ÷ 500 = 100%. The campaign returned its cost and doubled it.',
+        text: 'Now the part most people skip. Gross profit = 1,800 − (40 × 20) = 1,000 dollars. Marketing ROI = (1,000 − 500) ÷ 500 = 100%. The campaign earned back its cost and the same amount again.',
       },
       {
         type: 'p',
@@ -842,7 +842,7 @@ export const digitalMarketingArticles: Article[] = [
       },
       {
         type: 'p',
-        text: 'Search intent matters here. Someone searching for a phrase like how to track business expenses wants a practical walkthrough, while someone searching for best expense app wants comparisons. Match the format to the intent or the page will not satisfy visitors, however well written it is.',
+        text: 'Search intent matters here. Someone searching for a phrase like “how to track business expenses” wants a practical walkthrough, while someone searching for “best expense app” wants comparisons. Match the format to the intent or the page will not satisfy visitors, however well written it is.',
       },
       {
         type: 'p',
@@ -965,12 +965,12 @@ export const digitalMarketingArticles: Article[] = [
       },
       {
         type: 'p',
-        text: 'Beginners usually do better targeting specific, longer phrases. A site with little authority will struggle to rank for SEO, but a phrase like SEO checklist for a small bakery website is narrower, easier to satisfy well and more likely to attract visitors who need exactly that.',
+        text: 'Beginners usually do better targeting specific, longer phrases. A site with little authority will struggle to rank for “SEO”, but a phrase like “SEO checklist for a small bakery website” is narrower, easier to satisfy well and more likely to attract visitors who need exactly that.',
       },
       { type: 'h3', text: 'Understanding Search Intent' },
       {
         type: 'p',
-        text: 'Intent is the reason behind a search. Informational searches want to learn something, such as how to write a meta description. Commercial searches compare options, such as best website builders for small business. Transactional searches are ready to act, such as buy domain name. Navigational searches look for a specific site.',
+        text: 'Intent is the reason behind a search. Informational searches want to learn something, such as “how to write a meta description”. Commercial searches compare options, such as “best website builders for small business”. Transactional searches are ready to act, such as “buy domain name”. Navigational searches look for a specific site.',
       },
       {
         type: 'p',

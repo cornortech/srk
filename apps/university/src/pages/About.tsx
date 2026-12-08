@@ -89,10 +89,10 @@ export default function AboutPage() {
               { title: 'Premiere Pro Mastery', meta: 'Intermediate · about 10 weeks', text: 'Video editing from project setup to advanced techniques, cutting, transitions and export.' },
               { title: 'Photoshop Essentials', meta: 'Beginner · about 8 weeks', text: 'Photo editing and retouching, layers, text and designing graphics for print and social media.' },
               { title: 'Digital Marketing Mastery', meta: 'Intermediate · about 12 weeks', text: 'Search engine optimization, social media marketing, content and measuring campaign results.' },
-              { title: 'After Effects for Motion Graphics', meta: 'Advanced · about 12 weeks', text: 'Keyframe animation, motion design principles and advanced motion graphics workflows.' },
+              { title: 'After Effects for Motion Graphics', meta: 'Advanced · coming soon', text: 'Keyframe animation, motion design principles and advanced motion graphics workflows.' },
               { title: 'Graphic Design Foundations', meta: 'Beginner · about 14 weeks', text: 'Design principles, typography and layout, colour and building a consistent brand.' },
-              { title: 'DaVinci Resolve Basics', meta: 'Beginner · about 10 weeks', text: 'Editing, colour correction and audio basics in a free professional editing tool.' },
-              { title: 'Adobe InDesign', meta: 'Beginner · about 8 weeks', text: 'Multi-page layouts such as brochures, magazines and reports, master pages and print preparation.' },
+              { title: 'DaVinci Resolve Basics', meta: 'Beginner · coming soon', text: 'Editing, colour correction and audio basics in a free professional editing tool.' },
+              { title: 'Adobe InDesign', meta: 'Beginner · coming soon', text: 'Multi-page layouts such as brochures, magazines and reports, master pages and print preparation.' },
               { title: 'Communication Skills', meta: 'Beginner · about 6 weeks', text: 'Verbal, non-verbal and written communication, active listening and public speaking.' },
             ].map((course) => (
               <Card key={course.title} className="bg-bgSecondary text-textPrimary">

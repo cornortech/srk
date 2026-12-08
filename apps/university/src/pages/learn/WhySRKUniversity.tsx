@@ -56,18 +56,18 @@ const courses = [
     category: 'Visual Design',
     level: 'Intermediate',
   },
-  { name: 'Adobe InDesign', category: 'Publishing', level: 'Intermediate' },
+  { name: 'Adobe InDesign (coming soon)', category: 'Publishing', level: 'Intermediate' },
   {
     name: 'Premiere Pro Mastery',
     category: 'Video Production',
     level: 'Intermediate',
   },
   {
-    name: 'After Effects for Motion Graphics',
+    name: 'After Effects for Motion Graphics (coming soon)',
     category: 'Animation',
     level: 'Advanced',
   },
-  { name: 'DaVinci Resolve', category: 'Video Production', level: 'Beginner' },
+  { name: 'DaVinci Resolve (coming soon)', category: 'Video Production', level: 'Beginner' },
   {
     name: 'Digital Marketing Mastery',
     category: 'Marketing',

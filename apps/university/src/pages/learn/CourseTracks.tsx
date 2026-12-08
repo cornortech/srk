@@ -264,6 +264,11 @@ export default function CourseTracksPage() {
                     </span>
                   </div>
                   <h2 className="text-xl font-bold text-white">{track.name}</h2>
+                  {["after-effects", "davinci", "indesign"].includes(track.id) && (
+                    <span className="inline-block w-fit self-start rounded-full border border-primary/60 px-3 py-0.5 text-xs font-semibold uppercase tracking-wider text-primary">
+                      Coming soon
+                    </span>
+                  )}
                 </div>
               </div>
 

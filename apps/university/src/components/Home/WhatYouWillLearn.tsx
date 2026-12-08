@@ -45,6 +45,11 @@ export const ProvideSection = () => {
                           <h3 className="text-lg font-bold text-textPrimary mb-2 truncate">
                             {course.title}
                           </h3>
+                          {course.comingSoon && (
+                            <span className="self-center rounded-full border border-primary/60 px-3 py-0.5 text-xs font-semibold uppercase tracking-wider text-primary">
+                              Coming soon
+                            </span>
+                          )}
                           <p className="text-sm font-light">{course.slogan}</p>
                         </div>
                       </CardBody>

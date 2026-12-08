@@ -226,7 +226,8 @@ export const Courses = [
       'Develop professional motion graphics, animation, and visual effects in the context of practical projects that enhance your creativity.',
     duration: '12 weeks',
     slogan:
-      'Bring Ideas to Life! Master After Effects for Motion Graphics and create stunning animations, visual effects, and dynamic designs—unlock your creativity today!',
+      'Coming soon. Lessons for this course are not available yet.',
+    comingSoon: true,
 
     level: 'Advanced',
     img: '/courses/AE_c.webp',
@@ -346,7 +347,8 @@ export const Courses = [
       'Learn how to edit videos using DaVinci Resolve. Discover how to use colour correction, audio editing, and get some practical editing skills with hands-on projects.',
     duration: '10 weeks',
     slogan:
-      "Empower Your Future! Enroll in davinci Basic to master essential skills, boost productivity, and stay ahead in today's tech-driven world!",
+      'Coming soon. Lessons for this course are not available yet.',
+    comingSoon: true,
 
     level: 'Beginner',
     img: '/courses/davinci_c.webp',
@@ -467,7 +469,8 @@ export const Courses = [
       'Learn to design print and digital publications using Adobe InDesign. Acquire the necessary skills and experience through specific examples of applications.',
     duration: '8 weeks',
     slogan:
-      'Transform your creativity into stunning visuals! Enroll in Adobe Indesign and master the tools to design, edit, and create like a pro—unlock your artistic potential today!',
+      'Coming soon. Lessons for this course are not available yet.',
+    comingSoon: true,
     level: 'Beginner',
     img: '/courses/Id_c.webp',
     students: 2200,

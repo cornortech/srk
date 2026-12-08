@@ -47,7 +47,7 @@ const faqGroups: FAQGroup[] = [
       {
         question: 'Which courses do you offer?',
         answer:
-          'Our current courses are Premiere Pro Mastery, Photoshop Essentials, Digital Marketing Mastery, After Effects for Motion Graphics, Graphic Design Foundations, DaVinci Resolve Basics, Adobe InDesign and Communication Skills. We add and update courses over time, and the course list on the homepage always shows what is currently available.',
+          'Our current courses are Premiere Pro Mastery, Photoshop Essentials, Digital Marketing Mastery, Graphic Design Foundations, After Effects and Communication Skills. After Effects for Motion Graphics, DaVinci Resolve Basics and Adobe InDesign are coming soon. We add and update courses over time, and the course list on the homepage always shows what is currently available.',
       },
       {
         question: 'How long does a course take?',

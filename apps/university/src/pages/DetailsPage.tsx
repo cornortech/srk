@@ -40,6 +40,12 @@ export function CourseDetails() {
                 {course?.title}
               </h1>
               <p className="text-lg mb-6">{course?.description}</p>
+              {course.comingSoon && (
+                <p className="mb-6 rounded-lg border border-primary/60 px-4 py-3 text-primary">
+                  Coming soon. Lessons for this course are not available yet;
+                  the outline below shows what is planned.
+                </p>
+              )}
               <div className="flex flex-wrap justify-between items-center">
                 <div className="flex items-center mb-4 sm:mb-0">
                   <Clock className="w-5 h-5 mr-2 text-primary" />
@@ -57,7 +63,7 @@ export function CourseDetails() {
         <div className="bg-bgSecondary text-textPrimary flex flex-col gap-4 rounded-xl py-6 px-4  mb-10 w-full  ">
           <div className="text-2xl font-bold text-center">
             <h2 className="text-2xl font-bold text-primary">
-              Course Curriculum
+              {course.comingSoon ? "Planned Curriculum" : "Course Curriculum"}
             </h2>
           </div>
           <div>
@@ -142,13 +148,15 @@ export function CourseDetails() {
 
         <CertificateNote />
 
-        <div className="text-center">
-          <AnimationButton
-          onClick={() => {
-              navigate(`/auth/sign-up?packageId=${proPackageId}`);
-            }}
-          />
-        </div>
+        {!course.comingSoon && (
+          <div className="text-center">
+            <AnimationButton
+            onClick={() => {
+                navigate(`/auth/sign-up?packageId=${proPackageId}`);
+              }}
+            />
+          </div>
+        )}
       </div>
     </div>
   );

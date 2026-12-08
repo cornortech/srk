@@ -21,7 +21,7 @@ export const authors: Record<string, Author> = {
     role: "Video & Digital Marketing Instructor",
     photo: "/gallery/krishnaAle.webp",
     bio: "Krishna teaches video production and digital marketing at The SRK University, covering editing in Premiere Pro and DaVinci Resolve, SEO, social media and measuring campaign results.",
-    linkedin: "https://www.linkedin.com/in/krishna-ale-magar",
+    linkedin: "",
   },
   "kushal-poudel": {
     id: "kushal-poudel",

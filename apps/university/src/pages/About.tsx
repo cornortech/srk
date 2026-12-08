@@ -176,7 +176,7 @@ export default function AboutPage() {
                 name: 'Mr. Krishna Ale Magar',
                 role: 'Video & Digital Marketing',
                 image: '/gallery/krishnaAle.webp',
-                linkedin: 'https://www.linkedin.com/in/krishna-ale-magar',
+                linkedin: '',
                 description:
                   'Teaches video production and digital marketing, including Premiere Pro, DaVinci Resolve, SEO and social media.',
               },

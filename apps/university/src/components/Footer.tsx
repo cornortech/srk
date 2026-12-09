@@ -101,6 +101,14 @@ export function Footer() {
               </li>
               <li>
                 <Link
+                  to="/free-resources"
+                  className="hover:text-white transition-colors"
+                >
+                  Free Resources
+                </Link>
+              </li>
+              <li>
+                <Link
                   to="/getting-started"
                   className="hover:text-white transition-colors"
                 >

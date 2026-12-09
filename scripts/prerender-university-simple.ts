@@ -30,6 +30,9 @@ const PAGES_TO_RENDER = [
   '/getting-started',
   '/help',
   '/articles',
+  '/free-resources',
+  '/free-resources/resume-checklist',
+  '/free-resources/skill-roadmap',
   '/terms-and-conditions',
   '/privacy-policy',
   '/disclaimer',
@@ -89,7 +92,8 @@ if (badArticles.length) {
 // given only where we know the real date (articles).
 function generateSitemap(): string {
   const staticPaths = [
-    '/', '/articles', '/about', '/features', '/how-it-works', '/getting-started',
+    '/', '/articles', '/free-resources', '/free-resources/resume-checklist',
+    '/free-resources/skill-roadmap', '/about', '/features', '/how-it-works', '/getting-started',
     '/faq', '/help', '/contact', '/privacy-policy', '/terms-and-conditions',
     '/disclaimer', '/affiliate-terms',
   ];

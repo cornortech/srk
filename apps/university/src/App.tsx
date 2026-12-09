@@ -60,6 +60,9 @@ const BankRequest = lazy(() => import('./pages/admin/ BankRequest'));
 const VerificatinPendingPage = lazy(() => import('./pages/admin/PaymentVerification').then(m => ({ default: m.VerificatinPendingPage })));
 const PaymentVerificationAuthPage = lazy(() => import('./pages/auth/PaymentVerification'));
 const PackageSinglePage = lazy(() => import('./pages/PackageDetails'));
+const FreeResourcesPage = lazy(() => import('./pages/FreeResources'));
+const ResumeChecklistPage = lazy(() => import('./pages/ResumeChecklist'));
+const SkillRoadmapPage = lazy(() => import('./pages/SkillRoadmap'));
 const DisclaimerPage = lazy(() => import('./pages/Disclaimer'));
 const CreateWebinar = lazy(() => import('./pages/admin/CreateWebinar'));
 const AdminWebinarList = lazy(() => import('./components/admin/webinar/WebinarListTable/WebinarListTable'));
@@ -142,6 +145,9 @@ const AppRouter = () => {
         // The blog was folded into Articles; nginx 301s these for crawlers.
         { path: '/blog', element: <Navigate to="/articles" replace /> },
         { path: '/blog/:slug', element: <BlogRedirect /> },
+        { path: '/free-resources', element: <Suspense fallback={<PageLoader />}><FreeResourcesPage /></Suspense> },
+        { path: '/free-resources/resume-checklist', element: <Suspense fallback={<PageLoader />}><ResumeChecklistPage /></Suspense> },
+        { path: '/free-resources/skill-roadmap', element: <Suspense fallback={<PageLoader />}><SkillRoadmapPage /></Suspense> },
         { path: '/faq', element: <Suspense fallback={<PageLoader />}><FAQ /></Suspense> },
         { path: '/features', element: <Suspense fallback={<PageLoader />}><Features /></Suspense> },
         { path: '/getting-started', element: <Suspense fallback={<PageLoader />}><GettingStarted /></Suspense> },

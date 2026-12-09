@@ -5,6 +5,8 @@ export const Courses = [
     description:
       'Learn video editing in Premiere Pro, from the workspace and timeline to transitions, effects, audio, keyframes and export.',
     duration: '12 lessons · 1h 27m',
+    lessonCount: 12,
+    videoMinutes: 87,
     slogan:
       'Learn to import media, cut and arrange clips on the timeline, add effects, audio and keyframe animation, and export your video for YouTube and other platforms.',
     level: 'Intermediate',
@@ -70,6 +72,8 @@ export const Courses = [
     description:
       'Build your Photoshop skills through practical lessons. Edit photos, retouch images, and create professional graphics with confidence.',
     duration: '13 lessons · 2h 19m',
+    lessonCount: 13,
+    videoMinutes: 139,
     slogan:
       'Learn to select, crop and layer images, retouch photos, add text and shapes, and finish with a social media post or flyer.',
     level: 'Beginner',
@@ -142,6 +146,8 @@ export const Courses = [
     description:
       'Learn how to use SEO, Social Media, Email, and Content Marketing in real-world situations. Find out how to create, run, and improve digital marketing campaigns effectively.',
     duration: '17 lessons · 1h 15m',
+    lessonCount: 17,
+    videoMinutes: 75,
     slogan:
       'Learn the basics of SEO, social media, email and content marketing, then plan a marketing strategy for a small business.',
 
@@ -283,6 +289,8 @@ export const Courses = [
     description:
       'Build a strong foundation in graphic design by learning the design process, composition, layout and branding. Perfect for aspiring designers and anyone looking to create stunning visuals.',
     duration: '9 lessons · 52m',
+    lessonCount: 9,
+    videoMinutes: 52,
     slogan:
       'Learn the design process, composition and layout, the difference between print and digital design, and how to start a portfolio.',
 
@@ -404,6 +412,8 @@ export const Courses = [
     description:
       'Create advanced animations, visual effects, and motion graphics. Build your skills through practical projects.',
     duration: '11 lessons · 1h 31m',
+    lessonCount: 11,
+    videoMinutes: 91,
     slogan:
       'Learn to animate with keyframes, create text animations, use masks and effects, and render your work for different platforms.',
     level: 'Beginner',
@@ -525,6 +535,8 @@ export const Courses = [
     description:
       'Enhance your ability to communicate effectively in personal and professional settings. Learn key techniques to improve verbal, non-verbal, and written communication for impactful interactions.',
     duration: '10 lessons · 51m',
+    lessonCount: 10,
+    videoMinutes: 51,
     slogan:
       'Learn what communication is and how verbal, non-verbal and written communication work.',
     level: 'Beginner',

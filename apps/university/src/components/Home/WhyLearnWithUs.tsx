@@ -36,6 +36,7 @@ const points = [
 ];
 
 const explore = [
+  { to: "/free-resources", label: "Free tools and checklists" },
   { to: "/learn/why-srk-university", label: "About our approach" },
   { to: "/learn/uncover-essentials", label: "Course essentials" },
   { to: "/learn/exclusive-community", label: "The learning community" },

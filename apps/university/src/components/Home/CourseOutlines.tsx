@@ -12,7 +12,7 @@ export function CourseOutlines() {
   return (
     <section aria-labelledby="course-outlines" className="py-12 px-4 sm:px-8">
       <div className="max-w-6xl mx-auto">
-        <h3 className="text-primary">COURSE OUTLINES</h3>
+        <p className="text-primary">COURSE OUTLINES</p>
         <h2 id="course-outlines" className="text-4xl font-bold mb-10 text-center">
           INSIDE TWO OF OUR COURSES
         </h2>

@@ -20,7 +20,7 @@ export const ProvideSection = () => {
       <section id="courses" className="py-8 mb-4 ">
         <div className="w-full px-4">
           <div data-aos="fade-right" data-aos-duration="1200">
-            <h3 className="text-primary">THE SRK UNIVERSITY</h3>
+            <p className="text-primary">THE SRK UNIVERSITY</p>
             <h2 className="text-4xl font-bold mb-12 text-center">
               WHAT YOU'LL LEARN
             </h2>

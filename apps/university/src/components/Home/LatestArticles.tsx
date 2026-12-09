@@ -11,9 +11,9 @@ export function LatestArticles() {
   return (
     <section aria-labelledby="latest-articles" className="py-12 px-4 sm:px-8">
       <div className="max-w-6xl mx-auto">
-        <h3 className="text-primary">FREE GUIDES</h3>
+        <p className="text-primary">FREE GUIDES</p>
         <h2 id="latest-articles" className="text-4xl font-bold mb-10 text-center">
-          LATEST ARTICLES
+          Featured Free Guides &amp; Tutorials
         </h2>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 text-left">

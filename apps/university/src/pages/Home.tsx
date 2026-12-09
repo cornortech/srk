@@ -55,6 +55,7 @@ const LibrarySection = lazy(() =>
 );
 
 const WhyLearnWithUs = lazy(() => import('../components/Home/WhyLearnWithUs'));
+const FreeToolsSection = lazy(() => import('../components/Home/FreeToolsSection'));
 const LatestArticles = lazy(() =>
   import('../components/Home/LatestArticles').then((m) => ({
     default: m.LatestArticles,
@@ -194,11 +195,9 @@ export const Home = () => {
         <LazySection height="900px">
           <LatestArticles />
         </LazySection>
-        <div id="plans" className="scroll-mt-20">
-          <LazySection height="500px">
-            <PackageSection />
-          </LazySection>
-        </div>
+        <LazySection height="500px">
+          <FreeToolsSection />
+        </LazySection>
         <LazySection height="700px">
           <WhyLearnWithUs />
         </LazySection>
@@ -208,6 +207,11 @@ export const Home = () => {
         <LazySection height="400px">
           <UpCommingCoureses />
         </LazySection>
+        <div id="plans" className="scroll-mt-20">
+          <LazySection height="500px">
+            <PackageSection />
+          </LazySection>
+        </div>
         {/* Hidden until real testimonials exist (see note at the import above).
         <LazySection height="500px">
           <TestimonialCarousel />

@@ -1,4 +1,5 @@
 import { Button, Card, CardBody, Divider, Image } from "@nextui-org/react";
+import { formatPrice, TAX_NOTE, planFeatureText } from "../lib/formatPrice";
 import { useQuery } from "@tanstack/react-query";
 import { StarIcon, CheckIcon } from "lucide-react";
 import { useNavigate, useParams } from "react-router-dom";
@@ -57,7 +58,10 @@ export default function PackageSinglePage() {
         </h1>
         <p className="text-default-500 mb-6">{packageDetails?.description}</p>
         <div className="flex flex-col md:flex-row md:items-center gap-6 mb-6">
-          <h2 className="text-5xl font-bold">Rs.{packageDetails?.price}</h2>
+          <div>
+            <h2 className="text-5xl font-bold">{formatPrice(packageDetails?.currency, packageDetails?.price)}</h2>
+            <p className="mt-1 text-sm text-default-500">{TAX_NOTE}</p>
+          </div>
           <Button
             color="primary"
             size="lg"
@@ -157,7 +161,7 @@ export default function PackageSinglePage() {
                   <>
                     <li className="flex items-start gap-2">
                       <CheckIcon className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
-                      <span>{f.text}</span>
+                      <span>{planFeatureText(f.text)}</span>
                     </li>
                   </>
                 );

@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { formatPrice, TAX_NOTE } from "../lib/formatPrice";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { SignupFormValues, signupSchema } from "../pages/schema/SignUpSchema";
@@ -527,7 +528,7 @@ export function SignupComponent({
                   <td className="py-3">
                     {!promoCodeDetails && (
                       <span>
-                        {packageDetails?.currency}.{packageDetails?.price}
+                        {formatPrice(packageDetails?.currency, packageDetails?.price)}
                       </span>
                     )}
                     {promoCodeDetails && (
@@ -539,10 +540,10 @@ export function SignupComponent({
                               : ""
                           }
                         >
-                          {packageDetails?.currency}.{packageDetails?.price}
+                          {formatPrice(packageDetails?.currency, packageDetails?.price)}
                         </span>
                         <span className="text-green-500">
-                          {`${packageDetails?.currency}.${packageDetails?.discountedPrice}`}
+                          {formatPrice(packageDetails?.currency, packageDetails?.discountedPrice)}
                         </span>
                       </>
                     )}
@@ -552,17 +553,20 @@ export function SignupComponent({
                   <td className="py-3 font-medium">Discount:</td>
                   <td className="py-3 text-green-500">
                     {promoCodeDetails
-                      ? `${packageDetails.currency}.${packageDetails.discountedPrice}`
+                      ? formatPrice(packageDetails.currency, packageDetails.discountedPrice)
                       : ``}
                   </td>
                 </tr>
                 <tr>
                   <td className="py-3 font-medium">Total:</td>
                   <td className="py-3">
-                    Rs.
-                    {promoCodeDetails
-                      ? packageDetails.discountedPrice
-                      : packageDetails.price}
+                    {formatPrice(
+                      packageDetails.currency,
+                      promoCodeDetails
+                        ? packageDetails.discountedPrice
+                        : packageDetails.price
+                    )}{" "}
+                    <span className="text-sm opacity-70">({TAX_NOTE})</span>
                   </td>
                 </tr>
               </tbody>

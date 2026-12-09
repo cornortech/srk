@@ -42,7 +42,6 @@ const Invoice = lazy(() => import('./pages/dashboard/Invoice').then(m => ({ defa
 const PayoutsPage = lazy(() => import('./pages/dashboard/Payout'));
 const AddUsers = lazy(() => import('./pages/admin/AddUsers').then(m => ({ default: m.AddUsers })));
 const ListOfUsers = lazy(() => import('./pages/admin/ListOfUers').then(m => ({ default: m.ListOfUsers })));
-const PackageDetails = lazy(() => import('./components/PackageDetails').then(m => ({ default: m.PackageDetails })));
 const AffiliateRequest = lazy(() => import('./pages/affiliate/AffiliateRequest'));
 const AffilateRequestList = lazy(() => import('./pages/admin/AffiliateRequestList').then(m => ({ default: m.AffilateRequestList })));
 const AffilatePage = lazy(() => import('./pages/affiliate/AffilatePage').then(m => ({ default: m.AffilatePage })));
@@ -177,12 +176,7 @@ const AppRouter = () => {
     },
     {
       path: '/package/:id',
-      element: (
-        <div>
-          <LogoNavbar />
-          <Suspense fallback={<PageLoader />}><PackageDetails /></Suspense>
-        </div>
-      ),
+      element: <Navigate to="/packages" replace />,
     },
     {
       path: '/affiliate',

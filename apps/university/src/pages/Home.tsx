@@ -41,9 +41,6 @@ const WhyChooseSection = lazy(() =>
   }))
 );
 const AccessSection = lazy(() => import('../components/Home/AccessSection'));
-const OpportunitySection = lazy(
-  () => import('../components/Home/OpportunitySection')
-);
 const UpCommingCoureses = lazy(() =>
   import('../components/Home/upCommingCoureses').then((m) => ({
     default: m.UpCommingCoureses,
@@ -217,9 +214,6 @@ export const Home = () => {
         </LazySection>
         <LazySection height="400px">
           <AccessSection />
-        </LazySection>
-        <LazySection height="600px">
-          <OpportunitySection />
         </LazySection>
         <LazySection height="400px">
           <UpCommingCoureses />

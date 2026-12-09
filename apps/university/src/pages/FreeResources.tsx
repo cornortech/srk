@@ -6,14 +6,14 @@ const resources = [
   {
     icon: CheckSquare,
     title: "Resume Checklist",
-    text: "Go through the sections of a student resume one by one and tick off what is done. Your progress stays in your own browser.",
+    text: "Go through contact details, summary, education, experience, skills, portfolio, layout and final checks, and tick off what is done. Your progress stays in your own browser.",
     to: "/free-resources/resume-checklist",
     cta: "Open the checklist",
   },
   {
     icon: Map,
     title: "Skill Learning Roadmap",
-    text: "See the modules in each of our courses, a suggested order for each interest area and a rough estimate of how many weeks the lessons take at your pace.",
+    text: "Answer three quick questions to see the courses that match your interest and starting point, the modules in each, a suggested order and a rough estimate of how many weeks the lessons take at your pace.",
     to: "/free-resources/skill-roadmap",
     cta: "Open the roadmap",
   },

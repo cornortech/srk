@@ -40,7 +40,10 @@ export default function SkillRoadmapPage() {
   });
 
   const [hours, setHours] = useState(3);
+  const [interest, setInterest] = useState<string>("all");
+  const [experience, setExperience] = useState<"new" | "some">("new");
   const perWeek = Number.isFinite(hours) && hours > 0 ? hours : 1;
+  const shownPaths = interest === "all" ? paths : paths.filter((p) => p.title === interest);
 
   return (
     <div className="min-h-screen bg-bgPrimary text-white">
@@ -54,26 +57,60 @@ export default function SkillRoadmapPage() {
             plan for more than the estimate.
           </p>
 
-          <div className="mt-6 flex flex-wrap items-center gap-3">
-            <label htmlFor="hours" className="text-sm text-white/75">
-              Hours I can study each week:
-            </label>
-            <input
-              id="hours"
-              type="number"
-              min={1}
-              max={40}
-              value={hours}
-              onChange={(e) => setHours(Number(e.target.value))}
-              className="w-20 rounded border border-white/20 bg-bgSecondary px-3 py-2 text-white"
-            />
-          </div>
+          <form className="mt-8 space-y-5" onSubmit={(e) => e.preventDefault()} aria-label="Roadmap quiz">
+            <fieldset>
+              <legend className="text-sm font-semibold text-white">1. What would you like to learn?</legend>
+              <div className="mt-2 flex flex-wrap gap-x-5 gap-y-2 text-sm text-white/75">
+                {[{ title: "all", label: "Show everything" }, ...paths.map((p) => ({ title: p.title, label: p.title }))].map((o) => (
+                  <label key={o.title} className="flex items-center gap-2 cursor-pointer">
+                    <input
+                      type="radio"
+                      name="interest"
+                      checked={interest === o.title}
+                      onChange={() => setInterest(o.title)}
+                      className="accent-[#b68938]"
+                    />
+                    {o.label}
+                  </label>
+                ))}
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend className="text-sm font-semibold text-white">2. Where are you starting from?</legend>
+              <div className="mt-2 flex flex-wrap gap-x-5 gap-y-2 text-sm text-white/75">
+                <label className="flex items-center gap-2 cursor-pointer">
+                  <input type="radio" name="experience" checked={experience === "new"} onChange={() => setExperience("new")} className="accent-[#b68938]" />
+                  I am new to this
+                </label>
+                <label className="flex items-center gap-2 cursor-pointer">
+                  <input type="radio" name="experience" checked={experience === "some"} onChange={() => setExperience("some")} className="accent-[#b68938]" />
+                  I know the basics already
+                </label>
+              </div>
+            </fieldset>
+
+            <div className="flex flex-wrap items-center gap-3">
+              <label htmlFor="hours" className="text-sm font-semibold text-white">
+                3. Hours I can study each week:
+              </label>
+              <input
+                id="hours"
+                type="number"
+                min={1}
+                max={40}
+                value={hours}
+                onChange={(e) => setHours(Number(e.target.value))}
+                className="w-20 rounded border border-white/20 bg-bgSecondary px-3 py-2 text-white"
+              />
+            </div>
+          </form>
         </div>
       </header>
 
       <main className="px-6 py-10">
         <div className="max-w-4xl mx-auto text-left space-y-12">
-          {paths.map((path) => (
+          {shownPaths.map((path) => (
             <section key={path.title} aria-labelledby={`path-${path.title}`}>
               <h2 id={`path-${path.title}`} className="text-2xl font-semibold">
                 {path.title}
@@ -88,7 +125,12 @@ export default function SkillRoadmapPage() {
                   const guides = allArticles.filter((a) => a.topicSlug === topicFor[id]).slice(0, 3);
                   return (
                     <li key={id} className="border border-white/[0.07] bg-bgSecondary p-6">
-                      <p className="text-xs uppercase tracking-widest text-primary/70">Step {step + 1}</p>
+                      <p className="text-xs uppercase tracking-widest text-primary/70">
+                        Step {step + 1}
+                        {experience === "some" && step === 0 && path.ids.length > 1
+                          ? " · optional if you already know the basics"
+                          : ""}
+                      </p>
                       <h3 className="mt-1 text-xl font-semibold">
                         <Link to={`/course/${course.id}`} className="hover:text-primary">
                           {course.title}
@@ -138,6 +180,23 @@ export default function SkillRoadmapPage() {
               </ol>
             </section>
           ))}
+
+          <section aria-labelledby="how-roadmap-works">
+            <h2 id="how-roadmap-works" className="text-xl font-semibold mb-3">How this roadmap works</h2>
+            <p className="text-white/65 leading-relaxed">
+              Answer the three questions at the top and the page shows the courses that match, in a
+              suggested order. Each course lists its modules, so you can see what you would learn
+              before you decide anything. The study-time estimate divides the total length of the
+              lesson videos by the hours you can study each week and rounds up to whole weeks. It
+              counts watching only. Practising what you watch, which is where most learning happens,
+              takes extra time, so treat the estimate as the shortest possible plan.
+            </p>
+            <p className="mt-3 text-white/65 leading-relaxed">
+              The suggested order is a starting point. If you already know the basics of a subject,
+              choose the second step. If you are unsure, pick the first and move on when it feels easy.
+              Free guides under each course are a good way to try a topic before you start.
+            </p>
+          </section>
 
           <p className="text-sm text-white/55">
             More courses are on the way. See what is coming on the{" "}

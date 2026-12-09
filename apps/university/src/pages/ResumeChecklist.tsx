@@ -45,6 +45,17 @@ const groups: { title: string; items: string[] }[] = [
     ],
   },
   {
+    title: "Portfolio and online presence",
+    items: [
+      "Two to four pieces of work you are proud of, each with a short note on what you did.",
+      "Each piece says what the task was, which tools you used and what you were responsible for.",
+      "Class or personal projects are labelled as such, not presented as paid work.",
+      "Every link opens correctly, including on a phone.",
+      "Your name and contact details are on the portfolio page.",
+      "Your public profiles (for example LinkedIn) say the same things as your resume.",
+    ],
+  },
+  {
     title: "Layout and file",
     items: [
       "One page if possible, two at most.",
@@ -119,6 +130,23 @@ export default function ResumeChecklistPage() {
 
       <main className="px-6 py-10">
         <div className="max-w-3xl mx-auto text-left">
+          <section className="mb-10" aria-labelledby="how-to-use">
+            <h2 id="how-to-use" className="text-xl font-semibold mb-3">How to use this checklist</h2>
+            <ol className="list-decimal pl-5 space-y-1.5 text-white/70 marker:text-primary/60">
+              <li>Open your current resume next to this page.</li>
+              <li>Work through one group at a time. Tick an item only when your resume really does it.</li>
+              <li>Fix anything you cannot tick, then come back and tick it.</li>
+              <li>Ask a teacher, friend or family member to read the final version and tell you what is unclear.</li>
+            </ol>
+            <p className="mt-4 text-white/65 leading-relaxed">
+              A resume is usually read quickly, so the aim is a document that is easy to scan, honest
+              and relevant to the role. The groups below follow the order a reader meets the page: who
+              you are, what you have learned, what you have done, and how you present your work.
+              Treat the list as a guide rather than a rule. If an item does not fit your situation, for
+              example because you have no work experience yet, use a project or volunteer activity instead.
+            </p>
+          </section>
+
           <p aria-live="polite" className="mb-8 text-sm text-primary">
             {count} of {total} items done
           </p>

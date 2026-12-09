@@ -5,13 +5,13 @@ const tools = [
   {
     icon: CheckSquare,
     title: "Student Resume Checklist",
-    text: "Tick through contact details, summary, education, experience, skills, layout and final checks before you send a resume.",
+    text: "Tick through contact details, summary, education, experience, skills, portfolio, layout and final checks before you send a resume or share your work.",
     to: "/free-resources/resume-checklist",
   },
   {
     icon: Map,
     title: "Skill Learning Roadmap",
-    text: "See what each course covers module by module, a suggested order for design, video, marketing and communication, and a rough study-time estimate.",
+    text: "Answer three quick questions and see what each matching course covers module by module, a suggested order and a rough study-time estimate.",
     to: "/free-resources/skill-roadmap",
   },
 ];

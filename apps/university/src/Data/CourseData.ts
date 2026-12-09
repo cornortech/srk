@@ -3,10 +3,10 @@ export const Courses = [
     id: '1',
     title: 'Premiere Pro Mastery',
     description:
-      'Master advanced video editing, audio enhancement, project management, and smooth transitions through practical projects.',
+      'Learn video editing in Premiere Pro, from the workspace and timeline to transitions, effects, audio, keyframes and export.',
     duration: '12 lessons · 1h 27m',
     slogan:
-      'Edit Like a Pro! Join Premiere Pro Mastery to create stunning videos, master transitions, effects, and storytelling techniques—unlock your creative potential today!',
+      'Learn to import media, cut and arrange clips on the timeline, add effects, audio and keyframe animation, and export your video for YouTube and other platforms.',
     level: 'Intermediate',
     img: '/courses/pr_c.webp',
     students: 1500,
@@ -71,7 +71,7 @@ export const Courses = [
       'Build your Photoshop skills through practical lessons. Edit photos, retouch images, and create professional graphics with confidence.',
     duration: '13 lessons · 2h 19m',
     slogan:
-      'Transform your creativity into stunning visuals! Enroll in Photoshop Essentials and master the tools to design, edit, and create like a pro—unlock your artistic potential today!',
+      'Learn to select, crop and layer images, retouch photos, add text and shapes, and finish with a social media post or flyer.',
     level: 'Beginner',
     img: '/courses/photoshop_c.webp',
     students: 2200,
@@ -143,7 +143,7 @@ export const Courses = [
       'Learn how to use SEO, Social Media, Email, and Content Marketing in real-world situations. Find out how to create, run, and improve digital marketing campaigns effectively.',
     duration: '17 lessons · 1h 15m',
     slogan:
-      'Boost Your Career! Join Digital Marketing Mastery to learn SEO, social media strategies, and analytics—drive growth, build brands, and master online marketing success',
+      'Learn the basics of SEO, social media, email and content marketing, then plan a marketing strategy for a small business.',
 
     level: 'Intermediate',
     img: '/courses/digitalMarketing_c.webp',
@@ -284,7 +284,7 @@ export const Courses = [
       'Build a strong foundation in graphic design by learning the design process, composition, layout and branding. Perfect for aspiring designers and anyone looking to create stunning visuals.',
     duration: '9 lessons · 52m',
     slogan:
-      'Build Your Creative Future! Enroll in Graphic Design Foundations to master design principles, typography, and layouts—turn your ideas into professional designs today!',
+      'Learn the design process, composition and layout, the difference between print and digital design, and how to start a portfolio.',
 
     level: 'Beginner',
     img: '/courses/graphicDesign_c.webp',
@@ -342,7 +342,7 @@ export const Courses = [
   },
   {
     id: '6',
-    title: 'Davinci Basic',
+    title: 'DaVinci Resolve Basics',
     description:
       'Learn how to edit videos using DaVinci Resolve. Discover how to use colour correction, audio editing, and get some practical editing skills with hands-on projects.',
     duration: 'Coming soon',
@@ -405,7 +405,7 @@ export const Courses = [
       'Create advanced animations, visual effects, and motion graphics. Build your skills through practical projects.',
     duration: '11 lessons · 1h 31m',
     slogan:
-      'Transform your creativity into stunning visuals! Enroll in After Effects and master the tools to design, edit, and create like a pro—unlock your artistic potential today!',
+      'Learn to animate with keyframes, create text animations, use masks and effects, and render your work for different platforms.',
     level: 'Beginner',
     img: '/courses/AE_basics_c.webp',
     students: 2200,
@@ -464,7 +464,7 @@ export const Courses = [
   },
   {
     id: '8',
-    title: 'Adobe Indesign',
+    title: 'Adobe InDesign',
     description:
       'Learn to design print and digital publications using Adobe InDesign. Acquire the necessary skills and experience through specific examples of applications.',
     duration: 'Coming soon',
@@ -526,7 +526,7 @@ export const Courses = [
       'Enhance your ability to communicate effectively in personal and professional settings. Learn key techniques to improve verbal, non-verbal, and written communication for impactful interactions.',
     duration: '10 lessons · 51m',
     slogan:
-      'Master the art of communication! Build confidence, express ideas clearly, and connect with others effectively—unlock your full potential today!',
+      'Learn what communication is and how verbal, non-verbal and written communication work.',
     level: 'Beginner',
     img: '/courses/communicationSkills_c.webp',
     students: 3100,

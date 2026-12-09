@@ -6,10 +6,22 @@ import {
   PopoverTrigger,
 } from "@nextui-org/react";
 import { upCommingCourses } from "../../Data/UpCommingCourese";
+import { Courses } from "../../Data/CourseData";
 import { AnimationButton } from "../AnimationButton";
 import { useNavigate } from "react-router-dom";
 import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
+
+// Courses marked comingSoon in CourseData appear here automatically, so a course
+// moves to "What You'll Learn" as soon as its flag is removed.
+const unfinishedCourses = Courses.filter((course) => course.comingSoon).map((course) => ({
+  id: `course-${course.id}`,
+  title: course.title,
+  description: course.description,
+  slogan: course.description,
+  img: course.img,
+}));
+const allUpcoming = [...unfinishedCourses, ...upCommingCourses];
 
 export const UpCommingCoureses = () => {
   const navigate = useNavigate();
@@ -30,7 +42,7 @@ export const UpCommingCoureses = () => {
         </div>
       </div>
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2">
-        {upCommingCourses.map((course) => (
+        {allUpcoming.map((course) => (
           <Popover key={course.id} placement="right">
             <PopoverTrigger>
               <div

@@ -66,7 +66,7 @@ const whyChoose = [
 
 const faqs = [
   { q: "Can I upgrade my plan later?", a: "Yes. You can upgrade to a higher tier at any time. Your progress and certificates carry over — you only pay the difference." },
-  { q: "How long does course access last?", a: "Course access is provided for 120 days from the date of purchase, giving you a substantial window to complete at your own pace." },
+  { q: "How long does course access last?", a: "Course access is for life. You pay once, and the courses in your plan stay available to you after our team has verified your payment." },
   { q: "What is the difference between Pro Tips and Live Sessions?", a: "Pro Tips are written guidance and strategic insights from SRK University mentors, delivered directly to enrolled students. Live Sessions are real-time, interactive online sessions where you can ask questions and receive direct feedback." },
   { q: "Do I need prior experience to start?", a: "No. Every course begins at the foundational level. The SRK Basic plan is specifically designed for complete beginners. Prior knowledge is not required for any entry-level course." },
 ];
@@ -191,7 +191,7 @@ export default function ChooseYourPlanPage() {
         <div className="max-w-xl mx-auto text-center">
           <h2 className="text-2xl font-bold text-white mb-4">Ready to Choose Your Plan?</h2>
           <p className="text-white/40 text-sm mb-8 leading-relaxed">
-            Every plan gives you immediate access to your courses and the SRK University community. Start today.
+            Every plan is a one-time payment. Once our team has verified your payment, you get lifetime access to your courses and the SRK University community.
           </p>
           <Link
             to="/packages"

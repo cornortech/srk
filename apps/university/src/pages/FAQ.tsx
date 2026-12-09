@@ -85,6 +85,11 @@ const faqGroups: FAQGroup[] = [
           'Choose a plan on the Packages page and create an account with your name, email address and phone number. You then pay for the plan and submit your payment details. Once our team has verified the payment, your courses are unlocked in your dashboard.',
       },
       {
+        question: 'Is it a one-time payment, and how long do I keep access?',
+        answer:
+          'Each plan is a one-time payment, with prices in NPR including tax. There is no monthly fee. Once our team has verified your payment, you get lifetime access to the courses included in your plan.',
+      },
+      {
         question: 'Which payment methods do you accept?',
         answer:
           'You can pay by bank transfer or with the eSewa or Khalti digital wallets by scanning the QR code shown during sign-up. After paying, you upload your payment receipt so our team can match it to your account.',

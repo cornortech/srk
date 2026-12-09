@@ -24,7 +24,7 @@ export const EnrollSection = () => {
           <p className="text-gray-300 text-base sm:text-lg leading-relaxed">
             Expand your understanding with courses that match real-world
             needs, expert instructors, and flexible online learning. Choose
-            the membership plan that fits your goals and begin learning at a
+            the plan that fits your goals and begin learning at a
             pace that works for you.
           </p>
         </div>

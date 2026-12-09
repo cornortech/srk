@@ -38,7 +38,7 @@ export const GettingStarted = () => {
     {
       number: 6,
       title: 'Start Learning',
-      description: 'Access all course materials immediately and begin your learning journey.',
+      description: 'Once your payment is verified, open your courses and begin your learning journey.',
       icon: '🎓'
     },
     {

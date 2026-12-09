@@ -11,7 +11,7 @@ const audiences = [
       "Starting from zero is fine. SRK University was built with beginners in mind. Every course starts from the absolute foundation, with clear language, step-by-step demonstrations, and a structured path that removes the guesswork.",
     points: [
       "Start from zero, no technical background required",
-      "Learn at your own pace with lifetime access to materials",
+      "Learn at your own pace with lifetime access to your courses",
       "Structured curriculum from fundamentals to advanced concepts",
       "Dedicated beginner-friendly support channels",
       "Build your first portfolio projects within weeks",

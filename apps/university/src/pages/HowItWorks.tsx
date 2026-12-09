@@ -19,7 +19,7 @@ export const HowItWorks = () => {
       title: 'Choose Your Path',
       description: 'Browse our course catalog and select packages that align with your goals and interests.',
       details: [
-        'Explore 50+ courses',
+        'Explore the course catalog',
         'Multiple learning paths',
         'Flexible package options',
         'View course previews'
@@ -31,20 +31,19 @@ export const HowItWorks = () => {
       description: 'Select your preferred course, choose a payment method, and complete secure checkout.',
       details: [
         'Multiple payment options',
-        '100% secure payment',
-        'Instant confirmation',
-        'Flexible payment plans'
+        'One-time payment in NPR, including tax',
+        'Pay by bank transfer, eSewa or Khalti',
+        'Access is unlocked after our team verifies your payment (usually within 1 day)'
       ]
     },
     {
       number: 4,
       title: 'Learn at Your Pace',
-      description: 'Access all course materials immediately and learn whenever it\'s convenient for you.',
+      description: 'Once your payment is verified, learn whenever it\'s convenient for you.',
       details: [
-        'Lifetime access to content',
-        'Offline download option',
+        'Lifetime access to the courses in your plan',
         'Self-paced learning',
-        'Lifetime updates included'
+        'Watch lessons online, anytime'
       ]
     },
     {

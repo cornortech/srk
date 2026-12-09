@@ -3,7 +3,7 @@ import { useAOS } from "../../lib/aos";
 import { Link } from "react-router-dom";
 
 const includes = [
-  { icon: <BookOpen className="w-5 h-5" />, title: "Full Course Access", body: "Immediate access to all courses in your chosen package. No waiting, no drip-feeding. Start learning from day one." },
+  { icon: <BookOpen className="w-5 h-5" />, title: "Full Course Access", body: "Access to all courses in your chosen package once your payment is verified. No drip-feeding, and access does not expire." },
   { icon: <Clock className="w-5 h-5" />, title: "Self-Paced Learning", body: "No schedules, no deadlines. Learn when you want, at whatever speed feels right. Revisit lessons as many times as you need." },
   { icon: <Users className="w-5 h-5" />, title: "Community Membership", body: "Join an active community of learners, practitioners, and mentors. Ask questions, share your progress, and give and receive feedback." },
   { icon: <Award className="w-5 h-5" />, title: "Milestone Recognition", body: "Progress through monthly milestones that unlock new access, resources, and recognition. Consistent commitment gets rewarded." },
@@ -12,17 +12,17 @@ const includes = [
 ];
 
 const faqs = [
-  { q: "How soon can I start after enrolling?", a: "Immediately. Your course access is activated as soon as your enrolment is confirmed. No waiting period. You can begin your first lesson within minutes." },
+  { q: "How soon can I start after enrolling?", a: "Your access is activated after our team has verified your payment, which usually takes up to 1 day. After that you can begin your first lesson." },
   { q: "What if I find the material too difficult?", a: "Every course begins from the foundations. If you find a concept challenging, you can rewatch lessons as many times as needed. The community and support team are also available to help you work through any difficulties." },
   { q: "Can I access courses from a mobile device?", a: "Yes. The SRK University platform is fully responsive and works across desktop, tablet, and mobile devices. Many students complete significant portions of their learning during commutes and short breaks." },
-  { q: "How long does access to the courses last?", a: "Course access is provided for 120 days from the date of purchase. This gives you a substantial window to complete your programme at a comfortable pace." },
+  { q: "How long does access to the courses last?", a: "Access does not expire. You pay once, and the courses in your plan stay available to you for life." },
   { q: "Are the instructors available to answer my questions?", a: "Beyond the community support channels, students gain direct live access to SRK University instructors from Month 4 of their journey. This is one of the most valued features of the programme." },
   { q: "Is SRK University a legitimate, registered institution?", a: "Yes. SRK University operates under SRK Industries Pvt. Ltd., a registered corporate entity. The platform launched officially in February 2025 and has since trained over 100,000 students." },
 ];
 
 const learningPath = [
   { step: "1", title: "Choose Your Package", desc: "Select the learning package that matches your goals and the courses you want to access." },
-  { step: "2", title: "Create Your Account", desc: "Set up your student profile and get immediate access to your course dashboard." },
+  { step: "2", title: "Create Your Account", desc: "Set up your student profile and reach your course dashboard once your payment is verified." },
   { step: "3", title: "Begin Your First Lesson", desc: "Start with the introduction module of your chosen course and set your learning intention." },
   { step: "4", title: "Engage With the Community", desc: "Join the community channels relevant to your courses and introduce yourself to fellow learners." },
   { step: "5", title: "Complete Projects", desc: "Apply your learning through practical exercises and project work at the end of each module." },
@@ -179,7 +179,7 @@ export default function WhyEnrollPage() {
         <div className="max-w-xl mx-auto text-center">
           <h2 className="text-2xl font-bold text-white mb-4">Your Learning Journey Starts With One Decision</h2>
           <p className="text-white/40 text-sm mb-8 leading-relaxed">
-            Choose the package that fits your goals and begin immediately. Everything you need is already inside.
+            Choose the package that fits your goals and begin once your payment is verified. Everything you need is already inside.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link to="/packages" className="inline-flex items-center justify-center px-7 py-3 bg-custom-gradient text-black font-bold rounded-lg hover:scale-[1.02] transition-transform shadow-[0_4px_20px_rgba(182,137,56,0.3)]">

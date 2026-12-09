@@ -15,7 +15,7 @@ export const Features = () => {
     {
       icon: Zap,
       title: 'Learn at Your Pace',
-      description: 'Access courses anytime, anywhere with lifetime access to all materials and content updates.'
+      description: 'Access courses anytime, anywhere with lifetime access to the courses in your plan.'
     },
     {
       icon: TrendingUp,
@@ -72,10 +72,8 @@ export const Features = () => {
           <div className="space-y-4">
             {[
               'Customer support by email and phone, every day from 7 AM to 11 PM',
-              'Flexible payment options for all budgets',
               'No hidden fees - transparent pricing',
               'Live webinars and interactive Q&A sessions',
-              'Downloadable course materials for offline access',
               'Detailed progress tracking and analytics',
               'Affiliate program with attractive commissions',
               'Regular updates to course content and materials',

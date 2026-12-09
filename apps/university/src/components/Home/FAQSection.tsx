@@ -13,17 +13,17 @@ export function FAQSection() {
     {
       question: "Do I need to purchase every course separately?",
       answer:
-        "No. Your access depends on the membership plan you choose. Each plan includes a different selection of courses and learning resources.",
+        "No. Your access depends on the plan you choose. Each plan includes a different number of courses, and you pay once, in NPR including tax.",
     },
     {
       question: "How long can I access my courses?",
       answer:
-        "Course access is based on your selected membership plan. Please refer to your plan details for complete information.",
+        "Once our team has verified your payment, you get lifetime access to the courses included in your plan. There is no monthly fee and no renewal.",
     },
     {
       question: "Is lifetime access available?",
       answer:
-        "Lifetime access may be available with selected plans or special offers. Please contact our team for the latest information.",
+        "Yes. Every plan is a one-time payment, and access to the courses in your plan does not expire. Access starts after our team has checked your payment, which usually takes up to 1 day.",
     },
     {
       question: "Is the certificate a degree?",

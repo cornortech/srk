@@ -50,9 +50,8 @@ const plans = [
       "10+ Pro tips and mentorship",
       "Personalized coaching sessions",
       "Live Session",
-      "Access to all items from the Ultimate SRK VIP collection",
     ],
-    forWho: "The full suite. For learners who want everything — maximum courses, live sessions, VIP access, and the deepest level of mentorship available.",
+    forWho: "The full suite. For learners who want everything — maximum courses, live sessions, and the deepest level of mentorship available.",
   },
 ];
 
@@ -69,7 +68,6 @@ const faqs = [
   { q: "Can I upgrade my plan later?", a: "Yes. You can upgrade to a higher tier at any time. Your progress and certificates carry over — you only pay the difference." },
   { q: "How long does course access last?", a: "Course access is provided for 120 days from the date of purchase, giving you a substantial window to complete at your own pace." },
   { q: "What is the difference between Pro Tips and Live Sessions?", a: "Pro Tips are written guidance and strategic insights from SRK University mentors, delivered directly to enrolled students. Live Sessions are real-time, interactive online sessions where you can ask questions and receive direct feedback." },
-  { q: "Is the VIP collection a physical product?", a: "The Ultimate SRK VIP collection is a curated bundle of premium digital resources, exclusive materials, and access credentials available only to SRK PRO members." },
   { q: "Do I need prior experience to start?", a: "No. Every course begins at the foundational level. The SRK Basic plan is specifically designed for complete beginners. Prior knowledge is not required for any entry-level course." },
 ];
 

@@ -1,54 +1,21 @@
-import { motion } from "framer-motion";
+import React from "react";
 
-import React, { useState } from "react";
-
+// One real button. The hover effect is plain CSS, so the page contains a
+// single "SIGN UP NOW" button instead of two stacked copies.
 export const AnimationButton = ({
   label = "SIGN UP NOW",
   onClick,
 }: {
   label?: string;
-  onClick?: React.MouseEventHandler<HTMLDivElement> | undefined;
+  onClick?: React.MouseEventHandler<HTMLButtonElement> | undefined;
 }) => {
-  const [isFlipped, setIsFlipped] = useState(false);
-
   return (
-    <motion.div
-      className="relative w-40 h-14 mx-auto"
-      onMouseEnter={() => setIsFlipped(true)}
-      onMouseLeave={() => setIsFlipped(false)}
+    <button
+      type="button"
       onClick={onClick}
-      style={{
-        perspective: "1000px",
-        transformStyle: "preserve-3d",
-      }}
+      className="mx-auto flex h-14 w-40 cursor-pointer items-center justify-center rounded-lg border-4 border-[#b68938] font-bold text-[#b68938] transition-all duration-200 hover:border-transparent hover:bg-custom-gradient hover:text-bgPrimary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#b68938]"
     >
-      <motion.button
-        className="absolute w-full h-full border-4 cursor-pointer border-[#b68938] text-[#b68938] font-bold rounded-lg flex items-center justify-center"
-        style={{
-          backfaceVisibility: "hidden",
-          WebkitBackfaceVisibility: "hidden",
-          position: "absolute",
-          transformStyle: "preserve-3d",
-        }}
-        animate={{ rotateX: isFlipped ? 180 : 0 }}
-        transition={{ duration: 0.2, ease: "easeInOut" }}
-      >
-        {label}
-      </motion.button>
-
-      <motion.button
-        className="absolute w-full h-full bg-custom-gradient text-bgPrimary font-bold rounded-lg flex items-center justify-center"
-        style={{
-          backfaceVisibility: "hidden",
-          WebkitBackfaceVisibility: "hidden",
-          position: "absolute",
-          transformStyle: "preserve-3d",
-        }}
-        animate={{ rotateX: isFlipped ? 0 : 180 }}
-        transition={{ duration: 0.2, ease: "easeInOut" }}
-      >
-        {label}
-      </motion.button>
-    </motion.div>
+      {label}
+    </button>
   );
 };

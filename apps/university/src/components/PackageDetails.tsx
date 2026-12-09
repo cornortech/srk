@@ -54,7 +54,9 @@ export const PackageDetails = () => {
                 <span>{feature}</span>
               </li>
             ))} */}
-            {data.features.map((feature, featureIndex) => (
+            {data.features
+              .filter((feature) => !/Ultimate SRK VIP/i.test(feature.name))
+              .map((feature, featureIndex) => (
               <li key={featureIndex} className="flex items-center">
                 {feature.included ? (
                   <Check className="w-5 h-5 mr-2 text-primary" />

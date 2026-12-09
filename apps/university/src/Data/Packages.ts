@@ -43,11 +43,6 @@ export const packages: IPackage[] = [
         strikethrough: true,
       },
       { name: "Live Session", included: false, strikethrough: true },
-      {
-        name: "Access to all items from the Ultimate SRK VIP collection",
-        included: false,
-        strikethrough: true,
-      },
     ],
   },
   {
@@ -70,11 +65,6 @@ export const packages: IPackage[] = [
         strikethrough: true,
       },
       { name: "Live Session", included: false, strikethrough: true },
-      {
-        name: "Access to all items from the Ultimate SRK VIP collection",
-        included: false,
-        strikethrough: true,
-      },
     ],
   },
   {
@@ -100,11 +90,6 @@ export const packages: IPackage[] = [
         included: true,
       },
       { name: "Live Session", included: false, strikethrough: true },
-      {
-        name: "Access to all items from the Ultimate SRK VIP collection",
-        included: false,
-        strikethrough: true,
-      },
     ],
   },
   {
@@ -126,10 +111,6 @@ export const packages: IPackage[] = [
         included: true,
       },
       { name: "Live Session", included: true },
-      {
-        name: "Access to all items from the Ultimate SRK VIP collection",
-        included: true,
-      },
     ],
   },
 ];

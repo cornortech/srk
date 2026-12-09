@@ -151,7 +151,7 @@ export default function PackageSinglePage() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
           <ul className="space-y-3">
             {packageDetails?.features
-              ?.filter((feature) => feature.included)
+              ?.filter((feature) => feature.included && !/Ultimate SRK VIP/i.test(feature.text))
               .map((f) => {
                 return (
                   <>

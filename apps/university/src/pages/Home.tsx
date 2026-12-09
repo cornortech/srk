@@ -40,11 +40,6 @@ const WhyChooseSection = lazy(() =>
     default: m.WhyChooseSection,
   }))
 );
-const CourseOverviewSection = lazy(() =>
-  import('../components/Home/CourseOverviewSection').then((m) => ({
-    default: m.CourseOverviewSection,
-  }))
-);
 const AccessSection = lazy(() => import('../components/Home/AccessSection'));
 const OpportunitySection = lazy(
   () => import('../components/Home/OpportunitySection')
@@ -202,11 +197,11 @@ export const Home = () => {
         <LazySection height="600px">
           <ProvideSection />
         </LazySection>
-        <LazySection height="900px">
-          <LatestArticles />
-        </LazySection>
         <LazySection height="700px">
           <CourseOutlines />
+        </LazySection>
+        <LazySection height="900px">
+          <LatestArticles />
         </LazySection>
         <LazySection height="500px">
           <PackageSection />
@@ -219,9 +214,6 @@ export const Home = () => {
         </LazySection>
         <LazySection height="400px">
           <WhyChooseSection />
-        </LazySection>
-        <LazySection height="400px">
-          <CourseOverviewSection />
         </LazySection>
         <LazySection height="400px">
           <AccessSection />

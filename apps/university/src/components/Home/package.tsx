@@ -63,7 +63,9 @@ export const Package = ({ packages }: { packages: TPackage[] }) => {
                     <span>{feature}</span>
                   </li>
                 ))} */}
-                {pkg.features.map((feature, featureIndex) => (
+                {pkg.features
+                  .filter((feature) => !/Ultimate SRK VIP/i.test(feature.text))
+                  .map((feature, featureIndex) => (
                   <li key={featureIndex} className="flex items-center">
                     {feature.included ? (
                       <Check className="w-5 h-5 mr-2 text-primary" />

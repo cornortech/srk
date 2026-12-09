@@ -202,7 +202,7 @@ export const HowItWorks = () => {
 
           <div className="text-center">
             <p className="text-gray-400">
-              Average completion time: 4-12 weeks depending on course intensity
+              Lessons are recorded, so you set your own pace
             </p>
           </div>
         </div>

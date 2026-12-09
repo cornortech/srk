@@ -4,7 +4,7 @@ export const Courses = [
     title: 'Premiere Pro Mastery',
     description:
       'Master advanced video editing, audio enhancement, project management, and smooth transitions through practical projects.',
-    duration: '10 weeks',
+    duration: '12 lessons · 1h 27m',
     slogan:
       'Edit Like a Pro! Join Premiere Pro Mastery to create stunning videos, master transitions, effects, and storytelling techniques—unlock your creative potential today!',
     level: 'Intermediate',
@@ -69,7 +69,7 @@ export const Courses = [
     title: 'Photoshop Essentials',
     description:
       'Build your Photoshop skills through practical lessons. Edit photos, retouch images, and create professional graphics with confidence.',
-    duration: '8 weeks',
+    duration: '13 lessons · 2h 19m',
     slogan:
       'Transform your creativity into stunning visuals! Enroll in Photoshop Essentials and master the tools to design, edit, and create like a pro—unlock your artistic potential today!',
     level: 'Beginner',
@@ -141,7 +141,7 @@ export const Courses = [
     title: 'Digital Marketing Mastery',
     description:
       'Learn how to use SEO, Social Media, Email, and Content Marketing in real-world situations. Find out how to create, run, and improve digital marketing campaigns effectively.',
-    duration: '12 weeks',
+    duration: '17 lessons · 1h 15m',
     slogan:
       'Boost Your Career! Join Digital Marketing Mastery to learn SEO, social media strategies, and analytics—drive growth, build brands, and master online marketing success',
 
@@ -224,7 +224,7 @@ export const Courses = [
     title: 'After Effects for Motion Graphics',
     description:
       'Develop professional motion graphics, animation, and visual effects in the context of practical projects that enhance your creativity.',
-    duration: '12 weeks',
+    duration: 'Coming soon',
     slogan:
       'Coming soon. Lessons for this course are not available yet.',
     comingSoon: true,
@@ -282,7 +282,7 @@ export const Courses = [
     title: 'Graphic Design Foundations',
     description:
       'Build a strong foundation in graphic design by learning the design process, composition, layout and branding. Perfect for aspiring designers and anyone looking to create stunning visuals.',
-    duration: '14 weeks',
+    duration: '9 lessons · 52m',
     slogan:
       'Build Your Creative Future! Enroll in Graphic Design Foundations to master design principles, typography, and layouts—turn your ideas into professional designs today!',
 
@@ -345,7 +345,7 @@ export const Courses = [
     title: 'Davinci Basic',
     description:
       'Learn how to edit videos using DaVinci Resolve. Discover how to use colour correction, audio editing, and get some practical editing skills with hands-on projects.',
-    duration: '10 weeks',
+    duration: 'Coming soon',
     slogan:
       'Coming soon. Lessons for this course are not available yet.',
     comingSoon: true,
@@ -403,7 +403,7 @@ export const Courses = [
     title: 'After Effects',
     description:
       'Create advanced animations, visual effects, and motion graphics. Build your skills through practical projects.',
-    duration: '8 weeks',
+    duration: '11 lessons · 1h 31m',
     slogan:
       'Transform your creativity into stunning visuals! Enroll in After Effects and master the tools to design, edit, and create like a pro—unlock your artistic potential today!',
     level: 'Beginner',
@@ -467,7 +467,7 @@ export const Courses = [
     title: 'Adobe Indesign',
     description:
       'Learn to design print and digital publications using Adobe InDesign. Acquire the necessary skills and experience through specific examples of applications.',
-    duration: '8 weeks',
+    duration: 'Coming soon',
     slogan:
       'Coming soon. Lessons for this course are not available yet.',
     comingSoon: true,
@@ -524,7 +524,7 @@ export const Courses = [
     title: 'Communication Skills',
     description:
       'Enhance your ability to communicate effectively in personal and professional settings. Learn key techniques to improve verbal, non-verbal, and written communication for impactful interactions.',
-    duration: '6 weeks',
+    duration: '10 lessons · 51m',
     slogan:
       'Master the art of communication! Build confidence, express ideas clearly, and connect with others effectively—unlock your full potential today!',
     level: 'Beginner',

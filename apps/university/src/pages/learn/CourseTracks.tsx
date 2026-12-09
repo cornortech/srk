@@ -9,7 +9,7 @@ const tracks = [
     img: "/courses/photoshop.webp",
     category: "Visual Design",
     level: "Beginner",
-    duration: "8 weeks",
+    duration: "13 lessons · 2h 19m",
     what: "Adobe Photoshop is the world's leading image editing and design software, used by photographers, designers, and marketers across every industry. It gives you complete control over images, from basic retouching to complex compositing and digital illustration.",
     skills: [
       "Photo retouching and restoration",
@@ -34,7 +34,7 @@ const tracks = [
     img: "/courses/graphicDesign.webp",
     category: "Visual Design",
     level: "Beginner",
-    duration: "14 weeks",
+    duration: "9 lessons · 52m",
     what: "Graphic design is about more than making things look good. It combines psychology, communication, and visual art to get messages across with clarity and impact. This course teaches you the principles behind every good design decision.",
     skills: [
       "Typography: choosing and pairing typefaces",
@@ -59,7 +59,7 @@ const tracks = [
     img: "/courses/pr.webp",
     category: "Video Production",
     level: "Intermediate",
-    duration: "10 weeks",
+    duration: "12 lessons · 1h 27m",
     what: "Adobe Premiere Pro is the professional standard for video editing in television, film, and digital media. From YouTube creators to broadcast journalists, it's the tool that powers visual storytelling across the world's biggest platforms.",
     skills: [
       "Non-linear video editing workflow",
@@ -84,7 +84,7 @@ const tracks = [
     img: "/courses/AE.webp",
     category: "Animation & Motion",
     level: "Advanced",
-    duration: "12 weeks",
+    duration: "Coming soon",
     what: "After Effects is the industry standard for motion graphics, visual effects, and animated content. It adds movement, storytelling, and visual polish to your video work in ways that static editing tools simply can't.",
     skills: [
       "Keyframe animation and easing",
@@ -109,7 +109,7 @@ const tracks = [
     img: "/courses/davinci.webp",
     category: "Video Production",
     level: "Beginner",
-    duration: "10 weeks",
+    duration: "Coming soon",
     what: "DaVinci Resolve is a professional-grade video editing and colour grading platform used by Hollywood productions and independent filmmakers alike. It's available as a fully functional free version, which makes it one of the most accessible ways into high-quality video work.",
     skills: [
       "Video editing with the Cut and Edit pages",
@@ -134,7 +134,7 @@ const tracks = [
     img: "/courses/digitalMarketing.webp",
     category: "Marketing",
     level: "Intermediate",
-    duration: "12 weeks",
+    duration: "17 lessons · 1h 15m",
     what: "Digital marketing is about growing audiences, building brands, and communicating value through online channels. This course covers the full range, from search engine optimisation and paid advertising to social media strategy and making decisions from data.",
     skills: [
       "Search Engine Optimisation (SEO) fundamentals",
@@ -159,7 +159,7 @@ const tracks = [
     img: "/courses/Id.webp",
     category: "Publishing & Layout",
     level: "Intermediate",
-    duration: "8 weeks",
+    duration: "Coming soon",
     what: "Adobe InDesign is the professional tool for multi-page documents, print publications, interactive PDFs, and digital magazines. It's the final step in the creative workflow, where design and content come together into something ready to publish.",
     skills: [
       "Document setup for print and digital",
@@ -184,7 +184,7 @@ const tracks = [
     img: "/courses/communicationSkills.webp",
     category: "Professional Development",
     level: "Beginner",
-    duration: "6 weeks",
+    duration: "10 lessons · 51m",
     what: "Communication is the foundation of every professional relationship, every leadership role, and every creative collaboration. This course trains you in verbal, non-verbal, and written communication, giving you the confidence and clarity to express ideas effectively in any context.",
     skills: [
       "Active listening and comprehension",

@@ -52,7 +52,7 @@ const faqGroups: FAQGroup[] = [
       {
         question: 'How long does a course take?',
         answer:
-          'Each course is designed to be completed in roughly 6 to 14 weeks at a steady pace of a few hours per week. For example, Communication Skills is planned for about 6 weeks and Graphic Design Foundations for about 14 weeks. Because lessons are recorded, you can go faster or slower depending on your schedule.',
+          'Each course page lists the number of recorded lessons and their total video time, which ranges from under an hour to a little over two hours. Because lessons are recorded, you can go faster or slower depending on your schedule, and practice time is extra.',
       },
       {
         question: 'How are the courses delivered?',

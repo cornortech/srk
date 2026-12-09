@@ -2,6 +2,15 @@ import { ArrowLeft, CheckCircle, Layers, TrendingUp, Users } from "lucide-react"
 import { useAOS } from "../../lib/aos";
 import { Link } from "react-router-dom";
 
+// Track -> course page. Courses still marked as coming soon have no page.
+const courseIdFor: Record<string, string> = {
+  "photoshop": "2",
+  "graphic-design": "5",
+  "premiere-pro": "1",
+  "digital-marketing": "3",
+  "communication": "9",
+};
+
 const tracks = [
   {
     id: "photoshop",
@@ -322,12 +331,14 @@ export default function CourseTracksPage() {
                     <p className="text-white/55 text-sm leading-relaxed">{track.insight}</p>
                   </div>
 
-                  <Link
-                    to={`/course/${index + 1}`}
-                    className="inline-flex items-center gap-2 px-5 py-2.5 border border-primary/35 text-primary/70 text-sm font-medium rounded hover:border-primary hover:text-primary transition-colors"
-                  >
-                    View Full Curriculum
-                  </Link>
+                  {courseIdFor[track.id] && (
+                    <Link
+                      to={`/course/${courseIdFor[track.id]}`}
+                      className="inline-flex items-center gap-2 px-5 py-2.5 border border-primary/35 text-primary/70 text-sm font-medium rounded hover:border-primary hover:text-primary transition-colors"
+                    >
+                      View Full Curriculum
+                    </Link>
+                  )}
                 </div>
               </div>
             </div>

@@ -109,6 +109,22 @@ export function Footer() {
               </li>
               <li>
                 <Link
+                  to="/#plans"
+                  className="hover:text-white transition-colors"
+                >
+                  Course Plans
+                </Link>
+              </li>
+              <li>
+                <Link
+                  to="/affiliate-landing"
+                  className="hover:text-white transition-colors"
+                >
+                  Affiliate Program
+                </Link>
+              </li>
+              <li>
+                <Link
                   to="/getting-started"
                   className="hover:text-white transition-colors"
                 >

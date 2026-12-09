@@ -204,12 +204,12 @@ export const Home = () => {
         <LazySection height="900px">
           <LibrarySection />
         </LazySection>
-        <div id="upcoming-courses" className="scroll-mt-20">
+        <div id="upcoming-courses" className="scroll-mt-32">
           <LazySection height="400px">
             <UpCommingCoureses />
           </LazySection>
         </div>
-        <div id="plans" className="scroll-mt-20">
+        <div id="plans" className="scroll-mt-32">
           <LazySection height="500px">
             <PackageSection />
           </LazySection>

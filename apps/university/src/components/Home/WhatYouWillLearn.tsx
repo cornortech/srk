@@ -17,7 +17,7 @@ export const ProvideSection = () => {
 
   return (
     <>
-      <section id="courses" className="py-8 mb-4 ">
+      <section id="courses" className="py-8 mb-4 scroll-mt-32">
         <div className="w-full px-4">
           <div data-aos="fade-right" data-aos-duration="1200">
             <p className="text-primary">THE SRK UNIVERSITY</p>

@@ -295,7 +295,15 @@ export default function ArticlePage() {
               <ol className="list-decimal pl-5 space-y-1.5 text-sm text-white/70 marker:text-primary/60">
                 {contents.map((c) => (
                   <li key={c.id}>
-                    <a href={`#${c.id}`} className="hover:text-primary hover:underline">
+                    <a
+                      href={`#${c.id}`}
+                      onClick={(e) => {
+                        e.preventDefault();
+                        document.getElementById(c.id)?.scrollIntoView({ behavior: "smooth" });
+                        window.history.replaceState(null, "", `#${c.id}`);
+                      }}
+                      className="hover:text-primary hover:underline"
+                    >
                       {c.text}
                     </a>
                   </li>

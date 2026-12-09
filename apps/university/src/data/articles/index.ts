@@ -55,3 +55,23 @@ export const topics = [
   { slug: "communication", label: "Communication Skills" },
   { slug: "student-success", label: "Student Success" },
 ];
+
+// Broader groups shown above the topic filter on /articles. Every group has
+// articles in it; add a topic slug here when a new topic is created.
+export const categories = [
+  {
+    slug: "digital-skills",
+    label: "Digital Skills",
+    topicSlugs: ["premiere-pro", "photoshop", "after-effects", "graphic-design", "davinci-resolve", "indesign", "ai-automation"],
+  },
+  {
+    slug: "marketing",
+    label: "Business & Marketing",
+    topicSlugs: ["digital-marketing"],
+  },
+  {
+    slug: "career-study",
+    label: "Career & Study Skills",
+    topicSlugs: ["communication", "student-success"],
+  },
+];

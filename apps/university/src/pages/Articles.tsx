@@ -3,7 +3,7 @@ import { useAOS } from "../lib/aos";
 import { useSEO } from "../lib/useSEO";
 import { Link } from "react-router-dom";
 import { ArrowRight, Clock, BookOpen } from "lucide-react";
-import { allArticles, topics } from "../data/articles";
+import { allArticles, topics, categories } from "../data/articles";
 import { imageAlt } from "../data/articles/imageAlt";
 
 export default function ArticlesPage() {
@@ -15,11 +15,19 @@ export default function ArticlesPage() {
     path: "/articles",
   });
   const [activeTopic, setActiveTopic] = useState<string>("all");
+  const [activeCategory, setActiveCategory] = useState<string>("all");
+
+  const category = categories.find((c) => c.slug === activeCategory);
+  const visibleTopics = category
+    ? topics.filter((t) => category.topicSlugs.includes(t.slug))
+    : topics;
 
   const filtered =
-    activeTopic === "all"
-      ? allArticles
-      : allArticles.filter((a) => a.topicSlug === activeTopic);
+    activeTopic !== "all"
+      ? allArticles.filter((a) => a.topicSlug === activeTopic)
+      : category
+        ? allArticles.filter((a) => category.topicSlugs.includes(a.topicSlug))
+        : allArticles;
 
   const featured = filtered[0];
   const rest = filtered.slice(1);
@@ -51,7 +59,26 @@ export default function ArticlesPage() {
 
       {/* Topic filter — sticky */}
       <div className="sticky top-[130px] z-30 bg-bgPrimary/95 backdrop-blur-md border-b border-white/[0.06]">
-        <div className="max-w-screen-2xl mx-auto px-6 sm:px-10 py-3.5 flex items-center gap-2 overflow-x-auto no-scrollbar">
+        <div className="max-w-screen-2xl mx-auto px-6 sm:px-10 pt-3.5 flex items-center gap-2 overflow-x-auto no-scrollbar" role="group" aria-label="Categories">
+          {[{ slug: "all", label: "All Categories" }, ...categories].map((c) => (
+            <button
+              key={c.slug}
+              onClick={() => {
+                setActiveCategory(c.slug);
+                setActiveTopic("all");
+              }}
+              aria-pressed={activeCategory === c.slug}
+              className={`flex-shrink-0 px-4 py-1.5 text-xs font-semibold tracking-wider uppercase transition-all duration-150 border ${
+                activeCategory === c.slug
+                  ? "border-primary bg-primary text-bgPrimary"
+                  : "border-white/[0.15] text-white/55 hover:border-white/30 hover:text-white/80"
+              }`}
+            >
+              {c.label}
+            </button>
+          ))}
+        </div>
+        <div className="max-w-screen-2xl mx-auto px-6 sm:px-10 py-3.5 flex items-center gap-2 overflow-x-auto no-scrollbar" role="group" aria-label="Topics">
           <button
             onClick={() => setActiveTopic("all")}
             className={`flex-shrink-0 px-4 py-1.5 text-xs font-medium tracking-wider uppercase transition-all duration-150 border ${
@@ -60,9 +87,9 @@ export default function ArticlesPage() {
                 : "border-white/[0.1] text-white/40 hover:border-white/20 hover:text-white/65"
             }`}
           >
-            All Topics
+            {category ? `All ${category.label}` : "All Topics"}
           </button>
-          {topics.map((t) => (
+          {visibleTopics.map((t) => (
             <button
               key={t.slug}
               onClick={() => setActiveTopic(t.slug)}

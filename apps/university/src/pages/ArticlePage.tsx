@@ -33,11 +33,21 @@ function inline(text = ""): ReactNode[] {
   });
 }
 
+function sectionId(text: string | undefined, i: number) {
+  const slug = (text ?? "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
+  return `${slug || "section"}-${i}`;
+}
+
 function renderBlock(block: ArticleBlock, i: number, alt: string) {
   if (block.type === "h2") {
     return (
       <h2
         key={i}
+        id={sectionId(block.text, i)}
+        style={{ scrollMarginTop: "8rem" }}
         className="text-white font-semibold text-xl mt-12 mb-4 leading-snug pl-4 border-l-2 border-primary/50"
       >
         {block.text}
@@ -202,6 +212,11 @@ export default function ArticlePage() {
     },
   };
 
+  const contents = article.content
+    .map((b, i) => ({ b, i }))
+    .filter(({ b }) => b.type === "h2" && b.text)
+    .map(({ b, i }) => ({ id: sectionId(b.text, i), text: b.text as string }));
+
   const related = allArticles
     .filter((a) => a.topicSlug === article.topicSlug && a.slug !== article.slug)
     .slice(0, 4);
@@ -273,6 +288,21 @@ export default function ArticlePage() {
       {/* Article body */}
       <main className="py-14 px-6 sm:px-10">
         <div className="max-w-3xl mx-auto">
+
+          {contents.length >= 3 && (
+            <nav aria-label="Table of contents" className="mb-10 border border-white/[0.08] bg-white/[0.02] p-5">
+              <p className="text-xs font-semibold uppercase tracking-widest text-primary/80 mb-3">In this guide</p>
+              <ol className="list-decimal pl-5 space-y-1.5 text-sm text-white/70 marker:text-primary/60">
+                {contents.map((c) => (
+                  <li key={c.id}>
+                    <a href={`#${c.id}`} className="hover:text-primary hover:underline">
+                      {c.text}
+                    </a>
+                  </li>
+                ))}
+              </ol>
+            </nav>
+          )}
 
           <article>
             {article.content.map((block, i) => renderBlock(block, i, article.title))}

@@ -129,7 +129,7 @@ export const studentSuccessArticles: Article[] = [
     image:
       '/articles/how-internships-help-students-build-successful-careers-1.webp',
     published: "2026-07-22",
-    updated: "2026-11-27",
+    updated: "2026-12-09",
     content: [
       {
         type: 'p',
@@ -218,6 +218,25 @@ export const studentSuccessArticles: Article[] = [
         type: 'p',
         text: 'A word of caution: be careful with any opportunity that asks you to pay a fee to be placed, or that offers no learning at all. A good internship has a supervisor, defined tasks and some form of feedback.',
       },
+      { type: 'h2', text: "Questions Worth Asking in an Internship Interview" },
+      {
+        type: 'p',
+        text: "An interview works in both directions. Good questions show that you are serious, and they help you decide whether the placement will teach you anything. Here are some worth bringing along.",
+      },
+      {
+        type: 'ul',
+        items: [
+          "What would a typical week look like for me?",
+          "Who would I report to, and how often would we meet?",
+          "What would you like me to have learned or finished by the end?",
+          "Will I work on real tasks, and will I get feedback on them?",
+          "How do people on the team usually work together?",
+        ],
+      },
+      {
+        type: 'p',
+        text: "Write the answers down afterwards and compare placements if you have more than one. If an organization cannot say what an intern will actually do, that is useful information too. A clear plan from the employer usually means a better learning experience for you.",
+      },
       { type: 'h2', text: 'Conclusion' },
       {
         type: 'p',
@@ -235,7 +254,7 @@ export const studentSuccessArticles: Article[] = [
     readTime: '7 min read',
     image: '/articles/top-skills-every-college-student-should-develop-1.webp',
     published: "2026-07-22",
-    updated: "2026-11-27",
+    updated: "2026-12-09",
     content: [
       {
         type: 'p',
@@ -323,6 +342,23 @@ export const studentSuccessArticles: Article[] = [
         type: 'p',
         text: 'Do not try to improve everything at once. Pick one skill per semester and set a specific goal: for instance, give two presentations, or plan every week in advance. Check in at midterm and again at the end. Small, consistent steps beat grand plans you abandon in three weeks.',
       },
+      { type: 'h2', text: "How to Check Your Own Progress" },
+      {
+        type: 'p',
+        text: "Skills are easy to name and hard to measure, so build a simple habit of checking in with yourself. Once a month, spend ten minutes on three questions and write the answers in a notebook or a notes app.",
+      },
+      {
+        type: 'ul',
+        items: [
+          "What did I do this month that I could not have done three months ago?",
+          "Where did I get stuck, and what would help me get unstuck?",
+          "Which skill do I want to practice next, and what is one small thing I can do this week?",
+        ],
+      },
+      {
+        type: 'p',
+        text: "Keep the notes. Over a semester they become a record you can use when you write a resume or prepare for an interview, because you will already have specific examples instead of general claims. They also show you which skills are growing and which ones you keep postponing, so you can adjust before time runs out. Ask a friend or a teacher to read your notes occasionally. An outside view often spots progress you have missed.",
+      },
       { type: 'h2', text: 'Conclusion' },
       {
         type: 'p',
@@ -340,7 +376,7 @@ export const studentSuccessArticles: Article[] = [
     readTime: '6 min read',
     image: '/articles/how-to-develop-leadership-skills-in-college-1.webp',
     published: "2026-07-22",
-    updated: "2026-11-27",
+    updated: "2026-12-09",
     content: [
       {
         type: 'p',
@@ -431,6 +467,25 @@ export const studentSuccessArticles: Article[] = [
         type: 'p',
         text: 'When you describe leadership experience, use specifics. Instead of “President of the debate club”, write “Organized weekly practice sessions for 25 members and coordinated travel to two tournaments”. Numbers and outcomes make your experience credible.',
       },
+      { type: 'h2', text: "A Four-Week Plan to Start Practicing" },
+      {
+        type: 'p',
+        text: "Reading about leadership helps, but the skills only grow when you use them. If you are not sure where to begin, try this simple plan. It asks for a small amount of time each week and works alongside a full course load.",
+      },
+      {
+        type: 'ol',
+        items: [
+          "Week one: pick one group you already belong to, such as a class team or a club, and offer to take a single clear task. Finish it early and tell the group when it is done.",
+          "Week two: run one short meeting. Write the goal at the top of a page, keep to the time you promised and send a three-line summary of who will do what by when.",
+          "Week three: ask two people for honest feedback on how you communicated. Ask what was clear and what was confusing, and write down what you hear without arguing.",
+          "Week four: change one thing based on that feedback and try again. Then note what improved so you can describe it later on a resume or in an interview.",
+        ],
+      },
+      { type: 'h3', text: "Mistakes to avoid" },
+      {
+        type: 'p',
+        text: "A few habits quietly weaken a new leader. Doing everyone's work yourself leaves the group dependent on you and leaves you exhausted. Making every decision alone shuts out useful ideas. Avoiding hard conversations lets small problems grow. And taking all the credit, or all the blame, makes people less willing to be honest with you. Notice which of these you are most tempted by, and plan one small step to counter it.",
+      },
       { type: 'h2', text: 'Conclusion' },
       {
         type: 'p',
@@ -448,7 +503,7 @@ export const studentSuccessArticles: Article[] = [
     readTime: '7 min read',
     image: '/articles/best-career-planning-tips-for-university-students-1.webp',
     published: "2026-07-22",
-    updated: "2026-11-27",
+    updated: "2026-12-09",
     content: [
       {
         type: 'p',
@@ -535,6 +590,26 @@ export const studentSuccessArticles: Article[] = [
         type: 'p',
         text: 'In the first year, explore interests and join a club. In the second, seek early work experience and start talking to professionals. In the third, aim for an internship and polish your resume. In the final year, apply widely, practice interviews and use the career office. If you are already further along, just start from where you are.',
       },
+      { type: 'h2', text: "Questions to Ask Before You Commit to a Path" },
+      {
+        type: 'p',
+        text: "A plan is easier to write when you have honest answers to a few questions. Take an hour, write the answers down and read them again in a few months to see what has changed. There are no right answers, only useful ones.",
+      },
+      {
+        type: 'ul',
+        items: [
+          "Which parts of my courses do I look forward to, and which do I only tolerate?",
+          "What kind of day do I want to have at work: mostly with people, mostly alone, or a mix?",
+          "Which skills do the jobs I am curious about ask for, and which of them do I already have?",
+          "Who works in a role I find interesting, and would they spend twenty minutes talking to me?",
+          "What can I try this semester, such as a short course, a small project or a volunteer role, to test my interest cheaply?",
+          "What do I need to be comfortable with in terms of location, hours and income?",
+        ],
+      },
+      {
+        type: 'p',
+        text: "If an answer surprises you, take it seriously. Many students discover that the job they pictured is not quite the job they want, and it is far easier to learn that now than after years in the wrong direction. Planning is not about locking in a single answer. It is about making your next step a little better informed than the last one.",
+      },
       { type: 'h2', text: 'Conclusion' },
       {
         type: 'p',
@@ -552,7 +627,7 @@ export const studentSuccessArticles: Article[] = [
     readTime: '7 min read',
     image: '/articles/why-soft-skills-matter-for-career-success-1.webp',
     published: "2026-07-22",
-    updated: "2026-11-27",
+    updated: "2026-12-09",
     content: [
       {
         type: 'p',
@@ -641,6 +716,23 @@ export const studentSuccessArticles: Article[] = [
       {
         type: 'p',
         text: 'Prepare for those by keeping a short list of real examples: a time you solved a problem, led a project, handled criticism or learned something quickly. Describe the situation, what you did and what happened.',
+      },
+      { type: 'h2', text: "How to Talk About Soft Skills in an Interview" },
+      {
+        type: 'p',
+        text: "Saying you are a good communicator proves very little, because everyone says it. Interviewers listen for examples. A simple structure helps you give one without rambling.",
+      },
+      {
+        type: 'ol',
+        items: [
+          "Situation: describe the setting in a sentence or two, such as a group project with a tight deadline.",
+          "Action: explain what you personally did, in plain words.",
+          "Result: say what happened, and what you would do the same or differently next time.",
+        ],
+      },
+      {
+        type: 'p',
+        text: "Prepare three short examples before an interview: one about working with others, one about solving a problem and one about handling a mistake or disagreement. Practice saying them aloud until they take about a minute each. Choose real situations, even small ones, and keep them accurate. Honest examples that show you learning are more convincing than polished stories that sound too perfect.",
       },
       { type: 'h2', text: 'Conclusion' },
       {
@@ -906,7 +998,7 @@ export const studentSuccessArticles: Article[] = [
     readTime: '7 min read',
     image: '/articles/how-to-build-a-strong-resume-as-a-student-1.webp',
     published: "2026-07-22",
-    updated: "2026-11-27",
+    updated: "2026-12-09",
     content: [
       {
         type: 'p',
@@ -1007,6 +1099,25 @@ export const studentSuccessArticles: Article[] = [
         type: 'p',
         text: 'Add new achievements while they are fresh: an award, a project, a certificate, a new role. Set a reminder to review your resume at the end of each semester. It is much easier to update regularly than to rebuild it in a rush before a deadline.',
       },
+      { type: 'h2', text: "A Last Check Before You Send It" },
+      {
+        type: 'p',
+        text: "Just before you send your resume, read it once more as if you were the person receiving it. A reader may only spend a short time on the page, so the most important points need to be easy to find.",
+      },
+      {
+        type: 'ul',
+        items: [
+          "Is your name and a working email address at the top?",
+          "Does the first third of the page show why you suit this particular role?",
+          "Does every bullet say what you did and what came of it?",
+          "Are spelling, dates and formatting consistent throughout?",
+          "Is the file saved as a PDF with a clear name?",
+        ],
+      },
+      {
+        type: 'p',
+        text: "You can go through these points, and more, with our free Student Resume Checklist in the Free Resources section. Keep one master version with everything you have done, then copy it and trim it for each application so the final document stays focused.",
+      },
       { type: 'h2', text: 'Conclusion' },
       {
         type: 'p',
@@ -1024,7 +1135,7 @@ export const studentSuccessArticles: Article[] = [
     readTime: '7 min read',
     image: '/articles/future-career-trends-every-student-should-know-1.webp',
     published: "2026-07-22",
-    updated: "2026-11-27",
+    updated: "2026-12-09",
     content: [
       {
         type: 'p',
@@ -1112,6 +1223,24 @@ export const studentSuccessArticles: Article[] = [
       {
         type: 'p',
         text: 'Pick one digital skill to improve, such as spreadsheets or a basic analytics tool. Take on one group role that stretches your communication or leadership. Talk to two professionals about how their work is changing. Add one relevant project or short course to your resume. These small steps add up.',
+      },
+      { type: 'h2', text: "Turning Trends Into Action" },
+      {
+        type: 'p',
+        text: "Reading about trends is only useful if it changes what you do. Pick one idea from this article and turn it into a small action you can finish within a month.",
+      },
+      {
+        type: 'ul',
+        items: [
+          "Choose one tool related to your field and use it for a real task, however small.",
+          "Follow two or three people or publications in the area you are curious about and note what they discuss.",
+          "Write down one skill you would like to be known for, and plan how you will practice it.",
+          "Talk to one person who works in a field you are considering and ask how their work has changed.",
+        ],
+      },
+      {
+        type: 'p',
+        text: "Trends can change quickly, and nobody can predict them perfectly. What stays useful is the habit of learning steadily, checking what is actually asked for in the roles you want and adjusting your plan when the picture changes. Treat this article as a prompt to look further, not as a forecast to rely on.",
       },
       { type: 'h2', text: 'Conclusion' },
       {

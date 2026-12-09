@@ -214,7 +214,7 @@ export default function AchieverCommunityPage() {
           <p className="text-white/40 text-sm mb-8 leading-relaxed">
             The community is set up so that regardless of what level you join at, there are people ahead of you to learn from and people behind you to teach. That dynamic is one of the most powerful learning structures there is.
           </p>
-          <Link to="/packages" className="inline-flex items-center justify-center px-8 py-3.5 bg-custom-gradient text-black font-bold rounded-lg hover:scale-[1.02] transition-transform shadow-[0_4px_20px_rgba(182,137,56,0.3)]">
+          <Link to="/#plans" className="inline-flex items-center justify-center px-8 py-3.5 bg-custom-gradient text-black font-bold rounded-lg hover:scale-[1.02] transition-transform shadow-[0_4px_20px_rgba(182,137,56,0.3)]">
             Join the Community
           </Link>
         </div>

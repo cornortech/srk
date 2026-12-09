@@ -134,7 +134,7 @@ export function LoginComponent() {
         <div className="flex justify-between items-center text-sm">
           <p className="text-textPrimary">
             If you don't have an account{' '}
-            <Link to="/packages">
+            <Link to="/#plans">
               <span className="text-primary underline">Signup</span>
             </Link>
           </p>

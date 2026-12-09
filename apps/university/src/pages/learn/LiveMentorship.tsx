@@ -220,7 +220,7 @@ export default function LiveMentorshipPage() {
           <p className="text-white/40 text-sm mb-8 leading-relaxed">
             Most people learning a skill get expert feedback once a week if they're lucky. SRK University members can get it every day. Over the length of a full learning path, that difference adds up significantly.
           </p>
-          <Link to="/packages" className="inline-flex items-center justify-center px-8 py-3.5 bg-custom-gradient text-black font-bold rounded-lg hover:scale-[1.02] transition-transform shadow-[0_4px_20px_rgba(182,137,56,0.3)]">
+          <Link to="/#plans" className="inline-flex items-center justify-center px-8 py-3.5 bg-custom-gradient text-black font-bold rounded-lg hover:scale-[1.02] transition-transform shadow-[0_4px_20px_rgba(182,137,56,0.3)]">
             View Packages
           </Link>
         </div>

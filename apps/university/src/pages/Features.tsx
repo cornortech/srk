@@ -93,7 +93,7 @@ export const Features = () => {
             Take your learning to the next level
           </p>
           <a
-            href="/packages"
+            href="/#plans"
             className="inline-block bg-orange-500 hover:bg-orange-600 text-white font-bold px-8 py-4 rounded-lg transition-colors"
           >
             Explore Our Courses

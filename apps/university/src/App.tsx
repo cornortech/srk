@@ -21,7 +21,6 @@ const StudyDashboardLayout = lazy(() => import('./Layouts/StudyLayout'));
 
 // Lazy load all non-home pages to reduce initial bundle
 const SignUp = lazy(() => import('./pages/SignUp').then(m => ({ default: m.SignUp })));
-const PackagePage = lazy(() => import('./pages/Package').then(m => ({ default: m.PackagePage })));
 const CourseDetails = lazy(() => import('./pages/DetailsPage').then(m => ({ default: m.CourseDetails })));
 const AboutPage = lazy(() => import('./pages/About'));
 const ContactPage = lazy(() => import('./pages/Contact'));
@@ -129,7 +128,7 @@ const AppRouter = () => {
       element: <LayoutWithNavbar />,
       children: [
         { path: '/', element: <Home /> },
-        { path: '/packages', element: <Suspense fallback={<PageLoader />}><PackagePage /></Suspense> },
+        { path: '/packages', element: <Navigate to="/#plans" replace /> },
         { path: '/packages/:id', element: <Suspense fallback={<PageLoader />}><PackageSinglePage /></Suspense> },
         { path: '/webcam', element: <Suspense fallback={<PageLoader />}><PortalActivationPage /></Suspense> },
         {
@@ -176,7 +175,7 @@ const AppRouter = () => {
     },
     {
       path: '/package/:id',
-      element: <Navigate to="/packages" replace />,
+      element: <Navigate to="/#plans" replace />,
     },
     {
       path: '/affiliate',

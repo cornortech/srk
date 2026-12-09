@@ -224,7 +224,7 @@ export default function UpcomingSkillsPage() {
             The skills that are useful today become expected tomorrow. As a member, you get access to what's coming while it still represents a real differentiator.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link to="/packages" className="inline-flex items-center justify-center px-7 py-3 bg-custom-gradient text-black font-bold rounded-lg hover:scale-[1.02] transition-transform shadow-[0_4px_20px_rgba(182,137,56,0.3)]">
+            <Link to="/#plans" className="inline-flex items-center justify-center px-7 py-3 bg-custom-gradient text-black font-bold rounded-lg hover:scale-[1.02] transition-transform shadow-[0_4px_20px_rgba(182,137,56,0.3)]">
               View Packages
             </Link>
             <Link to="/learn/course-tracks" className="inline-flex items-center justify-center px-7 py-3 border border-primary/40 text-primary/80 font-medium rounded-lg hover:border-primary hover:text-primary transition-colors">

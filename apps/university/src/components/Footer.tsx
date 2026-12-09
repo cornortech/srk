@@ -33,7 +33,7 @@ export function Footer() {
               </li>
               <li>
                 <Link
-                  to="/packages"
+                  to="/#plans"
                   className="hover:text-white transition-colors"
                 >
                   Packages

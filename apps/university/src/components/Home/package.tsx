@@ -110,7 +110,7 @@ export function PackageSection() {
       <div className="w-full bg-bgSecondary pb-6 py-4">
         <div className="max-w-[1450px] mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-4">
-            <h2 className="text-3xl font-extrabold text-white mb-4">Select the Learning Plan That Fits You</h2>
+            <h2 className="text-3xl font-extrabold text-white mb-4">Course Plans</h2>
             <div className="w-full grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-16 justify-center items-stretch p-8">
               {[1, 2, 3].map((i) => (
                 <div key={i} className="w-full md:w-80 bg-bgSecondary border border-primary/20 rounded-xl h-96 animate-pulse" />
@@ -126,6 +126,7 @@ export function PackageSection() {
     return null;
   }
 
+  const litePlan = packages?.find((p) => p._id === srkLitePackageId);
   if (packages) {
     packages = packages?.filter((p) => p._id !== srkLitePackageId);
   }
@@ -135,25 +136,23 @@ export function PackageSection() {
       <div className="w-full bg-bgSecondary pb-6  py-4">
         <div className="max-w-[1450px] mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-4">
-            <h2 className="text-3xl font-extrabold text-[#ffffff] mb-4">
-              Select the Learning Plan That Fits You
+            <h2 className="text-3xl font-extrabold text-[#ffffff] mb-3">
+              Course Plans
             </h2>
+            <p className="mx-auto max-w-2xl text-gray-300">
+              Each plan is a one-time payment in NPR, including tax. Access starts
+              once our team has verified your payment and does not expire.
+            </p>
             <Package packages={packages} />
-            <p className="mt-2 text-xl text-[#ddb66e]">
-              Unlock Your Potential with TheSrkUniversity
-            </p>
-            <p className="mt-2 text-lg text-[#ddb66e]">
-              "Elevate Your Skills, Illuminate Your Future"
-            </p>
+            {litePlan && (
+              <p className="mt-2 text-gray-300">
+                Only need one course?{" "}
+                <Link to={`/packages/${litePlan._id}`} className="text-primary hover:underline">
+                  See {litePlan.title} ({formatPrice(litePlan.currency, litePlan.price)}, one-time)
+                </Link>
+              </p>
+            )}
           </div>
-        </div>
-        <div>
-          <AnimationButton
-            onClick={() => {
-              navigate(`/auth/sign-up?packageId=${packages[0]._id}`);
-            }}
-          />
-          <p className="mt-2 text-gray-300">Enroll Now</p>
         </div>
         <div className="flex flex-col items-center gap-1.5 mt-8 pt-6 border-t border-white/[0.05]">
           <Link

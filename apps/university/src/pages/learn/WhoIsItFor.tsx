@@ -195,7 +195,7 @@ export default function WhoIsItForPage() {
             path designed specifically for you.
           </p>
           <Link
-            to="/packages"
+            to="/#plans"
             className="inline-flex items-center gap-2 px-8 py-3.5 bg-custom-gradient text-black font-bold rounded-lg
               hover:scale-[1.02] active:scale-95 transition-transform shadow-[0_4px_20px_rgba(182,137,56,0.3)]"
           >

@@ -47,26 +47,25 @@ export const IntroSection = () => {
         </h1>
 
         <p className="text-gray-300 text-base md:text-lg mb-8 max-w-lg">
-          Develop important skills with flexible online courses and guidance
-          from experts. The SRK University assists you with the development of
-          knowledge, its application, and preparation for academic, career, and
-          business success.
+          Free step-by-step guides and recorded online courses in design,
+          video editing, digital marketing and communication skills, taught
+          by named instructors.
         </p>
 
-        <PrimaryButton
-          label="Enroll Now"
-          radius="none"
-          className="bg-yellow-600 hover:bg-yellow-700 text-white w-48 py-3 text-lg"
-          onclick={() => {
-            navigate(
-              `/auth/sign-up?packageId=${import.meta.env.VITE_PRO_PACKAGE_ID}`
-            );
-          }}
-        />
-
-        <p className="text-gray-400 text-sm mt-4">
-          Begin learning today and invest in your future.
-        </p>
+        <div className="flex flex-wrap gap-3">
+          <PrimaryButton
+            label="Read Free Guides"
+            radius="none"
+            className="bg-yellow-600 hover:bg-yellow-700 text-white w-48 py-3 text-lg"
+            onclick={() => navigate("/articles")}
+          />
+          <a
+            href="#courses"
+            className="inline-flex w-48 items-center justify-center border border-white/60 py-3 text-lg text-white hover:bg-white/10"
+          >
+            Browse Courses
+          </a>
+        </div>
       </div>
     </section>
   );

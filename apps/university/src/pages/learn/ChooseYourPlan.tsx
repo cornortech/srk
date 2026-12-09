@@ -194,7 +194,7 @@ export default function ChooseYourPlanPage() {
             Every plan is a one-time payment. Once our team has verified your payment, you get lifetime access to your courses and the SRK University community.
           </p>
           <Link
-            to="/packages"
+            to="/#plans"
             className="inline-flex items-center justify-center px-8 py-3.5 bg-custom-gradient text-black font-bold rounded-lg hover:scale-[1.02] transition-transform shadow-[0_4px_20px_rgba(182,137,56,0.3)]"
           >
             View All Plans

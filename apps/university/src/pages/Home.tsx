@@ -2,6 +2,7 @@ import { lazy, Suspense, useEffect, useRef, useState } from 'react';
 import { IntroSection } from '../components/Home/IntroSection';
 import MetricScroller from '../components/Home/MetricsData';
 import { AudienceSection } from '../components/Home/AudienceSection';
+import { useLocation } from 'react-router-dom';
 import { useAOS } from '../lib/aos';
 
 // LogoScroller pulls ~20 logo images from 9 different third-party domains
@@ -29,18 +30,6 @@ const PackageSection = lazy(() =>
     default: m.PackageSection,
   }))
 );
-const MoneySection = lazy(() =>
-  import('../components/Home/moneySection').then((m) => ({
-    default: m.MoneySection,
-  }))
-);
-const BonusTimeline = lazy(() => import('../components/Home/Bonuses'));
-const WhyChooseSection = lazy(() =>
-  import('../components/Home/WhyChooseSection').then((m) => ({
-    default: m.WhyChooseSection,
-  }))
-);
-const AccessSection = lazy(() => import('../components/Home/AccessSection'));
 const UpCommingCoureses = lazy(() =>
   import('../components/Home/upCommingCoureses').then((m) => ({
     default: m.UpCommingCoureses,
@@ -59,17 +48,13 @@ const FAQSection = lazy(() =>
     default: m.FAQSection,
   }))
 );
-const EnrollSection = lazy(() =>
-  import('../components/Home/EnrollSection').then((m) => ({
-    default: m.EnrollSection,
-  }))
-);
 const LibrarySection = lazy(() =>
   import('../components/Home/LibrarySection').then((m) => ({
     default: m.LibrarySection,
   }))
 );
 
+const WhyLearnWithUs = lazy(() => import('../components/Home/WhyLearnWithUs'));
 const LatestArticles = lazy(() =>
   import('../components/Home/LatestArticles').then((m) => ({
     default: m.LatestArticles,
@@ -171,6 +156,18 @@ function DeferredSection({
 }
 
 export const Home = () => {
+  const { hash } = useLocation();
+
+  // Sections below the hero load as you scroll, so the page keeps growing for a
+  // moment after it opens. Re-scroll a couple of times so links like /#plans
+  // still land in the right place.
+  useEffect(() => {
+    if (!hash) return;
+    const go = () => document.getElementById(hash.slice(1))?.scrollIntoView();
+    const timers = [200, 900, 1800].map((ms) => window.setTimeout(go, ms));
+    return () => timers.forEach(window.clearTimeout);
+  }, [hash]);
+
   return (
     <div className="w-full h-full text-textPrimary text-center bg-bgPrimary">
       <main className="flex-grow">
@@ -181,9 +178,6 @@ export const Home = () => {
           <LogoScroller />
         </DeferredSection> */}
         <AudienceSection />
-        <LazySection height="900px">
-          <LibrarySection />
-        </LazySection>
 
         {/* Below fold — lazy loaded when scrolled near */}
         {/* Hidden for AdSense review (see note at the import above).
@@ -200,20 +194,16 @@ export const Home = () => {
         <LazySection height="900px">
           <LatestArticles />
         </LazySection>
-        <LazySection height="500px">
-          <PackageSection />
+        <div id="plans" className="scroll-mt-20">
+          <LazySection height="500px">
+            <PackageSection />
+          </LazySection>
+        </div>
+        <LazySection height="700px">
+          <WhyLearnWithUs />
         </LazySection>
-        <LazySection height="400px">
-          <MoneySection />
-        </LazySection>
-        <LazySection height="600px">
-          <BonusTimeline />
-        </LazySection>
-        <LazySection height="400px">
-          <WhyChooseSection />
-        </LazySection>
-        <LazySection height="400px">
-          <AccessSection />
+        <LazySection height="900px">
+          <LibrarySection />
         </LazySection>
         <LazySection height="400px">
           <UpCommingCoureses />
@@ -225,9 +215,6 @@ export const Home = () => {
         */}
         <LazySection height="300px">
           <FAQSection />
-        </LazySection>
-        <LazySection height="300px">
-          <EnrollSection />
         </LazySection>
       </main>
     </div>

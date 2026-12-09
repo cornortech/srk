@@ -191,7 +191,7 @@ export default function StructuredLearningPage() {
           <p className="text-white/40 text-sm mb-8 leading-relaxed">
             People who learn on their own often spend months finding the right sequence through trial and error. The structured pathways here solve that upfront.
           </p>
-          <Link to="/packages" className="inline-flex items-center justify-center px-8 py-3.5 bg-custom-gradient text-black font-bold rounded-lg hover:scale-[1.02] transition-transform shadow-[0_4px_20px_rgba(182,137,56,0.3)]">
+          <Link to="/#plans" className="inline-flex items-center justify-center px-8 py-3.5 bg-custom-gradient text-black font-bold rounded-lg hover:scale-[1.02] transition-transform shadow-[0_4px_20px_rgba(182,137,56,0.3)]">
             View Packages
           </Link>
         </div>

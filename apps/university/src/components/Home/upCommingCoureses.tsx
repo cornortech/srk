@@ -75,14 +75,6 @@ export const UpCommingCoureses = () => {
           </Popover>
         ))}
       </div>
-      <div className="space-y-2">
-        <AnimationButton
-          onClick={() => {
-            navigate(`/auth/sign-up?packageId=${proPackageId}`);
-          }}
-        />
-        <p className="text-gray-300">Enroll Now</p>
-      </div>
       <div className="flex flex-col items-center gap-2 mt-8 mb-4 py-5 border-t border-white/[0.06]">
         <p className="text-white/35 text-[10px] uppercase tracking-widest mb-1">What's coming next</p>
         <Link

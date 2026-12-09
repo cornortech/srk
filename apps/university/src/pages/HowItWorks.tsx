@@ -214,7 +214,7 @@ export const HowItWorks = () => {
           </p>
           <div className="flex gap-4 justify-center flex-wrap">
             <Link
-              to="/packages"
+              to="/#plans"
               className="inline-block bg-orange-500 hover:bg-orange-600 text-white font-bold px-8 py-4 rounded-lg transition-colors"
             >
               Browse Courses

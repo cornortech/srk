@@ -13,6 +13,7 @@ import http from 'http';
 import puppeteer, { Browser, Page } from 'puppeteer';
 import Beasties from 'beasties';
 import { allArticles } from '../apps/university/src/data/articles';
+import { Courses } from '../apps/university/src/Data/CourseData';
 import { getArticleDates } from '../apps/university/src/data/articles/authors';
 
 const DIST_DIR = path.resolve(__dirname, '../dist/apps/university');
@@ -38,7 +39,7 @@ const PAGES_TO_RENDER = [
   '/disclaimer',
   '/affiliate-terms',
   // Course pages, and the /learn pages (which carry "noindex").
-  ...['1', '2', '3', '4', '5', '6', '7', '8', '9'].map((id) => `/course/${id}`),
+  ...Courses.filter((c) => !c.comingSoon).map((c) => `/course/${c.id}`),
   ...[
     'who-is-it-for', 'why-srk-university', 'course-tracks', 'seize-your-moment',
     'milestone-journey', 'why-enroll', 'uncover-essentials', 'exclusive-community',
@@ -96,6 +97,8 @@ function generateSitemap(): string {
     '/free-resources/skill-roadmap', '/about', '/features', '/how-it-works', '/getting-started',
     '/faq', '/help', '/contact', '/privacy-policy', '/terms-and-conditions',
     '/disclaimer', '/affiliate-terms',
+    // Courses with lessons only; unfinished ones have no public page.
+    ...Courses.filter((c) => !c.comingSoon).map((c) => `/course/${c.id}`),
   ];
   const urls = [
     ...staticPaths.map((loc) => `  <url>\n    <loc>${SITE_URL}${loc}</loc>\n  </url>`),

@@ -58,6 +58,39 @@
 
     <!-- Canonical URL -->
     <link rel="canonical" href="https://thesrkuniversity.com/" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://thesrkuniversity.com/#organization",
+            "name": "The SRK University",
+            "legalName": "SRK Industries Pvt. Ltd.",
+            "url": "https://thesrkuniversity.com/",
+            "logo": "https://thesrkuniversity.com/logo.png",
+            "email": "srkcaregroup@gmail.com",
+            "telephone": "+977 976-9223013",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Modi-2, Parbat",
+              "addressCountry": "NP"
+            },
+            "sameAs": [
+              "https://www.instagram.com/thesrkuniversity/",
+              "https://youtube.com/@thesrkuniversity.com1"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://thesrkuniversity.com/#website",
+            "url": "https://thesrkuniversity.com/",
+            "name": "The SRK University",
+            "publisher": { "@id": "https://thesrkuniversity.com/#organization" }
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>

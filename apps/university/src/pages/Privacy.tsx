@@ -116,6 +116,20 @@ const PrivacyRefundPolicy: React.FC = () => {
         visits to this Site and/or other sites on the internet.
       </p>
       <p className="mt-2">
+        Google uses the DoubleClick DART cookie, which lets it and its partners
+        show ads based on your visits to this and other sites. You can opt out of
+        the DART cookie by visiting the{" "}
+        <a
+          href="https://policies.google.com/technologies/ads"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="underline"
+        >
+          Google advertising policies page
+        </a>
+        .
+      </p>
+      <p className="mt-2">
         You can opt out of personalized advertising by visiting{" "}
         <a
           href="https://www.google.com/settings/ads"

@@ -2,7 +2,7 @@ import { Avatar, Accordion, AccordionItem } from "@nextui-org/react";
 import { CertificateNote } from "../components/CertificateNote";
 import { Clock, Award, CheckCircle } from "lucide-react";
 import { Courses } from "../Data/CourseData";
-import { Link, useNavigate, useParams } from "react-router-dom";
+import { Link, Navigate, useNavigate, useParams } from "react-router-dom";
 import { authors } from "../data/articles/authors";
 import { AnimationButton } from "../components/AnimationButton";
 
@@ -15,6 +15,9 @@ export function CourseDetails() {
   );
   
   const proPackageId = import.meta.env.VITE_PRO_PACKAGE_ID;
+  if (course?.comingSoon) {
+    return <Navigate to="/#upcoming-courses" replace />;
+  }
   if (!course) {
     return <h1>Course not found</h1>;
   }

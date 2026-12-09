@@ -229,6 +229,11 @@ export default function ContactPage() {
         <section className="mt-12 space-y-4 leading-7 text-gray-300">
           <h2 className="text-2xl font-bold text-textPrimary">Before you write to us</h2>
           <p>
+            <strong className="text-textPrimary">When to expect a reply:</strong> we aim to answer
+            emails within 24 hours. Phone support is open every day from 7:00 AM to 11:00 PM (Nepal
+            time). Payments are checked by our team by hand and are usually verified within 1 day.
+          </p>
+          <p>
             Many common questions, such as how to reset your password, how
             payment verification works, and where to find your courses, are
             already answered on our{' '}

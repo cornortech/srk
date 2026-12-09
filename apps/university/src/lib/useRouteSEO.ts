@@ -161,7 +161,7 @@ const PAGE_META: Record<string, { title: string; description: string }> = {
 // Account, payment and sales-funnel pages: usable by visitors, kept out of
 // search results. "/affiliate-terms" and "/packages" deliberately don't match.
 const NOINDEX =
-  /^\/(auth|study|affiliate|admin|srkgrowportal|webcam|payment-gateway|package|learn)(\/|$)/;
+  /^\/(auth|study|affiliate|admin|srkgrowportal|webcam|payment-gateway|package|learn|affiliate-landing)(\/|$)/;
 
 const DEFAULT_META = {
   title: "The SRK University",

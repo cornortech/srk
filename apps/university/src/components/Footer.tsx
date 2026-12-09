@@ -9,7 +9,6 @@ import { Link } from "react-router-dom";
 import { CertificateNote } from "./CertificateNote";
 
 export function Footer() {
-  const affiliateLink = "/affiliate-landing";
 
   return (
     <footer className="bg-bgPrimary text-gray-400 py-14">
@@ -68,14 +67,6 @@ export function Footer() {
                   className="hover:text-white transition-colors"
                 >
                   My Study
-                </Link>
-              </li>
-              <li>
-                <Link
-                  to={affiliateLink}
-                  className="hover:text-white transition-colors"
-                >
-                  Affiliate Program
                 </Link>
               </li>
               <li>

@@ -75,7 +75,6 @@ export const Features = () => {
               'No hidden fees - transparent pricing',
               'Live webinars and interactive Q&A sessions',
               'Detailed progress tracking and analytics',
-              'Affiliate program with attractive commissions',
               'Regular updates to course content and materials',
             ].map((benefit, index) => (
               <div key={index} className="flex items-center gap-3">

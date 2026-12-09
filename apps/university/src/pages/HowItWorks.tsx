@@ -59,7 +59,7 @@ export const HowItWorks = () => {
     },
     {
       number: 6,
-      title: 'Complete & Earn',
+      title: 'Complete & Get Certified',
       description: 'Finish assignments, pass assessments, and receive your course completion certificate within 7 days.',
       details: [
         'Track completion progress',

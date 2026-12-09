@@ -1,5 +1,5 @@
 import { TPackage } from "../../lib/types/entities";
-import { formatPrice, TAX_NOTE } from "../../lib/formatPrice";
+import { formatPrice, ONE_TIME, TAX_NOTE } from "../../lib/formatPrice";
 
 interface SignupComponentProps {
   packageDetails: TPackage;
@@ -15,8 +15,8 @@ export const SignupContent = ({ packageDetails }: SignupComponentProps) => {
 
       <div className="space-y-4">
         <h2 className="text-primary text-4xl font-bold w-fit">
-          {formatPrice(packageDetails.currency, packageDetails.price)} / month
-          <span className="ml-3 text-sm font-normal text-white/60">{TAX_NOTE}</span>
+          {formatPrice(packageDetails.currency, packageDetails.price)}
+          <span className="ml-3 text-sm font-normal text-white/60">{ONE_TIME}, {TAX_NOTE}</span>
           <div className="bg-white w-full h-[1px]" />
         </h2>
         <div className="border border-gray-800 rounded-lg p-4 space-y-4">
@@ -27,7 +27,7 @@ export const SignupContent = ({ packageDetails }: SignupComponentProps) => {
                 <p className="font-medium">{packageDetails?.title}</p>
                 <p className="text-sm text-gray-400">
                   {" "}
-                  {formatPrice(packageDetails.currency, packageDetails.price)} / month
+                  {formatPrice(packageDetails.currency, packageDetails.price)}, {ONE_TIME}
                 </p>
               </div>
             </div>

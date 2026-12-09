@@ -14,7 +14,7 @@ import clsx from "clsx";
 import { getAllPackagesApi } from "../../lib/apiClient";
 import { useQuery } from "@tanstack/react-query";
 import { TPackage } from "../../lib/types/entities";
-import { formatPrice, TAX_NOTE, planFeatureText } from "../../lib/formatPrice";
+import { formatPrice, ONE_TIME, TAX_NOTE, planFeatureText } from "../../lib/formatPrice";
 
 export const Package = ({ packages }: { packages: TPackage[] }) => {
   const navigate = useNavigate();
@@ -42,8 +42,8 @@ export const Package = ({ packages }: { packages: TPackage[] }) => {
               <h2 className="text-2xl font-bold text-textSecondary">
                 {pkg.title}
               </h2>
-              <p className="text-3xl font-bold mt-2">{formatPrice(pkg.currency, pkg.price)} / month</p>
-              <p className="text-xs text-gray-400 -mt-1">{TAX_NOTE}</p>
+              <p className="text-3xl font-bold mt-2">{formatPrice(pkg.currency, pkg.price)}</p>
+              <p className="text-xs text-gray-400 -mt-1">{ONE_TIME}, {TAX_NOTE}</p>
               <PrimaryButton
                 // label={pkg.buttonText}
                 label="Buy Now"

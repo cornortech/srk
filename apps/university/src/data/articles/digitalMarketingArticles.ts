@@ -630,7 +630,7 @@ export const digitalMarketingArticles: Article[] = [
     image:
       '/articles/how-to-measure-digital-marketing-performance-effectively-1.webp',
     published: "2026-07-22",
-    updated: "2026-11-27",
+    updated: "2026-12-13",
     content: [
       {
         type: 'p',
@@ -767,6 +767,24 @@ export const digitalMarketingArticles: Article[] = [
         type: 'p',
         text: 'Keep a simple log with the date, what you changed and the numbers before and after. After a few months, that log becomes the most valuable marketing document you own, because it records what actually worked for your audience rather than what a general guide says should work.',
       },
+      { type: "h2", text: "A one-page report people will read" },
+      {
+        type: "p",
+        text: "Long reports with twenty charts often go unread. A single page does the job better.",
+      },
+      {
+        type: "ul",
+        items: [
+          "**The goal.** One line, for example: get 50 course enquiries this month.",
+          "**Three numbers.** Show this month next to last month, such as visitors, enquiries and cost per enquiry.",
+          "**One thing you learned.** For example, enquiries from search cost less than enquiries from ads.",
+          "**One thing you will do next.** For example, write two more articles on the topic that brought enquiries.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Use plain words. If someone outside marketing cannot understand the page in a minute, rewrite it.",
+      },
       { type: 'h2', text: 'Conclusion' },
       {
         type: 'p',
@@ -786,7 +804,7 @@ export const digitalMarketingArticles: Article[] = [
     image:
       '/articles/how-to-create-a-successful-content-marketing-strategy-1.webp',
     published: "2026-07-22",
-    updated: "2026-11-27",
+    updated: "2026-12-13",
     content: [
       {
         type: 'p',
@@ -915,6 +933,25 @@ export const digitalMarketingArticles: Article[] = [
         type: 'p',
         text: 'In the first two weeks, set your goal, interview customers, write the audience profile and choose pillars. In weeks three and four, build the calendar, create briefs for the first six pieces and set up GA4 key events and Search Console. In month two, publish one pillar guide and two supporting pieces, promote each one, and begin an email newsletter. In month three, publish a case study, update your first article using what you learned, review the numbers, and plan the next quarter based on what readers actually engaged with.',
       },
+      { type: "h2", text: "If you have little time and no team" },
+      {
+        type: "p",
+        text: "Most advice assumes a team and a budget. Many small businesses and students have neither. You can still do this well if you keep it small.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Publish less and make each piece better. One solid article a month beats four thin ones.",
+          "Write down the questions customers ask you in messages and calls. Each one is a possible article.",
+          "Set aside one block of time on the same day each week, and treat it like an appointment.",
+          "Reuse what you make. An article can become a few social posts, a short email and a checklist.",
+          "Skip the channels you cannot keep up with. Pick one and do it properly.",
+        ],
+      },
+      {
+        type: "p",
+        text: "After three months, look at which pieces people actually read and write more like those.",
+      },
       { type: 'h2', text: 'Conclusion' },
       {
         type: 'p',
@@ -933,7 +970,7 @@ export const digitalMarketingArticles: Article[] = [
     readTime: '10 min read',
     image: '/articles/beginners-guide-to-search-engine-optimization-1.webp',
     published: "2026-07-22",
-    updated: "2026-11-27",
+    updated: "2026-12-13",
     content: [
       {
         type: 'p',
@@ -1048,6 +1085,24 @@ export const digitalMarketingArticles: Article[] = [
         type: 'p',
         text: 'Stuffing keywords into text makes it unreadable. Publishing thin pages with a few hundred generic words gives people no reason to stay. Ignoring mobile users loses a large share of visitors. Copying or lightly rewording other sites offers nothing new and can be treated as low quality. Neglecting old content lets it go stale, so review key pages at least every year. Expecting overnight results leads people to give up just before the effort starts to pay off.',
       },
+      { type: "h2", text: "Using Google Search Console on your own site" },
+      {
+        type: "p",
+        text: "Search Console is free and shows how Google sees your site. A few reports matter most when you are starting.",
+      },
+      {
+        type: "ul",
+        items: [
+          "**Performance** shows which searches brought people to your pages, with clicks and impressions. Look for pages with many impressions and few clicks. Their titles or descriptions may need work.",
+          "**Page indexing** shows which pages Google has added to its index, and gives reasons for the ones it has not.",
+          "**URL Inspection** lets you check one page and ask Google to look at it again after you change it.",
+          "**Sitemaps** is where you submit your sitemap, so Google can find new pages.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Check once a week. Changes take days or weeks to show, so do not react to a single day's numbers. Asking Google to index a page does not guarantee it will be listed. Google decides based on whether the page is useful and different from what it already has.",
+      },
       { type: 'h2', text: 'Conclusion' },
       {
         type: 'p',
@@ -1067,7 +1122,7 @@ export const digitalMarketingArticles: Article[] = [
     image:
       '/articles/social-media-marketing-trends-every-business-should-know-1.webp',
     published: "2026-07-22",
-    updated: "2026-11-27",
+    updated: "2026-12-13",
     content: [
       {
         type: 'p',
@@ -1172,6 +1227,24 @@ export const digitalMarketingArticles: Article[] = [
       {
         type: 'p',
         text: 'In week one, pick one goal and one or two platforms where your customers actually spend time, and set up UTM links and analytics. In week two, post short videos and reply to every comment within a day. In week three, contact two or three small creators or happy customers about a collaboration or a testimonial. In week four, review the numbers, keep the two formats that performed best, and plan the next month around them. Small, deliberate experiments like this beat scattered posting.',
+      },
+      { type: "h2", text: "Which trends to skip" },
+      {
+        type: "p",
+        text: "Not every trend is worth following. One that suits another business may only waste your time.",
+      },
+      {
+        type: "ul",
+        items: [
+          "**It does not match your audience.** If your customers are not on the platform, skip it.",
+          "**You cannot keep it up.** A daily video series is a poor plan if you can only make one a week.",
+          "**It needs a style that is not yours.** Copying a format you are uncomfortable with usually shows.",
+          "**You cannot say what you want from it.** If you cannot name the goal, such as more enquiries or more followers, wait.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Pick one trend a month, try it for four weeks and keep it only if the numbers or the replies justify the effort.",
       },
       { type: 'h2', text: 'Conclusion' },
       {

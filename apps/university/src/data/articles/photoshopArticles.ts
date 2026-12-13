@@ -13,7 +13,7 @@ export const photoshopArticles: Article[] = [
     image:
       '/articles/how-to-create-social-media-graphics-using-photoshop-1.webp',
     published: "2026-07-22",
-    updated: "2026-11-27",
+    updated: "2026-12-13",
     content: [
       {
         type: 'p',
@@ -451,6 +451,25 @@ export const photoshopArticles: Article[] = [
       {
         type: 'p',
         text: 'No. You can create simple graphics by learning basic layout, typography, image placement, and color contrast. Professional design experience becomes more important when working on complex brand systems or specialized visual projects.',
+      },
+      { type: "h2", text: "Turn your design into a reusable template" },
+      {
+        type: "p",
+        text: "If you make similar graphics often, do not start from a blank canvas each time. Turn a finished design into a starting point.",
+      },
+      {
+        type: "ol",
+        items: [
+          "Save a copy of the finished PSD with a new name, such as Workshop_Post_Template.",
+          "Replace the photo and text with placeholders, such as Headline here.",
+          "Keep the logo as a Smart Object, so you can update it in one place.",
+          "Add your brand colours to the Swatches panel.",
+          "Group the layers and give them clear names, such as Text, Photo and Background.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Next time, open the template and use Save As straight away, so the original stays clean. Then swap in the new photo and words. Your graphics will take less time to make, and they will start to look like they belong together.",
       },
       {
         type: 'h2',

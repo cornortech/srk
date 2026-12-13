@@ -10,7 +10,7 @@ export const indesignArticles: Article[] = [
     readTime: "6 min read",
     image: "/articles/how-to-design-professional-brochures-in-adobe-indesign-1.webp",
     published: "2026-07-22",
-    updated: "2026-12-08",
+    updated: "2026-12-13",
     content: [
       { type: "p", text: "A brochure has little space and one job: help a reader decide to do something, such as visit, call or enrol. Good design makes the information easy to find. It also has to survive printing, folding and trimming." },
       { type: "image", src: "/articles/how-to-design-professional-brochures-in-adobe-indesign-1.webp" },
@@ -65,6 +65,25 @@ export const indesignArticles: Article[] = [
       { type: "p", text: "The artwork did not extend into the bleed, or bleed was not included in the export." },
       { type: "h3", text: "Can I design a brochure in Photoshop instead?" },
       { type: "p", text: "You can, but InDesign handles multiple pages, text styles and linked images far better." },
+      { type: "h2", text: "Ask the printer these questions first" },
+      {
+        type: "p",
+        text: "Print shops differ, and a few minutes on the phone can save you a reprint. Ask before you finalise the layout, not after.",
+      },
+      {
+        type: "ul",
+        items: [
+          "What bleed do you need, and do you want crop marks?",
+          "Do you want a PDF, and do you have a preferred PDF preset?",
+          "Which colour mode should the files use?",
+          "What paper and weight will be used? Thick paper can change how a fold behaves.",
+          "Can I see a proof, printed or digital, before the full run?",
+        ],
+      },
+      {
+        type: "p",
+        text: "When you are ready to send, use File > Package. It gathers the document, the linked images and the fonts (where the licence allows) into one folder and shows you a report of any missing links. Keep that folder, so you can make changes later.",
+      },
       { type: "h2", text: "Practice" },
       { type: "p", text: "Make a brochure for a real or imaginary local business. Print it on plain paper, fold it and give it to someone. Ask them to find the price and the contact number. If they hesitate, improve the hierarchy." },
     ],
@@ -78,7 +97,7 @@ export const indesignArticles: Article[] = [
     readTime: "5 min read",
     image: "/articles/master-pages-in-adobe-indesign-explained-1.webp",
     published: "2026-07-22",
-    updated: "2026-12-08",
+    updated: "2026-12-13",
     content: [
       { type: "p", text: "Imagine a 40-page report with the same footer, margins and page number position on every page. Building these by hand takes a long time, and one change means 40 edits. Parent pages solve this." },
       { type: "image", src: "/articles/master-pages-in-adobe-indesign-explained-1.webp" },
@@ -129,6 +148,24 @@ export const indesignArticles: Article[] = [
       { type: "p", text: "Apply **[None]** to the cover, or use a separate parent without a number." },
       { type: "h3", text: "How do I start numbering at 1 after the contents pages?" },
       { type: "p", text: "Select the page, open **Numbering & Section Options**, choose **Start Page Numbering At** and enter 1." },
+      { type: "h2", text: "Save a clean version as a template" },
+      {
+        type: "p",
+        text: "If you make handbooks, reports or newsletters often, you should not rebuild the parent pages every time. Set up one clean document and keep it as a starting point.",
+      },
+      {
+        type: "ol",
+        items: [
+          "Build the page size, margins, parent pages, paragraph styles and colour swatches, and remove the sample content.",
+          "Choose File > Save As and pick the InDesign template format, which ends in .indt.",
+          "Name it clearly, for example Handbook_A4_Template.",
+          "Next time, open the template. InDesign opens an untitled copy, so the original stays safe.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Name your parents plainly too, such as Body Pages and Chapter Openers. When someone else opens the file in six months, they will know which one to use.",
+      },
       { type: "h2", text: "Practice" },
       { type: "p", text: "Build a six-page booklet with two parents: one for normal pages and one for the opening page. Add automatic numbers, then change the footer font on the parent and confirm every page updates." },
     ],

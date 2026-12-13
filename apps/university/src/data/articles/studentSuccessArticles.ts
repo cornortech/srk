@@ -12,7 +12,7 @@ export const studentSuccessArticles: Article[] = [
     image:
       '/articles/essential-digital-skills-every-student-should-learn-1.webp',
     published: "2026-07-22",
-    updated: "2026-11-27",
+    updated: "2026-12-13",
     content: [
       {
         type: 'p',
@@ -110,6 +110,22 @@ export const studentSuccessArticles: Article[] = [
       {
         type: 'p',
         text: 'You do not have to learn all of this at once. In week one, set up your folder system and cloud backup. In week two, practice typing for ten minutes a day and learn five shortcuts. In week three, secure your accounts with a password manager and two-factor login. In week four, build one spreadsheet and one clean presentation for a real class task. By the end, you will be faster and safer than most of your classmates.',
+      },
+      { type: "h2", text: "Digital habits for group projects" },
+      {
+        type: "ul",
+        items: [
+          "Use one shared document or folder from the start, not separate copies sent by message.",
+          "Agree on file names with a date or version, such as Report_v3.",
+          "Leave comments or use suggestion mode instead of rewriting other people's work.",
+          "Write down who is doing what and by when, in a place everyone can see.",
+          "Pick one group chat and use it for decisions, so nothing gets lost across five apps.",
+          "Do a final read together before the deadline, never in the last hour.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Most group-work problems come from confusion about who does what. These habits remove a lot of it.",
       },
       { type: 'h2', text: 'Conclusion' },
       {
@@ -751,7 +767,7 @@ export const studentSuccessArticles: Article[] = [
     readTime: '8 min read',
     image: '/articles/how-online-learning-is-changing-higher-education-1.webp',
     published: "2026-07-22",
-    updated: "2026-11-27",
+    updated: "2026-12-13",
     content: [
       {
         type: 'p',
@@ -861,6 +877,27 @@ export const studentSuccessArticles: Article[] = [
         type: 'p',
         text: 'Set a regular study schedule and treat it like a class. Create a dedicated study space, even if it is only a corner of a table. Turn off notifications during study sessions. Take part in discussions rather than only reading them. Contact instructors early if you are confused, and join a study group to stay connected. Take breaks and look after your health; screens are tiring.',
       },
+      { type: "h2", text: "A sample week for an online student" },
+      {
+        type: "p",
+        text: "Here is one way a week could look. It is only an example, so change the days to match your classes and work.",
+      },
+      {
+        type: "table",
+        headers: ["Day", "What to do"],
+        rows: [
+          ["Monday", "Watch the week's lectures and write short notes"],
+          ["Tuesday", "Start the assignment and read the discussion board"],
+          ["Wednesday", "Join the live session or study group, and ask the questions you saved"],
+          ["Thursday", "Finish a draft of the assignment and read it aloud once"],
+          ["Friday", "Submit it, then plan the next week"],
+          ["Weekend", "Review your notes for thirty minutes, then rest"],
+        ],
+      },
+      {
+        type: "p",
+        text: "What matters is that study time has a fixed place in the week, so it does not depend on how motivated you feel that day.",
+      },
       { type: 'h2', text: 'Conclusion' },
       {
         type: 'p',
@@ -878,7 +915,7 @@ export const studentSuccessArticles: Article[] = [
     readTime: '7 min read',
     image: '/articles/career-opportunities-after-graduation-1.webp',
     published: "2026-07-22",
-    updated: "2026-11-27",
+    updated: "2026-12-13",
     content: [
       {
         type: 'p',
@@ -980,6 +1017,19 @@ export const studentSuccessArticles: Article[] = [
       {
         type: 'p',
         text: 'Many graduates take longer than expected to find a good role, and some start in jobs unrelated to their degree. That is not a failure. Use the time to gain experience, build skills and keep applying. A temporary job, a short course or volunteer work can keep you moving and give you something to show on your resume. Look after your wellbeing too, and talk to friends, family or a career counselor if the search feels overwhelming.',
+      },
+      { type: "h2", text: "A plan for your first 90 days" },
+      {
+        type: "ul",
+        items: [
+          "**Days 1 to 30.** Update your resume and online profiles, and list ten places you would like to work. Tell the people you know that you are looking.",
+          "**Days 31 to 60.** Apply steadily, a few a week, and adjust each application to the role. Ask two people for a short chat about their work.",
+          "**Days 61 to 90.** Review. Which applications got replies? Which skills keep appearing in job ads that you lack? Start a short course or project to fill one gap.",
+        ],
+      },
+      {
+        type: "p",
+        text: "If you are heading to further study or starting a business instead, the same shape works: set up, act, then review. Write the plan down and check it every week.",
       },
       { type: 'h2', text: 'Conclusion' },
       {
@@ -1259,7 +1309,7 @@ export const studentSuccessArticles: Article[] = [
     readTime: '7 min read',
     image: '/articles/effective-note-taking-methods-for-better-learning-1.webp',
     published: "2026-07-22",
-    updated: "2026-11-27",
+    updated: "2026-12-13",
     content: [
       {
         type: 'p',
@@ -1360,6 +1410,25 @@ export const studentSuccessArticles: Article[] = [
       {
         type: 'p',
         text: 'Short, regular study sessions beat long, rare ones. Set aside a fixed time each day, even thirty minutes, to review notes from recent classes. Over a semester, this keeps you from falling behind and reduces exam stress.',
+      },
+      { type: "h2", text: "Try one lecture three ways" },
+      {
+        type: "p",
+        text: "Reading about methods only goes so far. A short experiment shows you which one suits you.",
+      },
+      {
+        type: "ol",
+        items: [
+          "Take notes in your next lecture the way you normally do.",
+          "In the second lecture, try Cornell notes: a narrow column on the left for questions, the main notes on the right and a short summary at the bottom.",
+          "In the third, try an outline or a mind map.",
+          "A day after each lecture, close your notes and write down what you remember. Then check what you missed.",
+          "Keep the method where you remembered more with less effort.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Different subjects can call for different methods. A maths class might suit an outline, while a history class might suit a mind map.",
       },
       { type: 'h2', text: 'Conclusion' },
       {

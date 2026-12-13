@@ -10,7 +10,7 @@ export const afterEffectsArticles: Article[] = [
     readTime: "6 min read",
     image: "/articles/best-after-effects-plugins-for-motion-designers-1.webp",
     published: "2026-07-22",
-    updated: "2026-12-08",
+    updated: "2026-12-13",
     content: [
       { type: "p", text: "A good plugin saves time on something you do often. A pile of plugins you barely understand makes projects harder to open, share and fix. This guide covers five well-known add-ons, what each one does and when the built-in tools are enough." },
       { type: "image", src: "/articles/best-after-effects-plugins-for-motion-designers-1.webp" },
@@ -64,6 +64,23 @@ export const afterEffectsArticles: Article[] = [
       { type: "p", text: "Restart After Effects, confirm the plugin supports your version and check that it is in the folder the maker names." },
       { type: "h3", text: "What happens if I open a project without a plugin?" },
       { type: "p", text: "After Effects warns that an effect is missing. Install the same plugin, or remove and rebuild the effect." },
+      { type: "h2", text: "Three small exercises to build your timing" },
+      {
+        type: "p",
+        text: "Plugins help you work faster. Timing is the part you have to practise. These three exercises take about half an hour each.",
+      },
+      {
+        type: "ol",
+        items: [
+          "**A bouncing ball.** Animate a circle falling and bouncing three times, each bounce lower. Use Easy Ease and the Graph Editor so it speeds up as it falls and slows at the top.",
+          "**A logo reveal.** Scale and fade a simple shape or logo in over about a second, then hold it. Try it twice with different easing and see which feels better.",
+          "**An animated lower third.** Slide in a bar, then the name, hold for three seconds and animate it out.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Play each one back at full speed, not frame by frame, and ask whether the movement feels natural. If something feels off, adjust the curve before you add any effects.",
+      },
       { type: "h2", text: "What to do next" },
       { type: "p", text: "Pick one add-on. Make the same five-second title twice, once with built-in tools and once with the add-on. Compare the result, the time taken and how easy each is to change." },
     ],

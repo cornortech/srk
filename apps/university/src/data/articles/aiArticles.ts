@@ -10,7 +10,7 @@ export const aiArticles: Article[] = [
     readTime: "5 min read",
     image: "/articles/how-ai-is-transforming-content-creation-1.webp",
     published: "2026-07-22",
-    updated: "2026-12-08",
+    updated: "2026-12-13",
     content: [
       { type: "p", text: "A few years ago, producing a first draft, a rough image or a set of captions took hours. Now a tool can produce all three in minutes. That changes how content is made, but not what makes it worth reading." },
       { type: "image", src: "/articles/how-ai-is-transforming-content-creation-1.webp" },
@@ -71,6 +71,24 @@ export const aiArticles: Article[] = [
       { type: "p", text: "Follow your employer's or platform's rules. When readers would care how something was made, tell them." },
       { type: "h3", text: "How can a beginner start?" },
       { type: "p", text: "Write a short post yourself first. Then ask a tool what is unclear, and decide which suggestions to accept." },
+      { type: "h2", text: "Write down your own rules for using AI" },
+      {
+        type: "p",
+        text: "Most of the trouble with AI tools comes from not deciding in advance how you will use them. Ten minutes with a notebook fixes that. Write a short set of rules and keep it where you can see it.",
+      },
+      {
+        type: "ul",
+        items: [
+          "**What I will use AI for.** For example, brainstorming titles, tidying a rough paragraph or summarising my own notes.",
+          "**What I will not use it for.** Anything with a client's private details, and any claim I have not checked myself.",
+          "**What I will always do myself.** The final read, the fact-check and the last edit.",
+          "**When I will say so.** If a client, teacher or publisher asks whether AI helped, I answer honestly.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Look at the list again after a month. Some rules may turn out too strict and others too loose, and that is fine. The point is that you made the decisions on a calm day, not in the middle of a deadline, when it is tempting to paste in whatever comes out.",
+      },
       { type: "h2", text: "The takeaway" },
       { type: "p", text: "AI lowers the effort needed to produce content. It does not lower the standard readers expect. Spend the time you save on checking facts, adding real examples and making the piece genuinely helpful." },
     ],
@@ -84,7 +102,7 @@ export const aiArticles: Article[] = [
     readTime: "6 min read",
     image: "/articles/best-ai-tools-for-designers-and-marketers-1.webp",
     published: "2026-07-22",
-    updated: "2026-12-08",
+    updated: "2026-12-13",
     content: [
       { type: "p", text: "AI tools can draft a caption, remove a background or transcribe a video in a few moments. They cannot decide what your customer cares about, and they often get details wrong. The useful question is not which tool is best overall, but which one saves time on a job you already do." },
       { type: "image", src: "/articles/best-ai-tools-for-designers-and-marketers-1.webp" },
@@ -136,6 +154,25 @@ export const aiArticles: Article[] = [
       { type: "p", text: "It can do some routine steps. Understanding customers, choosing what to say and judging quality still need people." },
       { type: "h3", text: "Can I use AI images commercially?" },
       { type: "p", text: "It depends on the tool, your plan and the content. Read the terms, and avoid logos, characters and real people you do not have rights to use." },
+      { type: "h2", text: "How to test a tool before you pay for it" },
+      {
+        type: "p",
+        text: "Free trials are easy to waste. People click around for ten minutes, feel impressed, and then either subscribe or forget about it. A better way is to test the tool on a job you actually have.",
+      },
+      {
+        type: "ol",
+        items: [
+          "Pick one real task you do every week, such as writing captions or cleaning up a product photo.",
+          "Do it your normal way and note how long it takes.",
+          "Do the same task with the tool, and note the time again. Include the time you spend fixing the result.",
+          "Read the terms. Look for what happens to the files you upload and whether you may use the output for client or commercial work.",
+          "Set a reminder for the day before the trial ends, so you decide on purpose instead of being charged by default.",
+        ],
+      },
+      {
+        type: "p",
+        text: "If the tool saves little time, or the output needs heavy fixing, drop it. A tool that is only slightly better than your own method is not worth a monthly fee.",
+      },
       { type: "h2", text: "Try it this week" },
       { type: "p", text: "Pick one repeated task, such as resizing posts or writing captions. Time how long it takes now. Try one tool on it three times, including your checking time. Keep the tool only if the finished work is as good and takes less time." },
     ],
@@ -149,7 +186,7 @@ export const aiArticles: Article[] = [
     readTime: "5 min read",
     image: "/articles/how-to-automate-repetitive-business-tasks-with-ai-1.webp",
     published: "2026-07-22",
-    updated: "2026-12-08",
+    updated: "2026-12-13",
     content: [
       { type: "p", text: "Small businesses lose hours to copying details between apps, answering the same questions and building the same report. Some of this can be automated. Not all of it needs AI." },
       { type: "image", src: "/articles/how-to-automate-repetitive-business-tasks-with-ai-1.webp" },
@@ -210,6 +247,24 @@ export const aiArticles: Article[] = [
       { type: "p", text: "It can remove repetitive steps. Decide what better work people will do with the time, and talk with them about it." },
       { type: "h3", text: "Where should a very small business start?" },
       { type: "p", text: "Start with one form and one automatic confirmation. Add more only when that works reliably." },
+      { type: "h2", text: "Decide who looks after the automation" },
+      {
+        type: "p",
+        text: "An automation without an owner works well for a few weeks and then quietly breaks. A form changes, a password expires, a tool updates, and nobody notices until a customer complains.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Name one person who is responsible for it, even if your team is only two people.",
+          "Keep a short note that says what it does, which accounts it uses and how to switch it off.",
+          "Put a date in the calendar every three months to run a test and check that it still does what you expect.",
+          "Keep a way to do the task by hand, so work does not stop when the automation does.",
+        ],
+      },
+      {
+        type: "p",
+        text: "None of this takes long. It is the difference between a helpful tool and a hidden risk.",
+      },
       { type: "h2", text: "Your first step" },
       { type: "p", text: "Write down one task you did three or more times this week. List its steps and mark which follow a fixed rule. That list is your first automation plan." },
     ],
@@ -223,7 +278,7 @@ export const aiArticles: Article[] = [
     readTime: "5 min read",
     image: "/articles/ai-productivity-tips-for-creative-professionals-1.webp",
     published: "2026-07-22",
-    updated: "2026-12-08",
+    updated: "2026-12-13",
     content: [
       { type: "p", text: "Creative jobs include a surprising amount of work that is not very creative: renaming files, summarising client notes, resizing, transcribing and writing the same email again. That is where AI tools tend to help most." },
       { type: "image", src: "/articles/ai-productivity-tips-for-creative-professionals-1.webp" },
@@ -284,6 +339,24 @@ export const aiArticles: Article[] = [
       { type: "p", text: "Respect it. Agree this in writing and keep their files out of AI tools." },
       { type: "h3", text: "Can I use the same prompts in different tools?" },
       { type: "p", text: "Usually, but results will differ. Test a saved prompt again when you switch tools, and keep a short note of what you had to change." },
+      { type: "h2", text: "Agree on rules if you work with other people" },
+      {
+        type: "p",
+        text: "Using AI on your own is one thing. In a team it raises new questions, and it is easier to answer them early.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Decide which tools are allowed and what kinds of files may be uploaded to them.",
+          "Keep the prompts that work in one shared document, so people do not start from nothing each time.",
+          "Say in the file name or notes when AI helped with a draft, so the next person knows to check it more carefully.",
+          "Decide who reviews AI-assisted work before it goes to a client.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Keep the rules to one page. If they are longer than that, nobody will read them.",
+      },
       { type: "h2", text: "Start today" },
       { type: "p", text: "Choose one repeated task from your list. Write a prompt or record an Action for it, use it three times and note the total time each time. Keep it only if the quality holds." },
     ],

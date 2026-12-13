@@ -10,7 +10,7 @@ export const davinciArticles: Article[] = [
     readTime: "6 min read",
     image: "/articles/audio-editing-essentials-in-davinci-resolve-1.webp",
     published: "2026-07-22",
-    updated: "2026-12-08",
+    updated: "2026-12-13",
     content: [
       { type: "p", text: "Viewers will forgive a slightly soft picture sooner than speech they cannot follow. You do not need a sound studio to fix most problems. You need to work in a sensible order and use your ears." },
       { type: "image", src: "/articles/audio-editing-essentials-in-davinci-resolve-1.webp" },
@@ -71,6 +71,22 @@ export const davinciArticles: Article[] = [
       { type: "p", text: "Check the integrated loudness. A mix with high peaks can still have low overall loudness." },
       { type: "h3", text: "Can noise reduction remove echo?" },
       { type: "p", text: "Not well. Echo is a different problem. Record in a room with soft furnishings and keep the microphone close." },
+      { type: "h2", text: "When something sounds wrong" },
+      {
+        type: "p",
+        text: "A few problems come up so often that it helps to know where to look first.",
+      },
+      {
+        type: "ul",
+        items: [
+          "**Sound in only one ear.** Check the pan on the track and the clip. A mono recording placed on a stereo track can sit on one side.",
+          "**Voice and picture drift apart.** If you recorded sound on a separate device, right-click the clips on the Media page and use Auto Sync Audio with the waveform option.",
+          "**Clicks at the cuts.** Add a very short fade at each edit point, as described above.",
+          "**The voice sounds thin or harsh.** Switch your EQ and compression off and on again. One of them is usually doing too much.",
+          "**The video is quiet after export.** Check the loudness over the whole timeline, not only the volume of one clip.",
+          "**It sounds fine in Resolve but not on a phone.** Listen on a phone speaker before you export.",
+        ],
+      },
       { type: "h2", text: "Practice" },
       { type: "p", text: "Record one minute of speech near a fan. Follow the eight steps above and keep a copy of the original. Compare the two on headphones and note which change made the biggest difference." },
     ],

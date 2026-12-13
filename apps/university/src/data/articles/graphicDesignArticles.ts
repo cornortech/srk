@@ -12,7 +12,7 @@ export const graphicDesignArticles: Article[] = [
     image:
       '/articles/principles-of-visual-hierarchy-every-designer-should-know-1.webp',
     published: "2026-07-22",
-    updated: "2026-11-27",
+    updated: "2026-12-13",
     content: [
       {
         type: 'p',
@@ -117,6 +117,21 @@ export const graphicDesignArticles: Article[] = [
           'Does the layout still make sense in grayscale or for someone who cannot distinguish the chosen colors?',
           'Have you checked the design on the device, paper size, or display where people will use it?',
         ],
+      },
+      { type: "h2", text: "Common situations and what to try" },
+      {
+        type: "ul",
+        items: [
+          "**Everything looks equally important.** Choose one item and make it clearly larger or bolder, then quieten the rest.",
+          "**The page feels crowded.** Remove one element before you add space. Often something can simply go.",
+          "**The headline gets lost on a photo.** Place the text on a calm part of the image, add a soft dark overlay, or move the text onto a solid panel.",
+          "**Two things fight for attention.** Change one of them. Make one bigger, or give one more space around it.",
+          "**You are not sure it works.** Show it to someone for five seconds, then ask what they remember.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Change one thing at a time. If you change five at once, you will not know which one helped.",
       },
       {
         type: 'h2',

@@ -10,7 +10,7 @@ export const communicationArticles: Article[] = [
     readTime: "5 min read",
     image: "/articles/how-to-improve-communication-skills-for-students-1.webp",
     published: "2026-07-22",
-    updated: "2026-12-08",
+    updated: "2026-12-13",
     content: [
       { type: "p", text: "Students communicate all day: asking a question in class, working in a group, messaging a teacher, answering in an interview. These are skills, which means they improve with practice. You do not need to be naturally confident or talkative." },
       { type: "image", src: "/articles/how-to-improve-communication-skills-for-students-1.webp" },
@@ -78,6 +78,26 @@ export const communicationArticles: Article[] = [
       { type: "p", text: "It varies. Regular small practice shows more change than an occasional long effort." },
       { type: "h3", text: "What should I do if I make a mistake while speaking?" },
       { type: "p", text: "Correct it calmly and carry on: \"Sorry, I meant Thursday.\" Most listeners care more about the right information than a perfect sentence. Afterwards, note what caused the slip, such as rushing or an unfamiliar word, and practise that part once more." },
+      { type: "h2", text: "Useful sentences for class and group work" },
+      {
+        type: "p",
+        text: "Sometimes you know what you want to say but the first words will not come. Having a few sentences ready helps. Change the wording until it sounds like you.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Could you give an example of that?",
+          "Let me check I understood. You are saying that...",
+          "I see it a little differently. My reason is...",
+          "I can take the first part. Who would like the second?",
+          "Can we agree on a deadline for each person before we finish today?",
+          "Thank you, that was helpful. I will change my second slide.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Try one or two in low-pressure moments first, such as with a friend or in a small tutorial. After a few uses they stop feeling like lines and start feeling natural.",
+      },
       { type: "h2", text: "Start now" },
       { type: "p", text: "Choose one action from week 1 and do it today. Then choose the next one tomorrow." },
     ],
@@ -91,7 +111,7 @@ export const communicationArticles: Article[] = [
     readTime: "6 min read",
     image: "/articles/how-to-improve-professional-communication-skills-at-work-1.webp",
     published: "2026-07-22",
-    updated: "2026-12-08",
+    updated: "2026-12-13",
     content: [
       { type: "p", text: "Most workplace misunderstandings come from ordinary things: a message with no clear request, a meeting that ends without a decision, or feedback so vague that nobody can act on it. These are habits, and you can change them one at a time." },
       { type: "image", src: "/articles/how-to-improve-professional-communication-skills-at-work-1.webp" },
@@ -156,6 +176,25 @@ export const communicationArticles: Article[] = [
       { type: "p", text: "Prepare one question or point beforehand and say it early. Waiting usually makes it harder." },
       { type: "h3", text: "How long should a work email be?" },
       { type: "p", text: "Long enough to let the reader act. If it needs several screens, put a summary at the top." },
+      { type: "h2", text: "Short messages you can adapt" },
+      {
+        type: "p",
+        text: "Some messages come up again and again at work. Here are plain versions you can change to suit your situation.",
+      },
+      {
+        type: "ul",
+        items: [
+          "**Asking for more time:** \"I want to give you something I am happy with. Could I send it on Thursday instead of Tuesday?\"",
+          "**Following up:** \"Hi Sam, I am checking on the budget we discussed last week. Do you need anything more from me to decide?\"",
+          "**Saying no politely:** \"I cannot take this on before the 20th. I am glad to help after that. If it cannot wait, could we ask someone else?\"",
+          "**Raising a problem early:** \"The supplier has delayed delivery by two days. I suggest we move the launch to Monday. Can you confirm by noon?\"",
+          "**Saying thanks:** \"Thanks for sending the files so quickly. It let me finish the layout the same day.\"",
+        ],
+      },
+      {
+        type: "p",
+        text: "Notice what they have in common. Each one says what is happening, what you suggest and what you need from the other person. That is most of good workplace writing.",
+      },
       { type: "h2", text: "A one-week practice plan" },
       { type: "ul", items: ["**Monday:** Rewrite one message with the request first.","**Tuesday:** Restate someone's point before replying.","**Wednesday:** Send a follow-up with names and dates.","**Thursday:** Give one piece of specific praise using SBI.","**Friday:** Ask a colleague, \"What could I explain more clearly?\" and write down the answer."] },
     ],
@@ -169,7 +208,7 @@ export const communicationArticles: Article[] = [
     readTime: "5 min read",
     image: "/articles/public-speaking-tips-for-better-confidence-and-clear-communication-1.webp",
     published: "2026-07-22",
-    updated: "2026-12-08",
+    updated: "2026-12-13",
     content: [
       { type: "p", text: "Feeling nervous before speaking is normal. A fast heartbeat, a dry mouth and the fear of forgetting your words affect experienced speakers too. The goal is not to remove nerves. It is to be prepared enough that your message still gets through." },
       { type: "image", src: "/articles/public-speaking-tips-for-better-confidence-and-clear-communication-1.webp" },
@@ -234,6 +273,22 @@ export const communicationArticles: Article[] = [
       { type: "p", text: "Use short sentences and words you can pronounce comfortably. Clarity matters more than difficult vocabulary." },
       { type: "h3", text: "Is it fine to use notes?" },
       { type: "p", text: "Yes. Use key words, and look up while you speak." },
+      { type: "h2", text: "The last hour before you speak" },
+      {
+        type: "ul",
+        items: [
+          "Arrive early and stand where you will speak. Check where the screen is and where you will look.",
+          "Test the clicker, the microphone and your slides on the actual equipment.",
+          "Know your first sentence by heart. A steady start settles the rest.",
+          "Drink some water and keep a glass nearby.",
+          "Silence your phone and turn off notifications on your laptop.",
+          "Do not read your notes one more time. Breathe slowly for a minute, in through the nose and out through the mouth, until your shoulders drop.",
+        ],
+      },
+      {
+        type: "p",
+        text: "If something fails, such as the projector, carry on calmly. Audiences usually care more about how you cope than about the fault itself.",
+      },
       { type: "h2", text: "Practise this week" },
       { type: "p", text: "Prepare a one-minute talk about something you know well. Record it three times. Compare the first and third recordings and write down what improved and what to work on next." },
     ],

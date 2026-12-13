@@ -10,7 +10,7 @@ export const premiereProArticles: Article[] = [
     readTime: "7 min read",
     image: "/articles/a-complete-guide-to-motion-graphics-templates-in-premiere-pro-1.webp",
     published: "2026-07-22",
-    updated: "2026-12-08",
+    updated: "2026-12-13",
     content: [
       { type: "p", text: "A Motion Graphics Template is a ready-made animated graphic that you can reuse in Premiere Pro. Instead of building a name title from scratch for every video, you drag in a template, type the new name and move on. The files end in `.mogrt`." },
       { type: "image", src: "/articles/a-complete-guide-to-motion-graphics-templates-in-premiere-pro-1.webp" },
@@ -67,6 +67,24 @@ export const premiereProArticles: Article[] = [
       { type: "p", text: "The Graphics Templates panel includes some, and Adobe Stock offers more. If you download from other websites, check the licence and use sources you trust." },
       { type: "h3", text: "Can I use the same template in many videos?" },
       { type: "p", text: "Usually yes, but the template's licence decides this. Templates you created yourself are yours to reuse." },
+      { type: "h2", text: "Make a small template kit for your channel" },
+      {
+        type: "p",
+        text: "If you publish videos regularly, you do not need dozens of templates. A small, consistent set looks more professional and is quicker to use.",
+      },
+      {
+        type: "ul",
+        items: [
+          "One lower third for names and roles",
+          "One title card for the start of a video",
+          "One end card with your call to action",
+          "One small reminder graphic, such as a subscribe or follow prompt",
+        ],
+      },
+      {
+        type: "p",
+        text: "Use the same two fonts and two or three brand colours in all of them. Export each one as your own template with a clear name and keep them in one folder. After a few videos you will have a look that viewers recognise, and starting a new edit gets faster.",
+      },
       { type: "h2", text: "Practice exercise" },
       { type: "p", text: "Take any short clip of a person talking. Add a lower third, change both lines of text, set it to five seconds and check Safe Margins. Then export your own version as a new template and use it on a second clip. By then you will have used the whole workflow once, from start to finish." },
     ],

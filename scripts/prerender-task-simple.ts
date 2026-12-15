@@ -18,28 +18,14 @@ const PORT = 3333;
 // Pages to pre-render
 const PAGES_TO_RENDER = [
   '/',
-  '/about',
   '/contact',
-  '/faq',
-  '/how-it-works',
-  '/features',
-  '/getting-started',
-  '/help',
-  '/blog',
   '/terms-and-conditions',
   '/privacy-policy',
-  '/disclaimer',
-  '/affiliate-terms',
 ];
 
 // Blog post slugs
-const BLOG_SLUGS = [
-  'earn-1000-monthly-task-platform',
-  'avoid-task-rejection-complete-guide',
-  'best-time-complete-tasks-earn-more',
-  'building-social-media-presence-tasks',
-  'security-tips-protect-account',
-];
+// The blog is not public for now, so nothing is rendered for it.
+const BLOG_SLUGS: string[] = [];
 
 async function savePageAsStatic(
   pathname: string,

@@ -49,8 +49,9 @@ export const LoginPage = () => {
             lineHeight: '1.6',
           }}
         >
-          To access SRK Task Program, please login through SRK University first.
-          Your authentication will be automatically transferred.
+          To access the SRK Task Program, please log in using the button below.
+          You will be taken to the SRK sign-in page and brought back here
+          automatically once you are signed in.
         </p>
 
         <Button
@@ -59,7 +60,7 @@ export const LoginPage = () => {
           className="w-full"
           onClick={handleGoToUniversity}
         >
-          Login via SRK University
+          Log in
         </Button>
 
         <p

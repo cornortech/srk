@@ -20,10 +20,6 @@ const steps = [
 ];
 
 const footerLinks = [
-  { label: 'About', to: '/about' },
-  { label: 'How it works', to: '/how-it-works' },
-  { label: 'Getting started', to: '/getting-started' },
-  { label: 'FAQ', to: '/faq' },
   { label: 'Contact', to: '/contact' },
   { label: 'Privacy Policy', to: '/privacy-policy' },
   { label: 'Terms and Conditions', to: '/terms-and-conditions' },

@@ -1,6 +1,6 @@
 import './App.css';
 import { lazy, Suspense } from 'react';
-import { createBrowserRouter, RouterProvider } from 'react-router-dom';
+import { createBrowserRouter, Navigate, RouterProvider } from 'react-router-dom';
 import { QueryClientProvider, QueryClient } from '@tanstack/react-query';
 import { TaskLandingPage } from './pages/landing/LandingPage';
 import { LoginPage } from './pages/auth/LoginPage';
@@ -10,14 +10,7 @@ import AuthInitializer from './components/auth/AuthInitializer';
 import { AdminProtectedRoute } from './components/auth/AdminProtectedRoute';
 import { TermsAndConditions } from './pages/TermsAndConditions';
 import { PrivacyPolicy } from './pages/PrivacyPolicy';
-import { About } from './pages/About';
 import { Contact } from './pages/Contact';
-import { FAQ } from './pages/FAQ';
-import { HowItWorks } from './pages/HowItWorks';
-import { Features } from './pages/Features';
-import { GettingStarted } from './pages/GettingStarted';
-import { Help } from './pages/Help';
-import { Blog } from './pages/Blog';
 
 // Admin and rarely-visited pages are split out so regular users don't download
 // (or parse) them on every visit to the dashboard.
@@ -32,10 +25,6 @@ const MainDashboardPage = lazy(() =>
     default: m.MainDashboardPage,
   }))
 );
-const BlogPost = lazy(() =>
-  import('./pages/BlogPost').then((m) => ({ default: m.BlogPost }))
-);
-const Articles = lazy(() => import('./pages/articles/ArticleFirst'));
 const lazyPage = (node: React.ReactNode) => (
   <Suspense fallback={<div className="min-h-screen bg-zinc-950" />}>
     {node}
@@ -51,7 +40,7 @@ const router = createBrowserRouter([
   },
   {
     path: '/about',
-    element: <About />,
+    element: <Navigate to="/" replace />,
   },
   {
     path: '/contact',
@@ -59,35 +48,35 @@ const router = createBrowserRouter([
   },
   {
     path: '/faq',
-    element: <FAQ />,
+    element: <Navigate to="/" replace />,
   },
   {
     path: '/how-it-works',
-    element: <HowItWorks />,
+    element: <Navigate to="/" replace />,
   },
   {
     path: '/features',
-    element: <Features />,
+    element: <Navigate to="/" replace />,
   },
   {
     path: '/getting-started',
-    element: <GettingStarted />,
+    element: <Navigate to="/" replace />,
   },
   {
     path: '/help',
-    element: <Help />,
+    element: <Navigate to="/" replace />,
   },
   {
     path: '/blog',
-    element: <Blog />,
+    element: <Navigate to="/" replace />,
   },
   {
     path: '/blog/:slug',
-    element: lazyPage(<BlogPost />),
+    element: <Navigate to="/" replace />,
   },
   {
-    path:'/articles' , 
-    element: lazyPage(<Articles />)
+    path: '/articles',
+    element: <Navigate to="/" replace />,
   },
   {
     path: '/terms-and-conditions',

@@ -9,7 +9,9 @@ export const env = {
   frontendUrl:
     import.meta.env.VITE_FRONTEND_ROOT_URL || 'http://localhost:4400',
   universityUrl:
-    import.meta.env.VITE_UNIVERSITY_FRONTEND_URL || 'http://localhost:4200',
+    import.meta.env.VITE_UNIVERSITY_FRONTEND_URL ||
+    import.meta.env.VITE_SRK_UNIVERSITY_URL ||
+    'http://localhost:4200',
 
   // Firebase Configuration
   firebase: {

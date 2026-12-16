@@ -86,6 +86,7 @@ export type TPaginatedSrkTaskActionSubmissionsByStatusForAdmin = z.infer<
 
 export const getSrkTaskActionSubmissionsByStatusForAdminQueryParams =
   commonPaginatedQueryParamsSchema.extend({
+    search: z.string().optional(),
     status: z.enum(['pending', 'approved', 'rejected', 'claimed']).optional(),
   });
 export type TGetSrkTaskActionSubmissionsByStatusForAdminQueryParams = z.infer<

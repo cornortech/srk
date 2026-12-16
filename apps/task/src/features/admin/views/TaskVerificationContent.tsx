@@ -17,6 +17,7 @@ import { RejectionModal } from '../components/modals/RejectionModal';
 import { BulkApprovalModal } from '../components/modals/BulkApprovalModal';
 import { GoldButton } from '../components/ui/GoldButton';
 import { CARD_BG } from '../constants/theme';
+import { keepPreviousData } from '@tanstack/react-query';
 import { api } from '../../../lib/api';
 import { getTaskAssetUrl } from '../../../lib/cdn';
 import { toExternalUrl } from '../../../lib/cdn';
@@ -28,6 +29,17 @@ export const TaskVerificationContent: React.FC = () => {
   const [selectedIds, setSelectedIds] = useState<Set<string>>(new Set());
   const [selectCount, setSelectCount] = useState<number | ''>('');
   const [userSearch, setUserSearch] = useState('');
+  const [debouncedSearch, setDebouncedSearch] = useState('');
+
+  React.useEffect(() => {
+    const search = userSearch.trim();
+    if (search === debouncedSearch) return;
+    const timer = setTimeout(() => {
+      setDebouncedSearch(search);
+      setPage(1);
+    }, 500);
+    return () => clearTimeout(timer);
+  }, [userSearch, debouncedSearch]);
   const [rejectionModal, setRejectionModal] = useState<{
     isOpen: boolean;
     submissionId: string | null;
@@ -48,17 +60,20 @@ export const TaskVerificationContent: React.FC = () => {
 
   // Fetch users with pending submissions
   const usersQueryResult = api.srkTask.getAllSrkTasksActionSubmissionByStatusForAdmin.useQuery(
-    ['admin-pending-submission-users', page],
+    ['admin-pending-submission-users', page, debouncedSearch],
     {
       query: {
         page: page.toString(),
         limit: '10',
         status: 'pending',
+        search: debouncedSearch || undefined,
       },
     },
     {
       enabled: !viewingUserId,
-      queryKey: ['admin-pending-submission-users', page],
+      queryKey: ['admin-pending-submission-users', page, debouncedSearch],
+      // keeps the search box mounted (and focused) while results load
+      placeholderData: keepPreviousData,
     }
   );
 
@@ -120,17 +135,6 @@ export const TaskVerificationContent: React.FC = () => {
     });
     return Array.from(userMap.values());
   }, [usersData]);
-
-  const filteredPendingUsers = useMemo(() => {
-    const query = userSearch.trim().toLowerCase();
-    if (!query) return pendingUsers;
-
-    return pendingUsers.filter((user: { fullName?: string; email?: string }) => {
-      const fullName = (user.fullName || '').toLowerCase();
-      const email = (user.email || '').toLowerCase();
-      return fullName.includes(query) || email.includes(query);
-    });
-  }, [pendingUsers, userSearch]);
 
   const submissions = useMemo(() => submissionsData?.body?.data || [], [submissionsData]);
 
@@ -323,7 +327,7 @@ export const TaskVerificationContent: React.FC = () => {
       );
     }
 
-    if (pendingUsers.length === 0) {
+    if (pendingUsers.length === 0 && !debouncedSearch) {
       return (
         <div className="text-center p-10 text-gray-500">
           All task submissions have been verified.
@@ -342,7 +346,7 @@ export const TaskVerificationContent: React.FC = () => {
               Total Pending submissions: {usersData?.body?.totalSubmissionsCount || 0}
             </p>
             <p className="text-xs text-gray-500 uppercase tracking-wider font-bold mt-2">
-              Showing {filteredPendingUsers.length} user on this page • {usersData?.body?.totalRecords || 0} unique submissions total
+              Showing {pendingUsers.length} on this page • {usersData?.body?.totalRecords || 0} users {debouncedSearch ? 'matched' : 'with pending submissions'}
             </p>
           </div>
           <div className="w-full md:w-80">
@@ -350,7 +354,7 @@ export const TaskVerificationContent: React.FC = () => {
               type="text"
               value={userSearch}
               onChange={(e) => setUserSearch(e.target.value)}
-              placeholder="Search by name or email"
+              placeholder="Search by name, email or phone"
               className="w-full px-4 py-2.5 text-sm font-semibold bg-[#24201D] text-white rounded-lg border border-gray-700 focus:border-[#E1BA73] focus:outline-none placeholder:text-gray-500"
             />
           </div>
@@ -370,7 +374,7 @@ export const TaskVerificationContent: React.FC = () => {
               </tr>
             </thead>
             <tbody className="divide-y divide-gray-800">
-              {filteredPendingUsers.map((user) => (
+              {pendingUsers.map((user) => (
                 <tr
                   key={user._id}
                   className="hover:bg-white/5 transition-colors group"
@@ -434,7 +438,7 @@ export const TaskVerificationContent: React.FC = () => {
                   </td>
                 </tr>
               ))}
-              {filteredPendingUsers.length === 0 && (
+              {pendingUsers.length === 0 && (
                 <tr>
                   <td colSpan={7} className="py-8 px-6 text-center text-sm text-gray-500 font-semibold">
                     No users found for this search.

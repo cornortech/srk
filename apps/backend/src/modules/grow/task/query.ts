@@ -20,6 +20,34 @@ import {
   unionArchivedCredits,
 } from '../../../services/taskArchiveService';
 
+// Name, email and phone can live on the task user or the linked university user
+const findTaskUserIdsBySearch = async (search: string) => {
+  const escaped = search.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const regex = { $regex: escaped, $options: 'i' };
+  const matches = await srkTaskUserModel.aggregate([
+    {
+      $lookup: {
+        from: UserModel.collection.name,
+        localField: 'srkUniversityUserId',
+        foreignField: '_id',
+        as: 'universityUser',
+      },
+    },
+    {
+      $match: {
+        $or: [
+          { fullName: regex },
+          { 'universityUser.fullName': regex },
+          { 'universityUser.email': regex },
+          { 'universityUser.phoneNumber': regex },
+        ],
+      },
+    },
+    { $project: { _id: 1 } },
+  ]);
+  return matches.map((m) => m._id);
+};
+
 const getAllSrkTasksActionSubmissionByStatusForAdmin: AppRouteImplementationOrOptions<
   typeof srkTaskContract.getAllSrkTasksActionSubmissionByStatusForAdmin
 > = async ({ query }) => {
@@ -28,11 +56,20 @@ const getAllSrkTasksActionSubmissionByStatusForAdmin: AppRouteImplementationOrOp
     const limit = query?.limit ? Number(query.limit) : 10;
     const skip = (page - 1) * limit;
     const status = query?.status || 'pending';
+    const search = query?.search?.trim();
+    const searchedUserIds = search
+      ? await findTaskUserIdsBySearch(search)
+      : null;
 
     // We use aggregation to group pending submissions by taskUserId
     // This ensures that the admin sees a list of unique users who have pending submissions
     const aggregationResults = await srkTaskActionSubmissionModel.aggregate([
-      { $match: { status } },
+      {
+        $match: {
+          status,
+          ...(searchedUserIds && { taskUserId: { $in: searchedUserIds } }),
+        },
+      },
       {
         $group: {
           _id: '$taskUserId',
@@ -1557,19 +1594,7 @@ const getAllSrkTaskUsersForAdmin: AppRouteImplementationOrOptions<
     // Build filter
     const filter: any = {};
     if (search) {
-      // email / phone live on the linked university user, so resolve them first
-      const escaped = search.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-      const regex = { $regex: escaped, $options: 'i' };
-      const matchedUsers = await UserModel.find({
-        $or: [{ email: regex }, { phoneNumber: regex }],
-      })
-        .select('_id')
-        .limit(500)
-        .lean();
-      filter.$or = [
-        { fullName: regex },
-        { srkUniversityUserId: { $in: matchedUsers.map((u) => u._id) } },
-      ];
+      filter._id = { $in: await findTaskUserIdsBySearch(search) };
     }
     if (isActivated !== undefined) {
       filter.isActivated = isActivated === 'true';

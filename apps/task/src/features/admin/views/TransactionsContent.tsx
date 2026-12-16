@@ -124,7 +124,10 @@ export const TransactionsContent: React.FC = React.memo(() => {
                     className="text-lg font-extrabold"
                     style={{ color: GOLD_PRIMARY }}
                   >
-                    ₹{transaction.amount.toFixed(2)}
+                    Payout: ₹{transaction.amount.toFixed(2)}
+                  </p>
+                  <p className="text-xs text-gray-400">
+                    Net: ₹{(transaction.amount + transaction.tds).toFixed(2)}
                   </p>
                   <p className="text-xs text-gray-500">
                     {transaction.coinsUsed.toLocaleString()} Coins

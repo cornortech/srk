@@ -281,13 +281,13 @@ export const FinanceHistoryView: React.FC = () => {
                             {po.coinsUsed}
                           </td>
                           <td className="py-4 text-white font-bold">
-                            ₹{po.amount}
+                            ₹{(po.amount + po.tds).toFixed(2)}
                           </td>
                           <td className="py-4 pl-8 text-white font-bold">
-                            ₹{po.tds}
+                            ₹{po.tds.toFixed(2)}
                           </td>
                           <td className="py-4 pl-14 text-white font-bold">
-                            ₹{po.amount - po.tds}
+                            ₹{po.amount.toFixed(2)}
                           </td>
 
                           <td className="py-4 pr-4 text-right text-sm">

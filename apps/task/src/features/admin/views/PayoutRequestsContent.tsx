@@ -70,7 +70,7 @@ const ApprovalModal: React.FC<ApprovalModalProps> = ({
                 Approving payout for: <span className="text-[#E1BA73] font-semibold">{username}</span>
               </p>
               <p className="text-gray-300">
-                Amount: <span className="text-green-400 font-bold">₹{payoutAmount.toFixed(2)}</span>
+                Payout Amount: <span className="text-green-400 font-bold">₹{payoutAmount.toFixed(2)}</span>
               </p>
             </div>
 
@@ -208,7 +208,7 @@ const RejectionModal: React.FC<RejectionModalProps> = ({
                 Rejecting payout for: <span className="text-[#E1BA73] font-semibold">{username}</span>
               </p>
               <p className="text-gray-300">
-                Amount: <span className="text-red-400 font-bold">₹{payoutAmount.toFixed(2)}</span>
+                Payout Amount: <span className="text-red-400 font-bold">₹{payoutAmount.toFixed(2)}</span>
               </p>
             </div>
 
@@ -467,7 +467,10 @@ export const PayoutRequestsContent: React.FC = React.memo(() => {
                   className="text-xl font-extrabold"
                   style={{ color: GOLD_PRIMARY }}
                 >
-                  ₹{payout.amount.toFixed(2)}
+                  Payout: ₹{payout.amount.toFixed(2)}
+                </p>
+                <p className="text-xs text-gray-400">
+                  Net: ₹{(payout.amount + payout.tds).toFixed(2)}
                 </p>
                 <p className="text-xs text-gray-500">
                   {payout.coinsUsed.toLocaleString()} Coins

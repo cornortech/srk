@@ -826,6 +826,9 @@ const rejectSrkTaskActionSubmissionByAdmin: AppRouteImplementationOrOptions<
   }
 };
 
+const TASK_PAYOUT_TDS_RATE = 0.15;
+const roundToPaisa = (value: number): number => Math.round(value * 100) / 100;
+
 const getMoneytaryValueFromCoins = (coins: number): number => {
   return coins / 100;
 };
@@ -883,14 +886,15 @@ const srkTaskEarningsPayoutRequest: AppRouteImplementationOrOptions<
     }
 
     const amount = getMoneytaryValueFromCoins(body.coins);
-    const amountAfterTds = amount - amount * 0.1;
+    const tds = roundToPaisa(amount * TASK_PAYOUT_TDS_RATE);
+    const amountAfterTds = roundToPaisa(amount - tds);
 
     await srkTasksEarningsPayoutModel.create({
       taskUserId: srkTaskUserExist._id,
       status: 'pending',
       amount: amountAfterTds,
       coinsUsed: body.coins,
-      tds: amount * 0.1,
+      tds,
     });
 
     const updatedBalance: any = await srkTaskUserBalanceModel.findOneAndUpdate(

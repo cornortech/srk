@@ -1,5 +1,6 @@
 import express from 'express';
 import cors from 'cors';
+import mongoose from 'mongoose';
 import { createExpressEndpoints } from '@ts-rest/express';
 import * as swaggerUi from 'swagger-ui-express';
 import cookieParser from 'cookie-parser';
@@ -42,7 +43,12 @@ app.get('/', (req, res) => {
 // Health check endpoint - MUST be before CORS for immediate response
 app.get('/health', (req, res) => {
   console.log('[HEALTH] Health check requested');
-  res.status(200).json({ status: 'OK', timestamp: new Date().toISOString() });
+  res.status(200).json({
+    status: 'OK',
+    // Reported only; the status code stays 200 so nothing that polls this restarts the app.
+    db: mongoose.connection.readyState === 1 ? 'connected' : 'disconnected',
+    timestamp: new Date().toISOString(),
+  });
 });
 
 app.use(

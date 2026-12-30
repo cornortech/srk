@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { compressImageToDataURL } from '../../../lib/image';
 import { ArrowLeft } from 'lucide-react';
 import {
   EngagementType,
@@ -100,14 +101,6 @@ export const PackageSelectionFlow: React.FC<PackageSelectionFlowProps> = ({
   } | null>(null);
 
   const isUploadingKYC = false;
-
-  const fileToDataURL = (file: File): Promise<string> =>
-    new Promise((resolve, reject) => {
-      const reader = new FileReader();
-      reader.onloadend = () => resolve(reader.result as string);
-      reader.onerror = () => reject(new Error('Failed to read file'));
-      reader.readAsDataURL(file);
-    });
 
   const validatePromo = api.grow.validateGrowUserPromoCode.useMutation({
     onSuccess: (data) => {
@@ -307,7 +300,7 @@ export const PackageSelectionFlow: React.FC<PackageSelectionFlowProps> = ({
   }) => {
     try {
       const kycImageDataURLs = await Promise.all(
-        kycFiles.map((file) => fileToDataURL(file))
+        kycFiles.map((file) => compressImageToDataURL(file))
       );
       const packageType = selectedPackage?.packageTypes[selectedTypeIndex];
       const packageSubType =

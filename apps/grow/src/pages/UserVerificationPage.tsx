@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import { compressImageToDataURL } from '../lib/image';
 import {
   Shield,
   Clock,
@@ -30,14 +31,6 @@ export const UserVerificationPage = () => {
   // const [kycFiles, setKycFiles] = useState<File[]>([]);
   const [paymentProof, setPaymentProof] = useState<File | null>(null);
   const isUploadingFiles = false;
-
-  const fileToDataURL = (file: File): Promise<string> =>
-    new Promise((resolve, reject) => {
-      const reader = new FileReader();
-      reader.onloadend = () => resolve(reader.result as string);
-      reader.onerror = () => reject(new Error('Failed to read file'));
-      reader.readAsDataURL(file);
-    });
 
   const {
     register,
@@ -151,7 +144,7 @@ export const UserVerificationPage = () => {
       let finalPaymentUrl = data.paymentURL;
       let paymentImageDataURL: string | undefined;
       if (paymentProof) {
-        paymentImageDataURL = await fileToDataURL(paymentProof);
+        paymentImageDataURL = await compressImageToDataURL(paymentProof);
         finalPaymentUrl = '';
       }
 

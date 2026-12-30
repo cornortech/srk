@@ -1,3 +1,4 @@
+import { compressImageToDataURL } from '../image';
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { X, CheckCircle, Upload } from 'lucide-react';
@@ -80,12 +81,7 @@ const PaymentModel: React.FC<PaymentModalProps> = ({
 
     setIsProcessing(true);
     try {
-      const paymentProofImageDataURL = await new Promise<string>((resolve, reject) => {
-        const reader = new FileReader();
-        reader.onloadend = () => resolve(reader.result as string);
-        reader.onerror = () => reject(new Error('Failed to read payment screenshot'));
-        reader.readAsDataURL(screenshot);
-      });
+      const paymentProofImageDataURL = await compressImageToDataURL(screenshot);
 
       await onSubmit({
         transactionId,
@@ -97,7 +93,9 @@ const PaymentModel: React.FC<PaymentModalProps> = ({
     } catch (error: any) {
       console.error('Payment submission failed', error);
       const msg =
-        error?.body?.message ||
+        error?.name === 'TimeoutError'
+          ? 'The upload is taking too long. Please check your connection and try again.'
+          : error?.body?.message ||
         error?.message ||
         'Failed to process payment. Please try again.';
       setErrorMessage(msg);
